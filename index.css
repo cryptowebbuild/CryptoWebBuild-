@@ -2,6 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Native controls (dropdown popups, scrollbars) follow the site theme */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
 /* --- SELF-HOSTED FONTS --- */
 @font-face {
   font-family: 'Outfit';
