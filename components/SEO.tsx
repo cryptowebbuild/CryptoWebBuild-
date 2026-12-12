@@ -124,9 +124,9 @@ const SEO: React.FC<SEOProps> = ({
             "email": "hello@cryptowebbuild.com",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Sylhet",
               "addressCountry": "BD"
             },
+            "areaServed": "Global",
             "founder": {
               "@type": "Person",
               "@id": `${siteUrl}/#founder`,

@@ -8,7 +8,7 @@ const Pricing: React.FC = () => {
     {
       question: 'Is this a fixed price or an estimate?',
       answer:
-        'The module prices are fixed. The total in the builder is an estimate until we confirm scope on a 15 minute call, after which it becomes a written fixed quote. Nothing is added later without your approval in writing.',
+        'The module prices are fixed. The total in the builder is an estimate until we confirm scope in writing by email, after which it becomes a written fixed quote. Nothing is added later without your approval in writing.',
     },
     {
       question: 'What does the first 50% cover?',
@@ -41,7 +41,7 @@ const Pricing: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-10">
       <SEO
         title="Pricing and Instant Estimate | CryptoWebBuild"
-        description="Module pricing in USD and BDT for Next.js storefronts, checkout, Django, SEO, and automation. Fixed quote after a 15-minute scope call. 50% due after staging."
+        description="Module pricing in USD and BDT for Next.js storefronts, checkout, Django, SEO, and automation. Fixed quote after written scope confirmation by email — no call needed. GEO diagnostic $149. 50% due after staging."
         canonical="/pricing"
         keywords={[
           'website pricing Bangladesh',
@@ -61,19 +61,63 @@ const Pricing: React.FC = () => {
           Price it before you talk to me.
         </h1>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Module prices in both currencies. This is an estimate; it becomes a fixed quote after a 15 minute scope
-          call. The final 50% is only due after you test the staging build.
+          Module prices in both currencies. This is an estimate; it becomes a fixed quote after written
+          scope confirmation by email — no call needed. The final 50% is only due after you test the staging build.
         </p>
       </div>
 
       <ProjectScopeBuilder hideStep />
 
+      <section className="rounded-2xl border border-cyan-500/30 bg-white dark:bg-[#11131A] p-6 sm:p-10">
+        <div className="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400 mb-2">
+          GEO / AI Search Visibility — by email, no call
+        </div>
+        <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight mb-3">
+          Why does AI recommend your competitor instead of you?
+        </h2>
+        <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mb-6">
+          For local service businesses: a written diagnostic of what ChatGPT, Gemini and Google AI say
+          about you — 20 buyer prompts logged, competitor citation log, website/GBP/schema audit and a
+          prioritized fix list. No call needed, everything by email. No guarantee of citations,
+          rankings, traffic or revenue.
+        </p>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-6">
+          {[
+            { name: 'GEO Diagnostic', price: '$149', note: 'Credited toward implementation within 14 days' },
+            { name: 'GEO Implementation', price: '$599', note: 'One location, up to 10 priority pages' },
+            { name: 'GEO Deep + Monitoring Start', price: '$999', note: 'Up to 40 prompts, up to 20 pages' },
+            { name: 'GEO Monitoring', price: '$149/month', note: 'Monthly retest, cancel anytime' },
+          ].map((pkg) => (
+            <div key={pkg.name} className="rounded-xl border border-slate-200 dark:border-white/10 p-5">
+              <div className="font-display font-bold text-slate-900 dark:text-white">{pkg.name}</div>
+              <div className="font-display text-2xl font-black text-cyan-600 dark:text-cyan-400 my-1">{pkg.price}</div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">{pkg.note}</p>
+            </div>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <Link
+            to="/services/geo-ai-search-visibility"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 py-3 neon-button text-white font-semibold rounded-xl text-sm"
+          >
+            Get the $149 GEO Diagnostic — No Call
+          </Link>
+          <Link
+            to="/geo-sample-report"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 py-3 bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
+          >
+            See the sample report
+          </Link>
+        </div>
+      </section>
+
+
       <section className="grid gap-6 md:grid-cols-3">
         {[
           {
             step: '01',
-            title: 'Scope call, 15 minutes',
-            body: 'You describe the business and the bottleneck. I map it to modules and confirm what is genuinely needed, including the parts you can skip.',
+            title: 'Written scope, by email',
+            body: 'You describe the business and the bottleneck in writing. I map it to modules and confirm what is genuinely needed, including the parts you can skip — no call needed.',
           },
           {
             step: '02',

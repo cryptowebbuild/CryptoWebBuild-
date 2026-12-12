@@ -204,14 +204,12 @@ const StickyHeaderAndScrollButton: React.FC<{
                 )}
               </button>
 
-              <a
-                href="https://cal.com/cryptowebbuilddev/15min"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/services/geo-ai-search-visibility"
                 className="hidden xl:inline-flex items-center justify-center px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white font-semibold text-xs hover:border-indigo-500/40 transition-colors whitespace-nowrap shrink-0"
               >
-                Book Call
-              </a>
+                $149 GEO Diagnostic
+              </Link>
 
               <Link
                 to="/contact"
@@ -279,14 +277,13 @@ const StickyHeaderAndScrollButton: React.FC<{
                 >
                   Start Project
                 </Link>
-                <a
-                  href="https://cal.com/cryptowebbuilddev/15min"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/services/geo-ai-search-visibility"
                   className="flex items-center justify-center w-full min-h-[44px] px-6 py-2.5 bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-xs"
+                  onClick={() => setMobileMenuOpen(false)}
                 >
-                  Book 15-Min Strategy Call
-                </a>
+                  $149 GEO Diagnostic — by email, no call
+                </Link>
               </div>
             </div>
           </div>

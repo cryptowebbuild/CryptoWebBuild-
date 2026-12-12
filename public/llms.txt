@@ -13,7 +13,14 @@
 
 ## Core Offer & Risk Reversal
 - **48-Hour Live Prototype:** Staging UI or RAG AI workflow ready to test within 48 hours.
-- **50/50 Grand Slam Guarantee:** Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY after testing the live sub-second system on staging.
+- **50/50 milestone terms:** Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY after testing the live sub-second system on staging.
+
+## GEO / AI Search Visibility (for local service businesses)
+- **Service page:** [https://cryptowebbuild.com/services/geo-ai-search-visibility](https://cryptowebbuild.com/services/geo-ai-search-visibility)
+- **Sample report (labelled sample, public evidence only, not a client result):** [https://cryptowebbuild.com/geo-sample-report](https://cryptowebbuild.com/geo-sample-report)
+- **What it is:** Written diagnostic of what ChatGPT, Gemini and Google AI say about a local service business — 20 buyer prompts logged, competitor mention/citation log, website/Google Business Profile/schema audit, prioritized fix list.
+- **Pricing:** GEO Diagnostic $149 (credited toward implementation within 14 days) · GEO Implementation $599 (one location, up to 10 priority pages) · GEO Deep + Monitoring Start $999 · GEO Monitoring $149/month.
+- **How it works:** No call needed — everything by email (hello@cryptowebbuild.com). No guarantee of AI citations, rankings, traffic or revenue.
 
 ## 3 Core Engineering Pillars
 1. **High-Converting Web & Full-Stack Product Engineering:** Custom E-Commerce Storefronts (1-Click bKash/Stripe/COD Funnels), SaaS Web Apps, and Scalable Backends using Python, Django, PostgreSQL, REST APIs, React, Next.js 15, and Tailwind CSS.
@@ -21,8 +28,8 @@
 3. **Custom AI Agents & Business Workflow Automation:** RAG-trained Knowledge Base Agents, 24/7 Automated Customer Support (Web, WhatsApp, Telegram, Discord), OpenClaw browser workflows, and B2B Lead Generation.
 
 ## Key Case Studies & Shipped Projects
-- **Edel Bangladesh (Luxury E-Commerce & F-Commerce):** [https://cryptowebbuild.github.io/edel-bangladesh/](https://cryptowebbuild.github.io/edel-bangladesh/) — 0.4s load time, 1-click bKash/COD order form, automated Steadfast Courier API sync, +240% mobile order lift.
-- **ShopFast Headless Storefront:** 100/100 Speed Score, 0.4s load, client-side cart, Stripe/bKash checkout, +216% conversion boost.
+- **Edel Bangladesh (Luxury E-Commerce & F-Commerce):** [https://cryptowebbuild.github.io/edel-bangladesh/](https://cryptowebbuild.github.io/edel-bangladesh/) — 0.4s load time, 1-click bKash/COD order form, automated Steadfast Courier API sync.
+- **ShopFast Headless Storefront:** 100/100 Speed Score, 0.4s load, client-side cart, Stripe/bKash checkout.
 - **Vanguard B2B Analytics SaaS:** High-concurrency financial analytics dashboard built with React, D3.js, Python/Django REST API, and PostgreSQL querying 10M+ rows with <50ms response.
 - **ClickRunClaw AI Cloud Engine:** [https://clickrunclaw.com/](https://clickrunclaw.com/) ([Case Study](https://cryptowebbuild.com/clickrunclaw)) — Flagship AI SaaS product providing managed 24/7 cloud runtime for OpenClaw & RAG AI agents with instant webhook provisioning.
 - **AutoGit Edge Deployer:** [https://cryptowebbuild.com/autogithub](https://cryptowebbuild.com/autogithub) — Client-side DevOps engine deploying static sites directly from the browser via GitHub API.
@@ -41,6 +48,8 @@
 - Home: [https://cryptowebbuild.com/](https://cryptowebbuild.com/)
 - About Founder (Sagor Ahamed): [https://cryptowebbuild.com/about](https://cryptowebbuild.com/about)
 - Services: [https://cryptowebbuild.com/services](https://cryptowebbuild.com/services)
+- GEO / AI Search Visibility Diagnostic ($149, no call): [https://cryptowebbuild.com/services/geo-ai-search-visibility](https://cryptowebbuild.com/services/geo-ai-search-visibility)
+- Sample GEO Report: [https://cryptowebbuild.com/geo-sample-report](https://cryptowebbuild.com/geo-sample-report)
 - 1-Click E-Commerce Development (BD & Global): [https://cryptowebbuild.com/services/ecommerce-development-bangladesh](https://cryptowebbuild.com/services/ecommerce-development-bangladesh)
 - Portfolio Case Studies: [https://cryptowebbuild.com/projects](https://cryptowebbuild.com/projects)
 - Blog Knowledge Hub: [https://cryptowebbuild.com/blog](https://cryptowebbuild.com/blog)

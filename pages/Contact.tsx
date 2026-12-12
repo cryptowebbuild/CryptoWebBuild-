@@ -1,13 +1,12 @@
 import React, { useState } from 'react';
 import SEO from '../components/SEO';
-import BookingModal from '../components/BookingModal';
-import { MessageSquare, Send, Mail, Calendar, AlertCircle } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { MessageSquare, Send, Mail, Search, AlertCircle } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
-  const [isBookingOpen, setIsBookingOpen] = useState(false);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [category, setCategory] = useState('');
@@ -112,14 +111,13 @@ const Contact: React.FC = () => {
               <MessageSquare className="w-4 h-4" />
               <span>WhatsApp: 01618-138820</span>
             </a>
-            <button
-              type="button"
-              onClick={() => setIsBookingOpen(true)}
+            <Link
+              to="/services/geo-ai-search-visibility"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-sm shadow-md hover:scale-105 transition-transform"
             >
-              <Calendar className="w-4 h-4 text-indigo-500" />
-              <span>Book 15-Min Strategy Call</span>
-            </button>
+              <Search className="w-4 h-4 text-indigo-500" />
+              <span>$149 GEO Diagnostic — No Call</span>
+            </Link>
             <a
               href="mailto:hello@cryptowebbuild.com"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold text-sm shadow-sm hover:scale-105 transition-transform"
@@ -253,6 +251,9 @@ const Contact: React.FC = () => {
                   <option value="Full-Stack Web App / Python Django SaaS Platform">
                     Full-Stack Web App / Python Django SaaS Platform
                   </option>
+                  <option value="GEO / AI Search Visibility Diagnostic ($149, by email, no call)">
+                    GEO / AI Search Visibility Diagnostic ($149, by email, no call)
+                  </option>
                   <option value="Technical SEO & 0.4s Google PageSpeed Overhaul">
                     Technical SEO &amp; 0.4s Google PageSpeed Overhaul
                   </option>
@@ -282,6 +283,9 @@ const Contact: React.FC = () => {
                 >
                   <option value="" disabled className="text-gray-400">
                     Select your budget range
+                  </option>
+                  <option value="$149 GEO Diagnostic (credited toward implementation)">
+                    $149 GEO Diagnostic (credited toward implementation)
                   </option>
                   <option value="$350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype">
                     $350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype
@@ -340,7 +344,6 @@ const Contact: React.FC = () => {
         </div>
       </div>
 
-      <BookingModal isOpen={isBookingOpen} onClose={() => setIsBookingOpen(false)} />
     </div>
   );
 };
