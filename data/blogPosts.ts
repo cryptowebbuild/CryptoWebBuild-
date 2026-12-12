@@ -12,6 +12,63 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'geo-audit-cost-what-you-get',
+    slug: 'geo-audit-cost-what-you-get',
+    title: 'GEO Audit: What It Is, What It Costs, and What You Get',
+    excerpt:
+      'A GEO audit tests what ChatGPT and Google AI say about your business. What it includes, what it costs, red flags to avoid, and our $149 written diagnostic.',
+    date: 'Dec 12, 2026',
+    readTime: '8 min read',
+    category: 'Guide',
+    image: '/blog/covers/geo-audit-cost-what-you-get.webp',
+    keywords: [
+      'GEO audit',
+      'GEO audit cost',
+      'AI search visibility audit',
+      'generative engine optimization audit',
+      'ChatGPT visibility check',
+      'local business GEO diagnostic',
+    ],
+  },
+  {
+    id: 'google-ai-overviews-local-businesses',
+    slug: 'google-ai-overviews-local-businesses',
+    title: 'Google AI Overviews for Local Businesses: Who Gets Shown',
+    excerpt:
+      'Google AI Overviews for local businesses pick sources they can verify. How selection works, the factors you control, and a self-check to see where you stand.',
+    date: 'Dec 12, 2026',
+    readTime: '7 min read',
+    category: 'Guide',
+    image: '/blog/covers/google-ai-overviews-local-businesses.webp',
+    keywords: [
+      'Google AI Overviews for local businesses',
+      'AI Overviews local SEO',
+      'how Google picks businesses AI Overview',
+      'local business AI visibility',
+      'GEO for local businesses',
+      'Google Business Profile AI search',
+    ],
+  },
+  {
+    id: 'localbusiness-schema-markup-guide',
+    slug: 'localbusiness-schema-markup-guide',
+    title: 'LocalBusiness Schema Markup: Complete Guide for Services',
+    excerpt:
+      'LocalBusiness schema markup explained for service businesses: required properties, a valid JSON-LD example, common errors, and how to validate it correctly.',
+    date: 'Dec 12, 2026',
+    readTime: '8 min read',
+    category: 'Guide',
+    image: '/blog/covers/localbusiness-schema-markup-guide.webp',
+    keywords: [
+      'LocalBusiness schema markup',
+      'local business schema JSON-LD',
+      'HVACBusiness schema',
+      'schema markup for service businesses',
+      'openingHoursSpecification example',
+      'local SEO structured data',
+    ],
+  },
+  {
     id: 'why-chatgpt-doesnt-recommend-your-hvac-company',
     slug: 'why-chatgpt-doesnt-recommend-your-hvac-company',
     title: "Why ChatGPT Doesn't Recommend Your HVAC Company",

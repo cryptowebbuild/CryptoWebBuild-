@@ -60,9 +60,12 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 - [VanguardSaaS](https://cryptowebbuild.com/vanguardsaas): B2B analytics SaaS case study.
 - [SolanaNFT](https://cryptowebbuild.com/solananft): Solana NFT case study.
 
-## Blog — all 40 guides
+## Blog — all 43 guides
 
 ### AI, GEO & Automation
+- [GEO Audit: What It Is, What It Costs, and What You Get](https://cryptowebbuild.com/blog/geo-audit-cost-what-you-get) (Dec 12, 2026): A GEO audit tests what ChatGPT and Google AI say about your business — prompt log, competitor citations, factual conflicts, prioritized fixes, honest pricing and red flags.
+- [Google AI Overviews for Local Businesses: Who Gets Shown](https://cryptowebbuild.com/blog/google-ai-overviews-local-businesses) (Dec 12, 2026): How Google AI Overviews select local businesses, the consistency and corroboration factors owners control, and a monthly self-check.
+- [LocalBusiness Schema Markup: Complete Guide for Services](https://cryptowebbuild.com/blog/localbusiness-schema-markup-guide) (Dec 12, 2026): Required and recommended LocalBusiness properties, a valid JSON-LD example, Service and FAQ schema, common errors, and validation steps.
 - [Why ChatGPT Doesn't Recommend Your HVAC Company](https://cryptowebbuild.com/blog/why-chatgpt-doesnt-recommend-your-hvac-company) (Dec 12, 2026): ChatGPT doesn't recommend your HVAC company? Check buyer prompts, hours, GBP, schema and service pages — the AI search visibility fixes that matter.
 - [AI Search Citations: Get Quoted by ChatGPT and AI Overviews](https://cryptowebbuild.com/blog/ai-search-citations-geo-playbook) (Nov 22, 2026): The practical GEO playbook for 2026: answer-first passages, entity consistency, schema, crawler access, the content formats that get quoted, and how to…
 - [How to Automate 80% of E-Commerce Sales & Customer Inquiries with 24/7 WhatsApp AI Agents](https://cryptowebbuild.com/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents) (Oct 21, 2026): Stop losing late-night sales to slow customer support. Discover how custom RAG-trained WhatsApp AI agents automate product recommendations, order tracking,…
