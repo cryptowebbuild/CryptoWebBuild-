@@ -56,7 +56,7 @@ const WebsiteCostBangladesh2026: React.FC = () => {
       publishedTime="2026-11-22T09:00:00.000Z"
       modifiedTime="2026-11-22T09:00:00.000Z"
       category="Business"
-      image="/projects/shopfast.webp"
+      image="/blog/covers/website-cost-bangladesh-2026.webp"
       keywords={[
         'website cost in Bangladesh',
         'web development price Bangladesh 2026',

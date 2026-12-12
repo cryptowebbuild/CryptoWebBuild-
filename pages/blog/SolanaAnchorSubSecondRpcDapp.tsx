@@ -45,7 +45,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
         canonical="/blog/solana-anchor-sub-second-rpc-dapp"
         type="article"
         publishedTime="2026-11-10T10:49:54.781Z"
-        image="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/solana-anchor-sub-second-rpc-dapp.webp"
         faq={faqData}
       />
 
@@ -111,7 +111,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/solana-anchor-sub-second-rpc-dapp.webp"
           alt="Solana Anchor & React: Engineering Sub-0.3s DEX Swaps & Presale Mints with Zero RPC Throttling"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

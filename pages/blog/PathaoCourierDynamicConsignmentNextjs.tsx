@@ -45,7 +45,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
         canonical="/blog/pathao-courier-dynamic-consignment-nextjs"
         type="article"
         publishedTime="2026-11-08T09:56:08.750Z"
-        image="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/pathao-courier-dynamic-consignment-nextjs.webp"
         faq={faqData}
       />
 
@@ -111,7 +111,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/pathao-courier-dynamic-consignment-nextjs.webp"
           alt="Pathao Courier API Automation: Dynamic Delivery Fee Calculation and Instant Parcel Consignment in Next.js 15"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

@@ -20,7 +20,7 @@ const CryptoCost: React.FC = () => {
       publishedTime="2026-01-22"
       category="Web3 Development"
       // Note: Read time is auto-calculated (~20-25 min read)
-      image="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c" // Finance/Budget Context
+      image="/blog/covers/crypto-website-cost.webp" // Finance/Budget Context
       keywords={[
         'crypto website cost 2026', 
         'web3 development pricing', 

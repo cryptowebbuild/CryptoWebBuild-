@@ -20,7 +20,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Dec 12, 2026',
     readTime: '7 min read',
     category: 'Guide',
-    image: '/og-default.png',
+    image: '/blog/covers/why-chatgpt-doesnt-recommend-hvac-company.webp',
     keywords: [
       "chatgpt doesn't recommend your hvac company",
       'AI search visibility for HVAC',
@@ -56,7 +56,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Nov 22, 2026',
     readTime: '9 min read',
     category: 'Business',
-    image: '/projects/shopfast.webp',
+    image: '/blog/covers/shopify-vs-custom-nextjs-2026.webp',
     keywords: [
       'Shopify vs custom website',
       'Shopify vs Next.js storefront',
@@ -91,7 +91,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Nov 22, 2026',
     readTime: '8 min read',
     category: 'Guide',
-    image: '/projects/justimagine-hero.webp',
+    image: '/blog/covers/local-service-website-that-books-jobs.webp',
     keywords: [
       'local service website design',
       'plumber website that generates leads',
@@ -109,7 +109,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Nov 22, 2026',
     readTime: '7 min read',
     category: 'Business',
-    image: '/projects/shopfast.webp',
+    image: '/blog/covers/website-cost-bangladesh-2026.webp',
     keywords: [
       'website cost in Bangladesh',
       'ecommerce website cost Bangladesh',
@@ -144,7 +144,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Nov 9, 2026',
     readTime: '9 min read',
     category: 'Tech',
-    image: '/projects/edel-bangladesh.webp',
+    image: '/blog/covers/nagad-merchant-api-tokenized-checkout-nextjs.webp',
     keywords: [
       "Nagad Payment Gateway Next.js 15",
       "Nagad Merchant API Integration",
@@ -288,7 +288,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Oct 21, 2026',
     readTime: '8 min read',
     category: 'Business',
-    image: '/blog/subsecond-sales-psychology-2026.svg',
+    image: '/blog/covers/sub-second-sales-psychology-architecture-2026.webp',
     keywords: ['Sub-Second Website Conversion Rate', '1-Click Checkout Sales Psychology', 'Next.js Django E-Commerce Agency', '100/100 Google PageSpeed SEO']
   },
   {
@@ -310,7 +310,7 @@ export const blogPosts: BlogPost[] = [
     date: 'Oct 21, 2026',
     readTime: '9 min read',
     category: 'Business',
-    image: '/projects/clickrunclaw.webp',
+    image: '/blog/covers/why-sub-second-websites-crush-wordpress-ecommerce-2026.webp',
     keywords: ['Sub-Second Website Speed', 'Headless E-Commerce 2026', 'Next.js vs WordPress', '1-Click Checkout', 'Core Web Vitals']
   },
   {

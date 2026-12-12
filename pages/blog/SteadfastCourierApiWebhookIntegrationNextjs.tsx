@@ -51,7 +51,7 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
         canonical="/blog/steadfast-courier-api-webhook-integration-nextjs"
         type="article"
         publishedTime="2026-10-26T08:35:47.342Z"
-        image="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/steadfast-courier-api-webhook-integration-nextjs.webp"
         faq={faqData}
       />
 
@@ -109,7 +109,7 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/steadfast-courier-api-webhook-integration-nextjs.webp"
           alt="Steadfast Courier API Automation: How to Auto-Book Parcel Shipments from Next.js Stores in 0.4 Seconds"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

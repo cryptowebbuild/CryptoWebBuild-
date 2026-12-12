@@ -18,7 +18,7 @@ const WhyWeb3ProjectsReplaceHumanModsWithRAGAI: React.FC = () => {
       description="Discover why top-tier Web3 founders are abandoning expensive human moderation teams in favor of autonomous RAG AI agents for flawless community management and instant FUD suppression."
       publishedTime="2026-08-15"
       category="Tech"
-      image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31"
+      image="/blog/covers/why-web3-projects-replace-human-mods-with-rag-ai.webp"
       keywords={[
         'Web3 community automation',
         'RAG AI agents',

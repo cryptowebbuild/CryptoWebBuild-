@@ -51,7 +51,7 @@ const AiSearchCitationsGeoPlaybook: React.FC = () => {
       publishedTime="2026-11-22T11:00:00.000Z"
       modifiedTime="2026-11-22T11:00:00.000Z"
       category="Tech"
-      image="/og-default.png"
+      image="/blog/covers/ai-search-citations-geo-playbook.webp"
       keywords={[
         'AI SEO 2026',
         'generative engine optimization',

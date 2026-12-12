@@ -51,7 +51,7 @@ const WhyChatGPTDoesntRecommendYourHvacCompany: React.FC = () => {
       publishedTime="2026-12-12T13:30:00.000Z"
       modifiedTime="2026-12-12T13:30:00.000Z"
       category="Guide"
-      image="/og-default.png"
+      image="/blog/covers/why-chatgpt-doesnt-recommend-hvac-company.webp"
       keywords={[
         "chatgpt doesn't recommend your hvac company",
         'AI search visibility for HVAC',
@@ -112,6 +112,22 @@ const WhyChatGPTDoesntRecommendYourHvacCompany: React.FC = () => {
 
       <h2>The five reasons HVAC companies get skipped</h2>
 
+      <figure className="my-10">
+        <img
+          src="/blog/covers/hvac-competitor-recommended-ai-search.webp"
+          alt="One HVAC service van lit and visible while a competitor van sits in shadow — how AI search recommends one company and skips another"
+          width={1600}
+          height={1066}
+          loading="lazy"
+          decoding="async"
+          className="w-full rounded-3xl border border-gray-200 dark:border-white/10 shadow-lg"
+        />
+        <figcaption className="mt-3 text-center text-sm text-gray-500 dark:text-gray-400">
+          AI assistants name the HVAC company they can verify. The other one is not rejected — it is simply never
+          mentioned.
+        </figcaption>
+      </figure>
+
       <h3>1. Your hours contradict themselves</h3>
       <p>
         This is the single most common problem we find. A homepage banner says &ldquo;24/7 emergency
@@ -165,6 +181,22 @@ const WhyChatGPTDoesntRecommendYourHvacCompany: React.FC = () => {
       </p>
 
       <h2>A 20-minute self-check you can run today</h2>
+
+      <figure className="my-10">
+        <img
+          src="/blog/covers/hvac-ai-visibility-audit-checklist.webp"
+          alt="Local business AI visibility audit checklist showing hours mismatch, phone verification, review ratings and a visibility score"
+          width={1600}
+          height={903}
+          loading="lazy"
+          decoding="async"
+          className="w-full rounded-3xl border border-gray-200 dark:border-white/10 shadow-lg"
+        />
+        <figcaption className="mt-3 text-center text-sm text-gray-500 dark:text-gray-400">
+          The audit is mostly consistency: hours, phone, address, services and reviews saying the same thing
+          everywhere.
+        </figcaption>
+      </figure>
 
       <div className="my-8 overflow-x-auto rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.02]">
         <table className="w-full min-w-[520px] sm:min-w-0 text-sm border-collapse">

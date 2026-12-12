@@ -38,7 +38,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
         canonical="/blog/sub-second-sales-psychology-architecture-2026"
         type="article"
         publishedTime="2026-10-21T10:00:00Z"
-        image="/blog/subsecond-sales-psychology-2026.svg"
+        image="/blog/covers/sub-second-sales-psychology-architecture-2026.webp"
         faq={faqData}
       />
 

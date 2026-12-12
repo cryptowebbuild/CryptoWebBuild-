@@ -38,15 +38,15 @@ const getContextualImage = (title: string, category: string, providedImage?: str
   const c = category.toLowerCase();
 
   if (t.includes('solana') || t.includes('meme') || c.includes('web3') || t.includes('crypto')) {
-    return 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=80';
+    return '/blog/covers/crypto-seo-guide.webp';
   }
   if (t.includes('marketing') || t.includes('growth') || t.includes('seo') || t.includes('traffic')) {
-    return 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80';
+    return '/blog/covers/woocommerce-to-headless-nextjs-migration-guide.webp';
   }
   if (t.includes('shop') || t.includes('commerce') || c.includes('business') || t.includes('cost')) {
-    return 'https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&w=1200&q=80';
+    return '/blog/covers/shopify-vs-custom-nextjs-2026.webp';
   }
-  return 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80';
+  return '/blog/covers/nextjs-django-fullstack-architecture-2026.webp';
 };
 
 const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({

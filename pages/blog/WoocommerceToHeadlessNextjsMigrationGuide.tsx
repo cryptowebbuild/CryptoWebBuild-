@@ -51,7 +51,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
         canonical="/blog/woocommerce-to-headless-nextjs-migration-guide"
         type="article"
         publishedTime="2026-10-27T08:43:06.471Z"
-        image="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/woocommerce-to-headless-nextjs-migration-guide.webp"
         faq={faqData}
       />
 
@@ -109,7 +109,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/woocommerce-to-headless-nextjs-migration-guide.webp"
           alt="Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

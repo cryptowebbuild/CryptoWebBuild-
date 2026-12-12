@@ -45,7 +45,7 @@ const NagadMerchantApiTokenizedCheckoutNextjs: React.FC = () => {
         canonical="/blog/nagad-merchant-api-tokenized-checkout-nextjs"
         type="article"
         publishedTime="2026-11-09T10:58:37.190Z"
-        image="https://images.unsplash.com/photo-1556742049-0a67e557224f?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/nagad-merchant-api-tokenized-checkout-nextjs.webp"
         faq={faqData}
       />
 
@@ -111,7 +111,7 @@ const NagadMerchantApiTokenizedCheckoutNextjs: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1556742049-0a67e557224f?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/nagad-merchant-api-tokenized-checkout-nextjs.webp"
           alt="Nagad Merchant PG Integration in Next.js 15: Public-Key Cryptography & Instant 1-Click Payments"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

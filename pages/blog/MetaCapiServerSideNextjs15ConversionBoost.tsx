@@ -45,7 +45,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
         canonical="/blog/meta-capi-server-side-nextjs15-conversion-boost"
         type="article"
         publishedTime="2026-11-07T16:46:43.001Z"
-        image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/meta-capi-server-side-nextjs15-conversion-boost.webp"
         faq={faqData}
       />
 
@@ -111,7 +111,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/meta-capi-server-side-nextjs15-conversion-boost.webp"
           alt="Meta Conversions API (CAPI) in Next.js 15: How to Recover 35% Lost Ad Conversions Bypassing iOS 14 Tracking Blockers"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"
