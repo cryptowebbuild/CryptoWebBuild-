@@ -14,15 +14,12 @@ import {
   ArrowRight,
   TrendingUp,
   AlertTriangle,
-  Clock,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
-import BookingModal from '../../components/BookingModal';
 
 const NextJsDjangoArchitecture2026: React.FC = () => {
-  const [isBookingOpen, setIsBookingOpen] = React.useState(false);
 
   const faqData = [
     {
@@ -474,14 +471,13 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
 
-          <button
-            type="button"
-            onClick={() => setIsBookingOpen(true)}
+          <a
+            href="mailto:hello@cryptowebbuild.com?subject=Project%20Scope%20Request%20—%20No%20Call%20Needed"
             className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl hover:opacity-90 transition-opacity text-sm whitespace-nowrap shadow-sm"
           >
-            <Clock className="w-4 h-4 text-indigo-500" />
-            <span>Book 15-Min Strategy Call</span>
-          </button>
+            <MessageSquare className="w-4 h-4 text-indigo-500" />
+            <span>Start by Email — No Call Needed</span>
+          </a>
 
           <a
             href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
@@ -495,7 +491,6 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
         </div>
       </div>
 
-      <BookingModal isOpen={isBookingOpen} onClose={() => setIsBookingOpen(false)} />
     </article>
   );
 };

@@ -14,7 +14,7 @@ const HireUsCTA: React.FC = () => {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 mb-6">
             <span className="flex h-2 w-2 rounded-full bg-green-500 animate-pulse" />
             <span className="text-xs font-bold text-gray-600 dark:text-gray-300 uppercase tracking-widest">
-              Now Booking Projects
+              Now Taking Projects
             </span>
           </div>
 
@@ -35,7 +35,7 @@ const HireUsCTA: React.FC = () => {
               to="/contact"
               className="w-full sm:w-auto min-h-[48px] px-8 py-4 bg-gray-900 dark:bg-white text-white dark:text-slate-900 font-black text-lg rounded-2xl hover:scale-105 transition-transform transition-shadow duration-200 shadow-xl shadow-indigo-500/20 flex items-center justify-center gap-2"
             >
-              Book a Strategy Call
+              Start by Email — No Call Needed
             </Link>
             <a
               href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%27m%20reading%20your%20CryptoWebBuild%20blog%20and%20want%20to%20discuss%20a%20project!"

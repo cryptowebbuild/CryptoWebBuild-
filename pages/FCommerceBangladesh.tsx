@@ -15,7 +15,6 @@ import {
   Users,
 } from 'lucide-react';
 import SEO from '../components/SEO';
-import BookingModal from '../components/BookingModal';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import TrustBadges from '../components/TrustBadges';
 
@@ -28,7 +27,6 @@ const FCommerceBangladesh: React.FC = () => {
     };
   }, []);
 
-  const [isBookingOpen, setIsBookingOpen] = useState(false);
   const [dailyOrders, setDailyOrders] = useState(25);
 
   const monthlyOrders = dailyOrders * 30;
@@ -91,13 +89,12 @@ const FCommerceBangladesh: React.FC = () => {
             <span>সরাসরি হোয়াটসঅ্যাপে কথা বলুন (01618-138820)</span>
           </a>
 
-          <button
-            type="button"
-            onClick={() => setIsBookingOpen(true)}
-            className="py-4 px-6 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-sm sm:text-base hover:opacity-90 transition-opacity"
+          <a
+            href="mailto:hello@cryptowebbuild.com?subject=F-Commerce%20Store%20—%20Written%20Scope%20Request"
+            className="py-4 px-6 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-sm sm:text-base hover:opacity-90 transition-opacity text-center"
           >
-            ১৫ মিনিটের কল বুক করুন
-          </button>
+            ইমেইলে শুরু করুন — কল লাগবে না
+          </a>
         </div>
 
         {/* 4 Proof Pills */}
@@ -282,7 +279,6 @@ const FCommerceBangladesh: React.FC = () => {
         </div>
       </section>
 
-      <BookingModal isOpen={isBookingOpen} onClose={() => setIsBookingOpen(false)} />
     </div>
   );
 };

@@ -710,7 +710,7 @@ const Home: React.FC = () => {
             {
               step: '01',
               title: 'Scope in writing',
-              desc: 'One call or a WhatsApp thread is enough. You get a fixed scope, a fixed price, and the milestones in writing before anything starts.',
+              desc: 'One email or a WhatsApp thread is enough — no call needed. You get a fixed scope, a fixed price, and the milestones in writing before anything starts.',
             },
             {
               step: '02',
