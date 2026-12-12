@@ -128,6 +128,7 @@ const RoofingWebsiteMistakesCostingLeads = lazyWithRetry(() => import('./pages/b
 const OpenClawAIWorkflowAutomation = lazyWithRetry(() => import('./pages/blog/OpenClawAIWorkflowAutomation'));
 const AISEO2026 = lazyWithRetry(() => import('./pages/blog/AISEO2026'));
 const AiSearchCitationsGeoPlaybook = lazyWithRetry(() => import('./pages/blog/AiSearchCitationsGeoPlaybook'));
+const WhyChatGPTDoesntRecommendYourHvacCompany = lazyWithRetry(() => import('./pages/blog/WhyChatGPTDoesntRecommendYourHvacCompany'));
 const LocalServiceWebsiteThatBooksJobs = lazyWithRetry(() => import('./pages/blog/LocalServiceWebsiteThatBooksJobs'));
 const WebsiteCostBangladesh2026 = lazyWithRetry(() => import('./pages/blog/WebsiteCostBangladesh2026'));
 const ShopifyVsCustomNextjs2026 = lazyWithRetry(() => import('./pages/blog/ShopifyVsCustomNextjs2026'));
@@ -220,6 +221,7 @@ const App: React.FC = () => {
           <Route path="/blog/openclaw-ai-workflow-automation" element={<OpenClawAIWorkflowAutomation />} />
           <Route path="/blog/ai-seo-generative-engine-optimization-2026" element={<AISEO2026 />} />
           <Route path="/blog/ai-search-citations-geo-playbook" element={<AiSearchCitationsGeoPlaybook />} />
+          <Route path="/blog/why-chatgpt-doesnt-recommend-your-hvac-company" element={<WhyChatGPTDoesntRecommendYourHvacCompany />} />
           <Route path="/blog/local-service-website-that-books-jobs" element={<LocalServiceWebsiteThatBooksJobs />} />
           <Route path="/blog/website-cost-bangladesh-2026" element={<WebsiteCostBangladesh2026 />} />
           <Route path="/blog/shopify-vs-custom-nextjs-2026" element={<ShopifyVsCustomNextjs2026 />} />

@@ -12,6 +12,25 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'why-chatgpt-doesnt-recommend-your-hvac-company',
+    slug: 'why-chatgpt-doesnt-recommend-your-hvac-company',
+    title: "Why ChatGPT Doesn't Recommend Your HVAC Company",
+    excerpt:
+      "ChatGPT doesn't recommend your HVAC company? Check buyer prompts, hours, GBP, schema and service pages — the AI search visibility fixes that matter.",
+    date: 'Dec 12, 2026',
+    readTime: '7 min read',
+    category: 'Guide',
+    image: '/og-default.png',
+    keywords: [
+      "chatgpt doesn't recommend your hvac company",
+      'AI search visibility for HVAC',
+      'GEO for HVAC companies',
+      'get recommended by ChatGPT',
+      'local business AI visibility',
+      'HVAC marketing AI search',
+    ],
+  },
+  {
     id: 'agency-vs-direct-engineer-2026',
     slug: 'agency-vs-direct-engineer-2026',
     title: 'Agency vs Direct Engineer: What You Pay For in 2026',
