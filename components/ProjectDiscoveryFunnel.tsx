@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Send, MessageSquare, Mail, CheckCircle2, Sparkles, Globe, User, Phone, FileText } from 'lucide-react';
+import { Send, MessageSquare, Mail, CheckCircle2, Sparkles, Globe, User, Phone, FileText, ChevronDown } from 'lucide-react';
 import { CalculatorMetrics } from './LeakedRevenueCalculator';
 
 interface ProjectDiscoveryFunnelProps {
@@ -206,36 +206,42 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               <label htmlFor="brief-budget" className="block text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
                 2. Estimated Budget Tier
               </label>
+              <div className="relative">
               <select
                 id="brief-budget"
                 value={budget}
                 onChange={(e) => setBudget(e.target.value)}
-                className="w-full rounded-xl bg-slate-50 dark:bg-[#090A0F] border border-slate-200 dark:border-white/10 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500"
+                className="w-full rounded-xl bg-slate-50 dark:bg-[#11131A] border border-slate-200 dark:border-white/10 pl-4 pr-11 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500 appearance-none cursor-pointer"
               >
                 {BUDGET_TIERS.map((tier) => (
-                  <option key={tier} value={tier}>
+                  <option key={tier} value={tier} className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     {tier}
                   </option>
                 ))}
               </select>
+              <ChevronDown className="w-4 h-4 text-slate-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+              </div>
             </div>
 
             <div>
               <label htmlFor="brief-timeline" className="block text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
                 3. Target Launch Timeline
               </label>
+              <div className="relative">
               <select
                 id="brief-timeline"
                 value={timeline}
                 onChange={(e) => setTimeline(e.target.value)}
-                className="w-full rounded-xl bg-slate-50 dark:bg-[#090A0F] border border-slate-200 dark:border-white/10 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500"
+                className="w-full rounded-xl bg-slate-50 dark:bg-[#11131A] border border-slate-200 dark:border-white/10 pl-4 pr-11 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500 appearance-none cursor-pointer"
               >
                 {TIMELINES.map((item) => (
-                  <option key={item} value={item}>
+                  <option key={item} value={item} className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     {item}
                   </option>
                 ))}
               </select>
+              <ChevronDown className="w-4 h-4 text-slate-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+              </div>
             </div>
           </div>
 

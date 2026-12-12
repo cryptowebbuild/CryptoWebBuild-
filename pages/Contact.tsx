@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import SEO from '../components/SEO';
 import { Link } from 'react-router-dom';
-import { MessageSquare, Send, Mail, Search, AlertCircle } from 'lucide-react';
+import { MessageSquare, Send, Mail, Search, AlertCircle, ChevronDown } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const [submitting, setSubmitting] = useState(false);
@@ -234,36 +234,39 @@ const Contact: React.FC = () => {
                 >
                   Project Architecture Pillar
                 </label>
+                <div className="relative">
                 <select
                   id="category"
                   name="category"
                   required
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
-                  className="w-full bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-3.5 text-gray-900 dark:text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all text-sm appearance-none cursor-pointer"
+                  className="w-full bg-gray-50 dark:bg-[#11131A] border border-gray-200 dark:border-white/10 rounded-xl pl-5 pr-12 py-3.5 text-gray-900 dark:text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all text-sm appearance-none cursor-pointer"
                 >
-                  <option value="" disabled className="text-gray-400">
+                  <option value="" disabled className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Select architecture type
                   </option>
-                  <option value="1-Click E-Commerce (Next.js 15 + bKash/Stripe + Courier API)">
+                  <option value="1-Click E-Commerce (Next.js 15 + bKash/Stripe + Courier API)" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     1-Click E-Commerce (Next.js 15 + bKash/Stripe + Courier API)
                   </option>
-                  <option value="Full-Stack Web App / Python Django SaaS Platform">
+                  <option value="Full-Stack Web App / Python Django SaaS Platform" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Full-Stack Web App / Python Django SaaS Platform
                   </option>
-                  <option value="GEO / AI Search Visibility Diagnostic ($149, by email, no call)">
+                  <option value="GEO / AI Search Visibility Diagnostic ($149, by email, no call)" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     GEO / AI Search Visibility Diagnostic ($149, by email, no call)
                   </option>
-                  <option value="Technical SEO & 0.4s Google PageSpeed Overhaul">
+                  <option value="Technical SEO & 0.4s Google PageSpeed Overhaul" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Technical SEO &amp; 0.4s Google PageSpeed Overhaul
                   </option>
-                  <option value="24/7 AI Sales Agent & WhatsApp Order Pipeline">
+                  <option value="24/7 AI Sales Agent & WhatsApp Order Pipeline" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     24/7 AI Sales Agent &amp; WhatsApp Order Pipeline
                   </option>
-                  <option value="Web3 & High-Performance Next.js Platform">
+                  <option value="Web3 & High-Performance Next.js Platform" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Web3 &amp; High-Performance Next.js Platform
                   </option>
                 </select>
+                <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                </div>
               </div>
 
               <div className="space-y-2">
@@ -273,33 +276,36 @@ const Contact: React.FC = () => {
                 >
                   Investment Range (USD / BDT)
                 </label>
+                <div className="relative">
                 <select
                   id="budget"
                   name="budget"
                   required
                   value={budget}
                   onChange={(e) => setBudget(e.target.value)}
-                  className="w-full bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-3.5 text-gray-900 dark:text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all text-sm appearance-none cursor-pointer"
+                  className="w-full bg-gray-50 dark:bg-[#11131A] border border-gray-200 dark:border-white/10 rounded-xl pl-5 pr-12 py-3.5 text-gray-900 dark:text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all text-sm appearance-none cursor-pointer"
                 >
-                  <option value="" disabled className="text-gray-400">
+                  <option value="" disabled className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Select your budget range
                   </option>
-                  <option value="$149 GEO Diagnostic (credited toward implementation)">
+                  <option value="$149 GEO Diagnostic (credited toward implementation)" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $149 GEO Diagnostic (credited toward implementation)
                   </option>
-                  <option value="$350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype">
+                  <option value="$350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype
                   </option>
-                  <option value="$750 – $1,800 (৳75,000 – ৳1,80,000) · Full E-Commerce + Courier Automation">
+                  <option value="$750 – $1,800 (৳75,000 – ৳1,80,000) · Full E-Commerce + Courier Automation" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $750 – $1,800 (৳75,000 – ৳1,80,000) · Full E-Commerce + Courier Automation
                   </option>
-                  <option value="$1,800 – $4,500 (৳1,80,000 – ৳4,50,000) · Full-Stack Python/Django SaaS or AI Agent">
+                  <option value="$1,800 – $4,500 (৳1,80,000 – ৳4,50,000) · Full-Stack Python/Django SaaS or AI Agent" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $1,800 – $4,500 (৳1,80,000 – ৳4,50,000) · Full-Stack Python/Django SaaS or AI Agent
                   </option>
-                  <option value="$4,500+ · Enterprise Custom Architecture & Dedicated Retainer">
+                  <option value="$4,500+ · Enterprise Custom Architecture & Dedicated Retainer" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $4,500+ · Enterprise Custom Architecture &amp; Dedicated Retainer
                   </option>
                 </select>
+                <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                </div>
               </div>
 
               <div className="space-y-2">
