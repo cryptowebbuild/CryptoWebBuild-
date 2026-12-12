@@ -555,10 +555,8 @@ import {
 import SEO from '../../components/SEO';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
-import BookingModal from '../../components/BookingModal';
 
 const ${componentName}: React.FC = () => {
-  const [isBookingOpen, setIsBookingOpen] = React.useState(false);
 
   const faqData = ${JSON.stringify(topic.faqs, null, 4)};
   const technicalDeepDiveCode = ${JSON.stringify(topic.technicalDeepDive)};
@@ -787,12 +785,6 @@ const ${componentName}: React.FC = () => {
         </div>
       </section>
 
-      {BookingModal && (
-        <BookingModal
-          isOpen={isBookingOpen}
-          onClose={() => setIsBookingOpen(false)}
-        />
-      )}
     </article>
   );
 };
