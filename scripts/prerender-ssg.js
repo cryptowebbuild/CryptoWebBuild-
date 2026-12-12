@@ -439,6 +439,9 @@ const runSSG = () => {
       description: smartDesc,
       h1: post.title,
       isArticle: true,
+      image: post.image && post.image.startsWith('http')
+        ? post.image
+        : `${BASE_URL}${post.image && post.image.startsWith('/') ? post.image : '/og-default.png'}`,
     };
   });
 
@@ -644,6 +647,18 @@ const crawlableShell = `
       /<meta\s+property="og:url"\s+content=".*?"\s*\/?>/i,
       `<meta property="og:url" content="${canonicalUrl}" />`
     );
+    // Per-page share image: blog posts use their own cover, not the generic default
+    if (meta.image) {
+      const ogImage = escapeHtml(meta.image);
+      const ogType = meta.image.endsWith('.png') ? 'image/png' : 'image/webp';
+      routeHtml = routeHtml
+        .replace(/<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image" content="${ogImage}" />`)
+        .replace(/<meta\s+property="og:image:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:type" content="${ogType}" />`)
+        .replace(/<meta\s+property="og:image:width"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:width" content="1200" />`)
+        .replace(/<meta\s+property="og:image:height"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:height" content="675" />`)
+        .replace(/<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${safeTitle}" />`)
+        .replace(/<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image" content="${ogImage}" />`);
+    }
 
     // Inject static crawlable shell inside #root
     routeHtml = routeHtml.replace('<div id="root"></div>', `<div id="root">${crawlableShell}</div>`);
