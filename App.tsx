@@ -80,6 +80,8 @@ const Web3Development = lazyWithRetry(() => import('./pages/services/Web3Develop
 const CryptoGrowth = lazyWithRetry(() => import('./pages/services/CryptoGrowth'));
 const EcommerceDevelopmentBD = lazyWithRetry(() => import('./pages/services/EcommerceDevelopmentBD'));
 const FCommerceBangladesh = lazyWithRetry(() => import('./pages/FCommerceBangladesh'));
+const GeoAiSearchVisibility = lazyWithRetry(() => import('./pages/services/GeoAiSearchVisibility'));
+const GeoSampleReport = lazyWithRetry(() => import('./pages/GeoSampleReport'));
 
 // --- Case Studies ---
 const TokenLaunch = lazyWithRetry(() => import('./pages/cases/TokenLaunch'));
@@ -170,6 +172,8 @@ const App: React.FC = () => {
           <Route path="/services/web3-development" element={<Web3Development />} />
           <Route path="/services/crypto-growth" element={<CryptoGrowth />} />
           <Route path="/services/ecommerce-development-bangladesh" element={<EcommerceDevelopmentBD />} />
+          <Route path="/services/geo-ai-search-visibility" element={<GeoAiSearchVisibility />} />
+          <Route path="/geo-sample-report" element={<GeoSampleReport />} />
           <Route path="/fcommerce" element={<FCommerceBangladesh />} />
           <Route path="/bangladesh" element={<Navigate to="/fcommerce" replace />} />
 

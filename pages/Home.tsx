@@ -10,19 +10,16 @@ import {
   MessageSquare,
   ExternalLink,
   Star,
-  Calendar,
 } from 'lucide-react';
 import SEO from '../components/SEO';
 import OptimizedImage from '../components/OptimizedImage';
 import EdelMockup from '../components/EdelMockup';
 import ProjectScopeBuilder from '../components/ProjectScopeBuilder';
-import BookingModal from '../components/BookingModal';
 import TrustBadges from '../components/TrustBadges';
 import InstantWebsiteAudit from '../components/InstantWebsiteAudit';
 import SpotlightCard from '../components/SpotlightCard';
 
 const Home: React.FC = () => {
-  const [isBookingOpen, setIsBookingOpen] = React.useState(false);
 
   const featuredCases = [
     {
@@ -114,14 +111,13 @@ const Home: React.FC = () => {
                 <Zap className="w-4 h-4" />
                 <span>Claim 48-Hour Prototype</span>
               </Link>
-              <button
-                type="button"
-                onClick={() => setIsBookingOpen(true)}
+              <Link
+                to="/services/geo-ai-search-visibility"
                 className="w-full sm:w-auto min-h-[48px] flex items-center justify-center gap-2 px-6 py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl hover:opacity-90 transition-opacity text-sm whitespace-nowrap shadow-sm"
               >
-                <Calendar className="w-4 h-4 text-indigo-500 dark:text-indigo-600" />
-                <span>15-Min Strategy Call</span>
-              </button>
+                <Search className="w-4 h-4 text-indigo-500 dark:text-indigo-600" />
+                <span>$149 GEO Diagnostic — No Call</span>
+              </Link>
             </div>
 
             {/* Subtle WhatsApp & Availability Status */}
@@ -129,9 +125,6 @@ const Home: React.FC = () => {
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
               <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01618-138820</strong> · Available for December 2026</span>
             </div>
-
-            {/* Booking Modal */}
-            <BookingModal isOpen={isBookingOpen} onClose={() => setIsBookingOpen(false)} />
 
             {/* 4 Crisp Key Proof Metrics */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-200 dark:border-white/[0.07] w-full tabular-nums">
@@ -317,7 +310,7 @@ const Home: React.FC = () => {
         <TrustBadges />
       </section>
 
-      {/* STAGE 2: 3 CORE ENGINEERING SERVICES — ARCHITECTURAL SUBSTANCE (NO CHECKLIST CLUTTER) */}
+      {/* STAGE 2: 4 CORE ENGINEERING SERVICES — ARCHITECTURAL SUBSTANCE (NO CHECKLIST CLUTTER) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 cv-auto space-y-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
@@ -328,7 +321,7 @@ const Home: React.FC = () => {
               className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight"
               style={{ textWrap: 'balance' }}
             >
-              Three Systems Engineered for Direct ROI.
+              Four Systems Engineered for Direct ROI.
             </h2>
           </div>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
@@ -336,7 +329,7 @@ const Home: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
           {[
             {
               icon: Code2,
@@ -357,8 +350,17 @@ const Home: React.FC = () => {
               cta: 'Explore SEO System',
             },
             {
+              icon: Search,
+              badge: '03 · GEO / AI Visibility',
+              title: 'GEO Diagnostic — $149, No Call',
+              desc: 'Why does AI recommend your competitor? Written diagnostic for local service businesses: 20 buyer prompts, competitor citation log, schema/GBP audit — by email.',
+              tech: ['$149 Diagnostic', '$599 Implementation', 'Sample Report'],
+              link: '/services/geo-ai-search-visibility',
+              cta: 'Get the GEO Diagnostic',
+            },
+            {
               icon: Bot,
-              badge: '03 · Autonomous AI',
+              badge: '04 · Autonomous AI',
               title: '24/7 WhatsApp & Web Order Pipelines',
               desc: 'Custom automated workflows and catalog-trained assistants that reply in 0.6s, qualify leads, and confirm orders 24/7.',
               tech: ['WhatsApp & Telegram RAG', 'Automated Order Verification', 'Zero SaaS Markup'],
@@ -824,14 +826,13 @@ const Home: React.FC = () => {
               <span>Claim 48-Hour Prototype</span>
             </Link>
 
-            <button
-              type="button"
-              onClick={() => setIsBookingOpen(true)}
+            <Link
+              to="/services/geo-ai-search-visibility"
               className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl hover:opacity-90 transition-opacity text-sm sm:text-base whitespace-nowrap shadow-sm"
             >
-              <Calendar className="w-4 h-4 text-indigo-500 dark:text-indigo-600" />
-              <span>15-Min Strategy Call</span>
-            </button>
+              <Search className="w-4 h-4 text-indigo-500 dark:text-indigo-600" />
+              <span>$149 GEO Diagnostic — No Call</span>
+            </Link>
 
             <a
               href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"

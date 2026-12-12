@@ -14,6 +14,8 @@ const staticRoutes = [
   '/services/crypto-growth',
   '/services/ai-automation',
   '/services/ecommerce-development-bangladesh',
+  '/services/geo-ai-search-visibility',
+  '/geo-sample-report',
   '/fcommerce',
   '/projects',
   '/justimagine',

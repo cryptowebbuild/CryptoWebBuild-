@@ -45,6 +45,8 @@ const staticRoutes = [
   '/services/crypto-growth',
   '/services/ai-automation',
   '/services/ecommerce-development-bangladesh',
+  '/services/geo-ai-search-visibility',
+  '/geo-sample-report',
   '/fcommerce',
   '/projects',
   '/justimagine',
@@ -76,6 +78,7 @@ const SERVICE_LINKS = [
   { href: '/services/web3-development', label: 'Full-Stack Web & Web3 Development' },
   { href: '/services/crypto-growth', label: '100/100 Technical SEO & Growth' },
   { href: '/services/ai-automation', label: 'RAG AI Agents & Automation' },
+  { href: '/services/geo-ai-search-visibility', label: 'GEO / AI Search Visibility Diagnostic ($149, no call)' },
 ];
 
 const CASE_STUDY_LINKS = [
@@ -228,9 +231,19 @@ const routeMeta = {
     description: 'Start your project with Principal Engineer Sagor Ahamed. 48-hour live staging prototype. Pay 50% only after live testing.',
     h1: 'Claim Your 48-Hour Live Staging Prototype',
   },
+  '/services/geo-ai-search-visibility': {
+    title: 'GEO Diagnostic $149 — AI Search Visibility | CryptoWebBuild',
+    description: 'Why does AI recommend your competitor? $149 written GEO diagnostic for local service businesses: 20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fixes. Implementation $599, deep $999, monitoring $149/month. By email, no call needed. No guarantee of citations or rankings.',
+    h1: 'Why does AI recommend your competitor instead of you?',
+  },
+  '/geo-sample-report': {
+    title: 'Sample GEO Diagnostic Report | CryptoWebBuild',
+    description: 'Labelled sample GEO diagnostic built from public evidence only — entity ambiguity, hours conflicts, buyer-prompt test design, prioritized fixes. Not a client result. Diagnostic $149 by email, no call.',
+    h1: 'Sample GEO Diagnostic — Ellis Air Conditioning & Heating, Dallas TX',
+  },
   '/pricing': {
     title: 'Pricing and Instant Estimate | CryptoWebBuild',
-    description: 'Module pricing in USD and BDT for Next.js storefronts, checkout, Django, SEO, and automation. Fixed quote after a 15-minute scope call.',
+    description: 'Module pricing in USD and BDT for Next.js storefronts, checkout, Django, SEO, and automation. GEO diagnostic $149, implementation $599, deep $999, monitoring $149/month. Fixed quote after written scope confirmation by email — no call needed.',
     h1: 'Price it before you talk to me.',
   },
   '/faq': {
@@ -486,6 +499,19 @@ const runSSG = () => {
             <li><a href="/blog" class="font-bold hover:underline">Browse All ${blogPosts.length} Engineering Articles →</a></li>
           </ul>
         </section>`;
+    } else if (route === '/services/geo-ai-search-visibility' || route === '/pricing' || route === '/geo-sample-report') {
+      extraLinksSection = `
+        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white">GEO / AI Search Visibility — pricing</h2>
+          <ul class="space-y-2 text-sm">
+            <li><strong>GEO Diagnostic — $149</strong> (credited toward implementation within 14 days): 20 buyer prompts logged, competitor mention/citation log, website/Google Business Profile/schema audit, prioritized fix list.</li>
+            <li><strong>GEO Implementation — $599</strong>: one location, up to 10 priority pages.</li>
+            <li><strong>GEO Deep + Monitoring Start — $999</strong>: up to 40 prompts, up to 20 priority pages.</li>
+            <li><strong>GEO Monitoring — $149/month</strong>: monthly retest, cancel anytime.</li>
+          </ul>
+          <p class="text-sm">No call needed — everything by email: <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a>. No guarantee of AI citations, rankings, traffic or revenue.</p>
+          <p class="text-sm"><a href="/services/geo-ai-search-visibility" class="font-bold underline">GEO service page</a> · <a href="/geo-sample-report" class="font-bold underline">Sample GEO report (labelled sample, not a client result)</a> · <a href="/pricing" class="font-bold underline">Pricing</a></p>
+        </section>`;
     } else if (route === '/projects') {
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10">
@@ -537,6 +563,7 @@ const crawlableShell = `
             <a href="/services/crypto-growth" class="hover:underline">Technical SEO</a>
             <a href="/services/ai-automation" class="hover:underline">AI Automation</a>
             <a href="/services/ecommerce-development-bangladesh" class="hover:underline">1-Click E-Commerce</a>
+            <a href="/services/geo-ai-search-visibility" class="hover:underline">GEO Diagnostic $149</a>
             <a href="/fcommerce" class="hover:underline">BD F-Commerce</a>
             <a href="/projects" class="hover:underline">Work</a>
             <a href="/blog" class="hover:underline">Blog</a>
@@ -556,7 +583,7 @@ const crawlableShell = `
             <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap gap-4 text-xs">
               <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a>
               <span>·</span>
-              <a href="https://cal.com/cryptowebbuilddev/15min" class="font-bold underline">Book 15-Min Strategy Call</a>
+              <a href="/services/geo-ai-search-visibility" class="font-bold underline">$149 GEO Diagnostic — by email, no call</a>
               <span>·</span>
               <a href="/contact" class="font-bold underline">Claim 48-Hour Staging Prototype (50/50 Terms)</a>
             </div>

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { X, MessageSquare, Zap, ArrowRight, ExternalLink, Clock, DollarSign, Calendar } from 'lucide-react';
+import { X, MessageSquare, Zap, ArrowRight, ExternalLink, Clock, DollarSign, Search } from 'lucide-react';
 
 interface ServiceEstimate {
   id: string;
@@ -155,15 +155,14 @@ export const FloatingChatWidget: React.FC = () => {
               </a>
 
               <div className="grid grid-cols-2 gap-2">
-                <a
-                  href="https://cal.com/cryptowebbuilddev/15min"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/services/geo-ai-search-visibility"
+                  onClick={() => setIsOpen(false)}
                   className="py-2.5 px-3 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 text-slate-900 dark:text-white font-semibold text-xs flex items-center justify-center gap-1.5 border border-slate-200 dark:border-white/10 transition-colors whitespace-nowrap"
                 >
-                  <Calendar className="w-3.5 h-3.5 text-indigo-500" />
-                  <span>Book Call</span>
-                </a>
+                  <Search className="w-3.5 h-3.5 text-indigo-500" />
+                  <span>GEO $149</span>
+                </Link>
                 <Link
                   to="/contact"
                   onClick={() => setIsOpen(false)}

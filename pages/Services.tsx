@@ -7,7 +7,7 @@ const Services: React.FC = () => {
     <div className="container mx-auto px-6 min-h-screen">
       <SEO
         title="Full-Stack Web, SEO & AI Automation Services | CryptoWebBuild"
-        description="Explore our full-stack web engineering (Python/Django, React, Next.js), Technical SEO, E-commerce funnels, and 24/7 autonomous AI Agent services."
+        description="GEO / AI search visibility diagnostic ($149, by email, no call), full-stack web engineering, Technical SEO, E-commerce funnels, and 24/7 autonomous AI Agent services."
         keywords={[
           'Full-Stack Web Development Services',
           'Python Django Agency',
@@ -37,6 +37,48 @@ const Services: React.FC = () => {
       </div>
 
       <div className="grid lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
+        {/* Card 0: GEO / AI Search Visibility */}
+        <div
+          className="group relative rounded-[32px] p-8 md:p-12 overflow-hidden bg-white dark:bg-[#020617] glass-panel border border-cyan-500/30 hover:border-cyan-500/60 transition-all duration-500 gpu-accelerated animate-slide-up shadow-sm hover:shadow-2xl hover:shadow-cyan-500/10"
+          style={{ animationDelay: '0.05s' }}
+        >
+          <div className="relative z-10">
+            <div className="inline-block px-3 py-1 mb-4 rounded-full bg-cyan-100 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 text-xs font-bold uppercase tracking-wider">
+              New · By email, no call
+            </div>
+            <h2 className="font-display text-3xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              GEO / AI Search Visibility — $149 Diagnostic
+            </h2>
+            <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed text-lg font-medium">
+              Why does AI recommend your competitor instead of you? Written diagnostic for local service
+              businesses: 20 buyer prompts logged, competitor citation log, website/GBP/schema audit and
+              prioritized fixes. $149 credited toward $599 implementation; $999 deep package; $149/month
+              monitoring. No guarantee of citations or rankings — dated evidence, not promises.
+            </p>
+            <div className="flex flex-wrap gap-3 mb-6">
+              {['$149 Diagnostic', '20 Buyer Prompts', 'Competitor Citations', 'No Call Needed'].map((tag) => (
+                <span
+                  key={tag}
+                  className="px-4 py-1.5 bg-gray-100 dark:bg-white/5 rounded-full text-sm font-bold text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-white/5"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+            <div className="flex flex-col sm:flex-row gap-4 text-sm font-bold mt-8 pt-6 border-t border-gray-100 dark:border-white/10">
+              <Link to="/services/geo-ai-search-visibility" className="flex items-center text-cyan-600 dark:text-cyan-400 hover:text-cyan-500 transition-colors">
+                <span className="bg-cyan-100 dark:bg-cyan-900/30 px-2 py-0.5 rounded mr-2 text-xs uppercase">Service</span>
+                GEO Diagnostic →
+              </Link>
+              <Link to="/geo-sample-report" className="flex items-center text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">
+                <span className="bg-gray-100 dark:bg-white/10 px-2 py-0.5 rounded mr-2 text-xs uppercase">Sample</span>
+                Sample Report →
+              </Link>
+            </div>
+          </div>
+        </div>
+
+
         {/* Card 1: AI Community & Business Guardians */}
         <div
           className="group relative rounded-[32px] p-8 md:p-12 overflow-hidden bg-white dark:bg-[#020617] glass-panel border border-gray-200 dark:border-white/5 hover:border-purple-500/30 transition-all duration-500 gpu-accelerated animate-slide-up shadow-sm hover:shadow-2xl hover:shadow-purple-500/10"
