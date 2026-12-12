@@ -62,7 +62,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
         canonical="/blog/nextjs-django-fullstack-architecture-2026"
         type="article"
         publishedTime="2026-10-24T12:00:00Z"
-        image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/nextjs-django-fullstack-architecture-2026.webp"
         faq={faqData}
       />
 
@@ -106,7 +106,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
       {/* High-Resolution Architecture Banner */}
       <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 mb-12 bg-slate-900 shadow-2xl">
         <img
-          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/nextjs-django-fullstack-architecture-2026.webp"
           alt="High-performance cloud server architecture running Next.js 15 and Python Django"
           width={1200}
           height={630}

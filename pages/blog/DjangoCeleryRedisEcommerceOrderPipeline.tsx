@@ -51,7 +51,7 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
         canonical="/blog/django-celery-redis-ecommerce-order-pipeline"
         type="article"
         publishedTime="2026-10-25T04:59:20.450Z"
-        image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/django-celery-redis-ecommerce-order-pipeline.webp"
         faq={faqData}
       />
 
@@ -109,7 +109,7 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/django-celery-redis-ecommerce-order-pipeline.webp"
           alt="Django, Celery & Redis: Architecting Asynchronous Order Pipelines That Never Drop Flash-Sale Orders in 2026"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"

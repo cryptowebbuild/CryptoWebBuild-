@@ -35,7 +35,7 @@ const SolanaMemeCoinGuide: React.FC = () => {
       publishedTime="2026-02-22"
       category="Solana Development"
       // Note: Layout calculates readTime automatically (~30-35 min read)
-      image="https://images.unsplash.com/photo-1642104704074-907c0698cbd9?q=90&w=2000&auto=format&fit=crop" // Solana/Chain Context
+      image="/blog/covers/solana-meme-coin-guide.webp" // Solana/Chain Context
       keywords={[
         'create solana token 2026', 
         'solana token-2022 guide', 

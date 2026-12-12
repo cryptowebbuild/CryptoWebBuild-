@@ -39,7 +39,7 @@ const BangladeshFCommerceToWebsiteMigrationGuide2026: React.FC = () => {
       description="Stop losing sales to 'Inbox for Price' chaos and manual chat replies. Discover how leading Bangladeshi fashion and jewelry brands use sub-second 1-click websites with automated bKash and Steadfast courier integration."
       publishedTime="2026-10-21"
       category="Business Strategy"
-      image="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&fm=webp&q=80"
+      image="/blog/covers/bangladesh-fcommerce-to-website-migration-guide-2026.webp"
       keywords={[
         'Bangladesh F-Commerce Website',
         '1-Click Checkout bKash',

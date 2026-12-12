@@ -20,7 +20,7 @@ const PresaleGuide: React.FC = () => {
       publishedTime="2026-02-15"
       category="Launch Strategy"
       // Note: Layout calculates readTime automatically (~30-35 min read)
-      image="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200" // Launch/Capital Context
+      image="/blog/covers/presale-guide.webp" // Launch/Capital Context
       keywords={[
         'crypto presale guide 2026', 
         'how to launch on pinksale', 

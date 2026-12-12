@@ -34,7 +34,7 @@ const DecentralizedAIStack: React.FC = () => {
       description="Discover how elite founders build sovereign, decentralized AI stacks in 2026. Learn why combining Web3 architecture with autonomous agents is the future."
       publishedTime="2026-06-25T00:00:00.000Z"
       category="Tech"
-      image="https://images.unsplash.com/photo-1639322537228-f710d846310a"
+      image="/blog/covers/decentralized-ai-stack-web3-infrastructure-2026.webp"
       keywords={['Decentralized AI Stack', 'Web3 Infrastructure', 'Autonomous AI Agents', 'Sovereign AI', 'Tech Founders 2026', 'AI Smart Contracts']}
       canonical="https://cryptowebbuild.com/blog/decentralized-ai-stack-web3-infrastructure-2026"
       faq={faqData}

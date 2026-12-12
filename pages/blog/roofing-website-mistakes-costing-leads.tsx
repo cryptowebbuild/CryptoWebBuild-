@@ -34,7 +34,7 @@ const RoofingWebsiteMistakesCostingLeads: React.FC = () => {
       description="A practical guide for roofing companies that want more calls, more estimate requests, and better SEO. Learn the biggest website mistakes hurting trust, rankings, and conversions."
       publishedTime="2026-04-03"
       category="Business Strategy"
-      image="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+      image="/blog/covers/roofing-website-mistakes-costing-leads.webp"
       keywords={[
         'roofing website mistakes',
         'roofing company website seo',

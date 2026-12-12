@@ -26,6 +26,11 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
   const [hasError, setHasError] = useState(false);
 
   let optimizedSrc = src;
+  // Local blog covers ship a -800 variant: let small screens load the light file.
+  const localCover = src.match(/^(\/blog\/covers\/.+)\.webp$/);
+  const srcSet = localCover
+    ? `${localCover[1]}-800.webp 800w, ${src} 1200w`
+    : undefined;
   if (src.includes('images.unsplash.com')) {
     try {
       const u = new URL(src);
@@ -57,6 +62,8 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
       {!hasError ? (
         <img
           src={optimizedSrc}
+          srcSet={srcSet}
+          sizes={srcSet ? '(max-width: 768px) 100vw, 1200px' : undefined}
           alt={alt}
           width={width}
           height={height}

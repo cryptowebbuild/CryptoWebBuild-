@@ -39,7 +39,7 @@ const HowToAutomateEcommerceWhatsAppAIAgents: React.FC = () => {
       description="Stop losing late-night sales to slow customer support. Discover how custom RAG-trained WhatsApp AI agents automate product recommendations, order tracking, and 1-click checkout 24/7."
       publishedTime="2026-10-21"
       category="Tech"
-      image="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+      image="/blog/covers/how-to-automate-ecommerce-orders-whatsapp-ai-agents.webp"
       keywords={[
         'WhatsApp AI Agent E-Commerce',
         'RAG AI Automation',

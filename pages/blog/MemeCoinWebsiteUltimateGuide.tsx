@@ -39,7 +39,7 @@ const MemeCoinWebsiteUltimateGuide: React.FC = () => {
       description="A deep-dive, 3,000-word guide for crypto founders on how to build high-performance, conversion-optimized meme coin websites that scream legitimacy and attract whales."
       publishedTime="2024-05-20"
       category="Web3 Design"
-      image="https://images.unsplash.com/photo-1621416894569-0f39ed31d247" // Crypto theme
+      image="/blog/covers/meme-coin-website-ultimate-guide.webp" // Crypto theme
       keywords={[
         'meme coin website development',
         'how to build a crypto presale website',

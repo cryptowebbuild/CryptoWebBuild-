@@ -51,7 +51,7 @@ const ShopifyVsCustomNextjs2026: React.FC = () => {
       publishedTime="2026-11-22T14:00:00.000Z"
       modifiedTime="2026-11-22T14:00:00.000Z"
       category="Business"
-      image="/projects/shopfast.webp"
+      image="/blog/covers/shopify-vs-custom-nextjs-2026.webp"
       keywords={[
         'Shopify vs custom website',
         'Shopify vs Next.js storefront',

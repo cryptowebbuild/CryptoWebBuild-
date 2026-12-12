@@ -51,7 +51,7 @@ const LocalServiceWebsiteThatBooksJobs: React.FC = () => {
       publishedTime="2026-11-22T10:00:00.000Z"
       modifiedTime="2026-11-22T10:00:00.000Z"
       category="Guide"
-      image="/projects/justimagine-hero.webp"
+      image="/blog/covers/local-service-website-that-books-jobs.webp"
       keywords={[
         'local service website design',
         'plumber website that generates leads',

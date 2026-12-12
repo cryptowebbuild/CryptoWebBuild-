@@ -20,7 +20,7 @@ const MemeCoinFeatures: React.FC = () => {
       publishedTime="2026-02-20"
       category="Design & UX"
       // Note: Layout calculates readTime automatically (~25-30 min read)
-      image="https://images.unsplash.com/photo-1636587224433-3cd253788c40" // Crypto/Meme Context
+      image="/blog/covers/meme-coin-website-features.webp" // Crypto/Meme Context
       keywords={[
         'meme coin website design', 
         'crypto landing page features', 

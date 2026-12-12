@@ -20,7 +20,7 @@ const CryptoSEO: React.FC = () => {
       publishedTime="2026-02-15"
       category="Growth Strategy"
       // Note: Layout calculates readTime automatically (~25-30 min read)
-      image="https://images.unsplash.com/photo-1652337036505-6f5052a69b70" // Analytics/Graph Context
+      image="/blog/covers/crypto-seo-guide.webp" // Analytics/Graph Context
       keywords={[
         'crypto seo agency', 
         'programmatic seo crypto', 

@@ -37,7 +37,7 @@ const AISEO2026: React.FC = () => {
       publishedTime="2026-05-10T00:00:00.000Z"
       readTime="12 min read"
       category="Tech"
-      image="https://images.unsplash.com/photo-1677442136019-21780ecad995"
+      image="/blog/covers/ai-seo-generative-engine-optimization-2026.webp"
       keywords={['AI SEO 2026', 'Generative Engine Optimization', 'GEO', 'AI Overviews', 'Web3 SEO', 'SaaS SEO', 'Technical SEO']}
       canonical="https://cryptowebbuild.com/blog/ai-seo-generative-engine-optimization-2026"
       faq={faqData}

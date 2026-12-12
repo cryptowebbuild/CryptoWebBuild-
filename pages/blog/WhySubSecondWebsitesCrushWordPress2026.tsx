@@ -39,7 +39,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
       description="Discover why top E-Commerce brands and local businesses are ditching bloated WordPress & Shopify templates for sub-second Next.js architectures. Real benchmarks, conversion math, and engineering truths."
       publishedTime="2026-10-21"
       category="Business Strategy"
-      image="https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&w=1200&q=80"
+      image="/blog/covers/why-sub-second-websites-crush-wordpress-ecommerce-2026.webp"
       keywords={[
         'Sub-Second Website Speed',
         'Headless E-Commerce 2026',

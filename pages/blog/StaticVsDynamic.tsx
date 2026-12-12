@@ -20,7 +20,7 @@ const StaticVsDynamic: React.FC = () => {
       publishedTime="2026-02-28"
       category="Tech Strategy"
       // Note: Layout calculates readTime automatically (~30-35 min read)
-      image="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200" // Coding/Security Context
+      image="/blog/covers/static-vs-dynamic-website.webp" // Coding/Security Context
       keywords={[
         'static vs dynamic website crypto', 
         'wordpress security risks web3', 

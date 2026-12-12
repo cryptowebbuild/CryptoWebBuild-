@@ -18,7 +18,7 @@ const OpenClawAIWorkflowAutomation: React.FC = () => {
       description="Scale your business effortlessly. Learn how OpenClaw AI agents can automate B2B lead generation, web research, and manual daily workflows to save hundreds of hours."
       publishedTime="2026-04-25"
       category="Business Strategy"
-      image="https://images.unsplash.com/photo-1555255707-c07966088b7b"
+      image="/blog/covers/openclaw-ai-workflow-automation.webp"
       keywords={[
         'OpenClaw AI',
         'AI workflow automation',

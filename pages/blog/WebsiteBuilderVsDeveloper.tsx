@@ -20,7 +20,7 @@ const WebsiteBuilderVsDeveloper: React.FC = () => {
       publishedTime="2026-03-01"
       category="Business Strategy"
       // Note: Layout calculates readTime automatically (~25-30 min read)
-      image="https://images.unsplash.com/photo-1519389950473-47ba0277781c" // Engineering/Blueprint Context
+      image="/blog/covers/website-builder-vs-developer.webp" // Engineering/Blueprint Context
       keywords={[
         'website builder vs developer 2026', 
         'wix vs nextjs for crypto', 

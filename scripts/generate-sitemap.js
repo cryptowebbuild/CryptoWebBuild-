@@ -1,104 +1,127 @@
 import fs from 'fs';
 import path from 'path';
 
-// Define the Base URL
-const BASE_URL = 'https://cryptowebbuild.com';
+// Sitemap generator — every indexable route, clean priority tiers,
+// blog lastmod from the post's real publish date.
+//
+// Deliberately excluded (non-indexable):
+//   /thank-you  — post-conversion page
+//   /404        — not-found page
+//   /bangladesh — redirect to /fcommerce
+//   /videos     — redirect to /projects
+//   *           — catch-all 404
 
-// Define your static routes
+const BASE_URL = 'https://cryptowebbuild.com';
+const today = new Date().toISOString().split('T')[0];
+
+// Static routes with priority tiers.
+// [route, priority, changefreq]
 const staticRoutes = [
-  '/',
-  '/about',
-  '/services',
-  '/pricing',
-  '/services/web3-development',
-  '/services/crypto-growth',
-  '/services/ai-automation',
-  '/services/ecommerce-development-bangladesh',
-  '/services/geo-ai-search-visibility',
-  '/geo-sample-report',
-  '/fcommerce',
-  '/projects',
-  '/justimagine',
-  '/blog',
-  '/contact',
-  '/faq',
-  '/privacy',
-  '/terms',
-  // Case Studies
-  '/tokenlaunch',
-  '/memecoinsite',
-  '/shopfast',
-  '/autogithub',
-  '/gigasolana',
-  '/newsphotocard',
-  '/nexusweb3',
-  '/auracommerce',
-  '/apexagency',
-  '/vanguardsaas',
-  '/solananft',
-  '/clickrunclaw',
+  ['/', '1.0', 'weekly'],
+  // Core offer pages
+  ['/services/geo-ai-search-visibility', '0.9', 'monthly'],
+  ['/geo-sample-report', '0.8', 'monthly'],
+  ['/services', '0.9', 'monthly'],
+  ['/pricing', '0.9', 'monthly'],
+  ['/services/ai-automation', '0.8', 'monthly'],
+  ['/services/ecommerce-development-bangladesh', '0.8', 'monthly'],
+  ['/services/web3-development', '0.8', 'monthly'],
+  ['/services/crypto-growth', '0.8', 'monthly'],
+  ['/fcommerce', '0.8', 'monthly'],
+  // Company / conversion
+  ['/about', '0.8', 'monthly'],
+  ['/projects', '0.8', 'monthly'],
+  ['/contact', '0.8', 'monthly'],
+  ['/blog', '0.8', 'weekly'],
+  ['/faq', '0.7', 'monthly'],
+  ['/justimagine', '0.7', 'monthly'],
+  // Case studies / shipped products
+  ['/clickrunclaw', '0.7', 'monthly'],
+  ['/tokenlaunch', '0.6', 'monthly'],
+  ['/memecoinsite', '0.6', 'monthly'],
+  ['/shopfast', '0.6', 'monthly'],
+  ['/autogithub', '0.6', 'monthly'],
+  ['/gigasolana', '0.6', 'monthly'],
+  ['/newsphotocard', '0.6', 'monthly'],
+  ['/nexusweb3', '0.6', 'monthly'],
+  ['/auracommerce', '0.6', 'monthly'],
+  ['/apexagency', '0.6', 'monthly'],
+  ['/vanguardsaas', '0.6', 'monthly'],
+  ['/solananft', '0.6', 'monthly'],
+  // Legal
+  ['/privacy', '0.3', 'yearly'],
+  ['/terms', '0.3', 'yearly'],
 ];
 
-// Read blog posts dynamically from data/blogPosts.ts
+// Blog posts from data/blogPosts.ts — slug + real publish date per entry.
 const blogPostsPath = path.resolve('data/blogPosts.ts');
 let blogRoutes = [];
 
 try {
   const content = fs.readFileSync(blogPostsPath, 'utf-8');
-  // Regex to extract slugs from the TS object structure
-  // Looks for: slug: 'some-slug-value'
-  const slugRegex = /slug:\s*['"]([^'"]+)['"]/g;
+  // Each entry: slug: '...' ... date: 'Dec 12, 2026' (date follows slug)
+  const entryRegex = /slug:\s*['"]([^'"]+)['"][\s\S]*?date:\s*['"]([^'"]+)['"]/g;
   let match;
 
-  while ((match = slugRegex.exec(content)) !== null) {
-    if (match[1]) {
-      blogRoutes.push(`/blog/${match[1]}`);
-    }
+  while ((match = entryRegex.exec(content)) !== null) {
+    const [, slug, dateStr] = match;
+    const parsed = new Date(dateStr);
+    const lastmod = Number.isNaN(parsed.getTime())
+      ? today
+      : parsed.toISOString().split('T')[0];
+    blogRoutes.push({ route: `/blog/${slug}`, lastmod });
   }
 
   console.log(`✅ Found ${blogRoutes.length} blog posts.`);
 } catch (error) {
   console.error('❌ Error reading blogPosts.ts:', error);
-  // Fallback to hardcoded list if file read fails (though it shouldn't)
-  blogRoutes = [
-    '/blog/crypto-seo-guide',
-    '/blog/presale-guide',
-    '/blog/solana-meme-coin-guide',
-    '/blog/crypto-marketing-guide',
-    '/blog/best-website-developer',
-    '/blog/crypto-website-cost',
-    '/blog/static-vs-dynamic-website',
-    '/blog/meme-coin-website-features',
-    '/blog/crypto-project',
-    '/blog/website-builder-vs-developer'
-  ];
+  blogRoutes = [];
 }
 
-const routes = [...staticRoutes, ...blogRoutes];
+const urls = [
+  ...staticRoutes.map(([route, priority, changefreq]) => ({
+    route,
+    priority,
+    changefreq,
+    lastmod: today,
+  })),
+  ...blogRoutes.map(({ route, lastmod }) => ({
+    route,
+    priority: '0.7',
+    changefreq: 'monthly',
+    lastmod,
+  })),
+];
 
-const generateSitemap = () => {
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+// Dedupe defensively, keep first occurrence.
+const seen = new Set();
+const uniqueUrls = urls.filter(({ route }) => {
+  if (seen.has(route)) return false;
+  seen.add(route);
+  return true;
+});
+
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes
-  .map((route) => {
-    return `  <url>
-    <loc>${BASE_URL}${route === '/' ? '/' : route}</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
-    <changefreq>${route === '/' ? 'weekly' : 'monthly'}</changefreq>
-    <priority>${route === '/' ? '1.0' : '0.8'}</priority>
-  </url>`;
-  })
+${uniqueUrls
+  .map(
+    ({ route, priority, changefreq, lastmod }) => `  <url>
+    <loc>${BASE_URL}${route}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${changefreq}</changefreq>
+    <priority>${priority}</priority>
+  </url>`,
+  )
   .join('\n')}
-</urlset>`;
+</urlset>
+`;
 
-  // Handle distinct public folder path depending on where script is run
-  const publicDir = path.resolve('public');
-  if (!fs.existsSync(publicDir)) {
-      fs.mkdirSync(publicDir);
-  }
+const publicDir = path.resolve('public');
+if (!fs.existsSync(publicDir)) {
+  fs.mkdirSync(publicDir);
+}
 
-  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemap);
-  console.log('✅ Sitemap generated successfully with correct /blog paths!');
-};
-
-generateSitemap();
+fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemap);
+console.log(
+  `✅ Sitemap generated: ${uniqueUrls.length} URLs (${staticRoutes.length} static + ${blogRoutes.length} blog).`,
+);

@@ -51,7 +51,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
         canonical="/blog/bkash-tokenized-checkout-nextjs-api-integration"
         type="article"
         publishedTime="2026-10-25T05:23:07.715Z"
-        image="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&fm=webp&q=80"
+        image="/blog/covers/bkash-tokenized-checkout-nextjs-api-integration.webp"
         faq={faqData}
       />
 
@@ -109,7 +109,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
       {/* Featured Header Visual */}
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
-          src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&fm=webp&q=80"
+          src="/blog/covers/bkash-tokenized-checkout-nextjs-api-integration.webp"
           alt="bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"
