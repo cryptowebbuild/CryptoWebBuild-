@@ -82,6 +82,7 @@ const EcommerceDevelopmentBD = lazyWithRetry(() => import('./pages/services/Ecom
 const FCommerceBangladesh = lazyWithRetry(() => import('./pages/FCommerceBangladesh'));
 const GeoAiSearchVisibility = lazyWithRetry(() => import('./pages/services/GeoAiSearchVisibility'));
 const GeoSampleReport = lazyWithRetry(() => import('./pages/GeoSampleReport'));
+const AsyncAiVisibilityAudit = lazyWithRetry(() => import('./pages/services/AsyncAiVisibilityAudit'));
 
 // --- Case Studies ---
 const TokenLaunch = lazyWithRetry(() => import('./pages/cases/TokenLaunch'));
@@ -178,6 +179,7 @@ const App: React.FC = () => {
           <Route path="/services/ecommerce-development-bangladesh" element={<EcommerceDevelopmentBD />} />
           <Route path="/services/geo-ai-search-visibility" element={<GeoAiSearchVisibility />} />
           <Route path="/geo-sample-report" element={<GeoSampleReport />} />
+          <Route path="/services/async-ai-search-visibility-audit" element={<AsyncAiVisibilityAudit />} />
           <Route path="/fcommerce" element={<FCommerceBangladesh />} />
           <Route path="/bangladesh" element={<Navigate to="/fcommerce" replace />} />
 

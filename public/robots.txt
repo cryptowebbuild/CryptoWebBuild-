@@ -7,7 +7,17 @@ Disallow: /cgi-bin/
 # AI and LLM Search Engine Crawlers
 User-agent: GPTBot
 Allow: /
+User-agent: OAI-SearchBot
+Allow: /
 User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Applebot-Extended
 Allow: /
 User-agent: Google-Extended
 Allow: /
@@ -28,5 +38,5 @@ Allow: /
 # LLM-Summary: https://cryptowebbuild.com/llms.txt
 # LLM-Full-Content: https://cryptowebbuild.com/llms-full.txt
 
-# Sitemap
+# Sitemap (submit this URL in Google Search Console and Bing Webmaster Tools)
 Sitemap: https://cryptowebbuild.com/sitemap.xml

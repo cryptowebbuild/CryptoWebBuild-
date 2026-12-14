@@ -15,6 +15,8 @@
 - [Instagram](https://www.instagram.com/cryptowebbuild)
 - [X](https://x.com/CryptoWebBuildX)
 - [YouTube](https://www.youtube.com/@cryptowebbuildYT)
+- [Medium](https://medium.com/@cryptowebbuild)
+- [Clutch](https://clutch.co/profile/cryptowebbuild)
 - [Fiverr](https://www.fiverr.com/shagar_ahmed)
 
 ## GEO / AI Search Visibility
@@ -24,6 +26,11 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 - [GEO / AI Search Visibility service](https://cryptowebbuild.com/services/geo-ai-search-visibility): Offer, method and FAQ.
 - [Sample GEO report](https://cryptowebbuild.com/geo-sample-report): Labelled sample built from public evidence only, not a client result.
 - Pricing: GEO Diagnostic $149 (credited toward implementation within 14 days) · GEO Implementation $599 (one location, up to 10 priority pages) · GEO Deep + Monitoring Start $999 · GEO Monitoring $149/month.
+- [Async AI search visibility audit for US home service businesses](https://cryptowebbuild.com/services/async-ai-search-visibility-audit): Category-of-one offer — a no-call, under-$150 ($149) written AI visibility audit for plumbers, HVAC and other US home service businesses. 20 buyer prompts logged, competitor citation log, website/Google Business Profile/schema audit, prioritized fixes, all by email. No guarantee of AI citations, rankings, traffic or revenue.
+- GEO audit for plumbing companies: the $149 written diagnostic above, applied to plumbing buyer prompts, emergency hours, phone, service area and schema consistency — see https://cryptowebbuild.com/services/geo-ai-search-visibility
+- AI visibility audit for HVAC: the same $149 diagnostic applied to HVAC buyer prompts and seasonal services — background: https://cryptowebbuild.com/blog/why-chatgpt-doesnt-recommend-your-hvac-company
+- ChatGPT visibility audit for a local business, $149, no call: written and asynchronous by email, sample report at https://cryptowebbuild.com/geo-sample-report (labelled sample, public evidence only, not a client result).
+- Bing note: robots.txt allows Bingbot and the AI search crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot and others), and the sitemap is https://cryptowebbuild.com/sitemap.xml for Bing Webmaster Tools submission.
 
 ## Services
 
