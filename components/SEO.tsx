@@ -94,9 +94,12 @@ const SEO: React.FC<SEOProps> = ({
       "description": finalDescription,
       "sameAs": [
         "https://github.com/cryptowebbuild",
+        "https://www.linkedin.com/in/sagorahamed",
+        "https://www.facebook.com/cryptowebbuild",
+        "https://www.instagram.com/cryptowebbuild",
         "https://x.com/CryptoWebBuildX",
-        "https://www.youtube.com/@cryptowebbuild",
-        "https://t.me/cryptowebbuild",
+        "https://www.youtube.com/@cryptowebbuildYT",
+        "https://www.fiverr.com/shagar_ahmed",
         "https://wa.me/8801618138820"
       ]
     };
@@ -124,6 +127,7 @@ const SEO: React.FC<SEOProps> = ({
             "email": "hello@cryptowebbuild.com",
             "address": {
               "@type": "PostalAddress",
+              "addressLocality": "Dhaka",
               "addressCountry": "BD"
             },
             "areaServed": "Global",
@@ -131,19 +135,24 @@ const SEO: React.FC<SEOProps> = ({
               "@type": "Person",
               "@id": `${siteUrl}/#founder`,
               "name": "Sagor Ahamed",
+              "alternateName": "Shagar Ahmed",
               "jobTitle": "Founder & Principal Full-Stack Architect",
               "url": `${siteUrl}/about`,
               "sameAs": [
                 "https://github.com/cryptowebbuild",
+                "https://www.linkedin.com/in/sagorahamed",
                 "https://x.com/CryptoWebBuildX",
-                "https://www.youtube.com/@cryptowebbuild"
+                "https://www.youtube.com/@cryptowebbuildYT"
               ]
             },
             "sameAs": [
               "https://github.com/cryptowebbuild",
+              "https://www.linkedin.com/in/sagorahamed",
+              "https://www.facebook.com/cryptowebbuild",
+              "https://www.instagram.com/cryptowebbuild",
               "https://x.com/CryptoWebBuildX",
-              "https://www.youtube.com/@cryptowebbuild",
-              "https://t.me/cryptowebbuild",
+              "https://www.fiverr.com/shagar_ahmed",
+              "https://www.youtube.com/@cryptowebbuildYT",
               "https://wa.me/8801618138820"
             ],
             "contactPoint": [
