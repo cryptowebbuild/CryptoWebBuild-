@@ -46,6 +46,7 @@ const staticRoutes = [
   '/services/ai-automation',
   '/services/ecommerce-development-bangladesh',
   '/services/geo-ai-search-visibility',
+  '/services/async-ai-search-visibility-audit',
   '/geo-sample-report',
   '/fcommerce',
   '/projects',
@@ -79,6 +80,7 @@ const SERVICE_LINKS = [
   { href: '/services/crypto-growth', label: '100/100 Technical SEO & Growth' },
   { href: '/services/ai-automation', label: 'RAG AI Agents & Automation' },
   { href: '/services/geo-ai-search-visibility', label: 'GEO / AI Search Visibility Diagnostic ($149, no call)' },
+  { href: '/services/async-ai-search-visibility-audit', label: 'Async AI Search Visibility Audit for US Home Service Businesses ($149, no call)' },
 ];
 
 const CASE_STUDY_LINKS = [
@@ -235,6 +237,11 @@ const routeMeta = {
     title: 'GEO Diagnostic $149 — AI Search Visibility | CryptoWebBuild',
     description: 'Why does AI recommend your competitor? $149 written GEO diagnostic for local service businesses: 20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fixes. Implementation $599, deep $999, monitoring $149/month. By email, no call needed. No guarantee of citations or rankings.',
     h1: 'Why does AI recommend your competitor instead of you?',
+  },
+  '/services/async-ai-search-visibility-audit': {
+    title: 'Async AI Search Visibility Audit for US Home Services — $149, No Call | CryptoWebBuild',
+    description: 'Async AI search visibility audit for US home service businesses: a no-call, under-$150 ($149) written audit for plumbers, HVAC and other trades. 20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fixes by email. No guarantee of citations or rankings.',
+    h1: 'Async AI search visibility audit for US home service businesses',
   },
   '/geo-sample-report': {
     title: 'Sample GEO Diagnostic Report | CryptoWebBuild',
@@ -502,7 +509,7 @@ const runSSG = () => {
             <li><a href="/blog" class="font-bold hover:underline">Browse All ${blogPosts.length} Engineering Articles →</a></li>
           </ul>
         </section>`;
-    } else if (route === '/services/geo-ai-search-visibility' || route === '/pricing' || route === '/geo-sample-report') {
+    } else if (route === '/services/geo-ai-search-visibility' || route === '/services/async-ai-search-visibility-audit' || route === '/pricing' || route === '/geo-sample-report') {
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">GEO / AI Search Visibility — pricing</h2>
@@ -513,7 +520,7 @@ const runSSG = () => {
             <li><strong>GEO Monitoring — $149/month</strong>: monthly retest, cancel anytime.</li>
           </ul>
           <p class="text-sm">No call needed — everything by email: <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a>. No guarantee of AI citations, rankings, traffic or revenue.</p>
-          <p class="text-sm"><a href="/services/geo-ai-search-visibility" class="font-bold underline">GEO service page</a> · <a href="/geo-sample-report" class="font-bold underline">Sample GEO report (labelled sample, not a client result)</a> · <a href="/pricing" class="font-bold underline">Pricing</a></p>
+          <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/services/geo-ai-search-visibility" class="font-bold underline">GEO service page</a> · <a href="/geo-sample-report" class="font-bold underline">Sample GEO report (labelled sample, not a client result)</a> · <a href="/pricing" class="font-bold underline">Pricing</a></p>
         </section>`;
     } else if (route === '/projects') {
       extraLinksSection = `
@@ -709,12 +716,19 @@ const crawlableShell = `
           '@type': 'Person',
           '@id': personId,
           name: 'Sagor Ahamed',
+          alternateName: 'Shagar Ahmed',
           jobTitle: 'Founder & Principal Full-Stack Engineer',
           url: `${BASE_URL}/about`,
           sameAs: [
             'https://github.com/cryptowebbuild',
-            'https://x.com/cryptowebbuild',
-            'https://t.me/cryptowebbuild',
+            'https://www.linkedin.com/in/sagorahamed',
+            'https://medium.com/@cryptowebbuild',
+            'https://www.youtube.com/@cryptowebbuildYT',
+            'https://www.facebook.com/cryptowebbuild',
+            'https://www.instagram.com/cryptowebbuild',
+            'https://x.com/CryptoWebBuildX',
+            'https://www.fiverr.com/shagar_ahmed',
+            'https://clutch.co/profile/cryptowebbuild',
           ],
           worksFor: { '@id': orgId },
         },
@@ -732,8 +746,14 @@ const crawlableShell = `
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [
             'https://github.com/cryptowebbuild',
-            'https://x.com/cryptowebbuild',
-            'https://t.me/cryptowebbuild',
+            'https://www.linkedin.com/in/sagorahamed',
+            'https://medium.com/@cryptowebbuild',
+            'https://www.youtube.com/@cryptowebbuildYT',
+            'https://www.facebook.com/cryptowebbuild',
+            'https://www.instagram.com/cryptowebbuild',
+            'https://x.com/CryptoWebBuildX',
+            'https://www.fiverr.com/shagar_ahmed',
+            'https://clutch.co/profile/cryptowebbuild',
           ],
         },
         {

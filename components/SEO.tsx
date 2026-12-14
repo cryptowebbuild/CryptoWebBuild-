@@ -99,6 +99,8 @@ const SEO: React.FC<SEOProps> = ({
         "https://www.instagram.com/cryptowebbuild",
         "https://x.com/CryptoWebBuildX",
         "https://www.youtube.com/@cryptowebbuildYT",
+        "https://medium.com/@cryptowebbuild",
+        "https://clutch.co/profile/cryptowebbuild",
         "https://www.fiverr.com/shagar_ahmed",
         "https://wa.me/8801618138820"
       ]
@@ -142,7 +144,8 @@ const SEO: React.FC<SEOProps> = ({
                 "https://github.com/cryptowebbuild",
                 "https://www.linkedin.com/in/sagorahamed",
                 "https://x.com/CryptoWebBuildX",
-                "https://www.youtube.com/@cryptowebbuildYT"
+                "https://www.youtube.com/@cryptowebbuildYT",
+                "https://medium.com/@cryptowebbuild"
               ]
             },
             "sameAs": [
@@ -153,6 +156,8 @@ const SEO: React.FC<SEOProps> = ({
               "https://x.com/CryptoWebBuildX",
               "https://www.fiverr.com/shagar_ahmed",
               "https://www.youtube.com/@cryptowebbuildYT",
+              "https://medium.com/@cryptowebbuild",
+              "https://clutch.co/profile/cryptowebbuild",
               "https://wa.me/8801618138820"
             ],
             "contactPoint": [

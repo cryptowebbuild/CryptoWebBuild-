@@ -32,6 +32,16 @@ const faq = [
       'Local service businesses — HVAC, plumbing, roofing, dental, legal and similar — whose customers ask ChatGPT, Gemini or Google AI who to call. If AI names your competitor or describes your hours, phone or service area wrongly, this diagnostic shows you exactly where.',
   },
   {
+    question: 'Do you offer a GEO audit for plumbing companies?',
+    answer:
+      'Yes. The $149 GEO diagnostic is built for plumbing companies whose customers ask AI who to call: 20 buyer prompts (for example emergency and near-me plumbing questions for your city), a competitor mention and citation log, and a website, Google Business Profile and schema audit with a prioritized fix list. Everything is written and by email, with no call needed.',
+  },
+  {
+    question: 'What does an AI visibility audit for HVAC check?',
+    answer:
+      'It checks what ChatGPT, Gemini and Google AI currently say about your HVAC company: whether you are named for buyer prompts in your service area, which competitors are cited instead, and whether your hours, phone, service area and services agree across your website, Google Business Profile and schema. You get dated evidence and a prioritized fix list, not a guarantee of citations or rankings.',
+  },
+  {
     question: 'What happens after the diagnostic?',
     answer:
       'You can apply the fix list yourself, hand it to your own developer, or have us implement it: $599 for one location (up to 10 priority pages), $999 for the deep package, and $149/month monitoring retests. The $149 diagnostic fee is credited toward implementation within 14 days.',
@@ -53,6 +63,17 @@ const schema = {
         name: 'CryptoWebBuild',
         url: 'https://cryptowebbuild.com',
         email: 'hello@cryptowebbuild.com',
+        sameAs: [
+          'https://github.com/cryptowebbuild',
+          'https://www.linkedin.com/in/sagorahamed',
+          'https://medium.com/@cryptowebbuild',
+          'https://www.youtube.com/@cryptowebbuildYT',
+          'https://www.facebook.com/cryptowebbuild',
+          'https://www.instagram.com/cryptowebbuild',
+          'https://x.com/CryptoWebBuildX',
+          'https://www.fiverr.com/shagar_ahmed',
+          'https://clutch.co/profile/cryptowebbuild',
+        ],
       },
       areaServed: 'Global',
       hasOfferCatalog: {
@@ -111,9 +132,14 @@ const GeoAiSearchVisibility: React.FC = () => {
     <div className="min-h-screen bg-gray-50 dark:bg-[#020617] pt-16 pb-24">
       <SEO
         title="GEO Diagnostic $149 — AI Search Visibility | CryptoWebBuild"
-        description="Why does AI recommend your competitor? $149 written GEO diagnostic for local service businesses: 20 buyer prompts, competitor citation log, schema/GBP audit. By email, no call needed."
+        description="$149 GEO audit for plumbing companies and AI visibility audit for HVAC: 20 buyer prompts, competitor citation log, schema/GBP audit. By email, no call needed."
         canonical="/services/geo-ai-search-visibility"
         keywords={[
+          'GEO audit for plumbing companies',
+          'AI visibility audit for HVAC',
+          'async AI search visibility audit for US home service businesses',
+          'ChatGPT visibility audit local business $149',
+          'AI search audit no call',
           'GEO audit',
           'AI search visibility',
           'ChatGPT local business recommendations',
@@ -141,6 +167,42 @@ const GeoAiSearchVisibility: React.FC = () => {
         <p className="text-lg font-bold text-gray-900 dark:text-white mb-12">
           No call needed — everything is by email.
         </p>
+
+        <div className="bg-white dark:bg-[#1e293b] p-8 md:p-12 rounded-[32px] border border-cyan-500/30 dark:border-cyan-500/20 mb-12 shadow-xl">
+          <h2 className="font-display text-3xl font-bold mb-6 text-gray-900 dark:text-white">
+            GEO audit for plumbing companies, AI visibility audit for HVAC
+          </h2>
+          <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-4">
+            <strong>Short answer:</strong> CryptoWebBuild runs a $149 written GEO audit for plumbing
+            companies and an AI visibility audit for HVAC and other US home service businesses,
+            entirely by email with no call needed. You get 20 buyer prompts tested and logged, a
+            competitor mention and citation log, a website, Google Business Profile and schema
+            audit, and a prioritized fix list. The $149 is credited toward implementation if you
+            proceed within 14 days.
+          </p>
+          <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-4">
+            For a plumbing company, the prompts mirror how homeowners actually ask AI for help in
+            your city and service area, and the audit checks whether your emergency hours, phone
+            number, service area and services are stated consistently everywhere AI looks. For an
+            HVAC company, it checks the same facts plus seasonal services, and shows exactly which
+            competitors AI names instead of you, with dated evidence.
+          </p>
+          <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+            Prefer the async, under-$150 version built for home services? See the{' '}
+            <Link to="/services/async-ai-search-visibility-audit" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+              async AI search visibility audit for US home service businesses
+            </Link>
+            . Background reading:{' '}
+            <Link to="/blog/why-chatgpt-doesnt-recommend-your-hvac-company" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+              why ChatGPT does not recommend your HVAC company
+            </Link>{' '}
+            and{' '}
+            <Link to="/blog/geo-audit-cost-what-you-get" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+              what a GEO audit costs and what you get
+            </Link>
+            . Honest limit: no audit can guarantee AI citations, rankings, traffic or revenue.
+          </p>
+        </div>
 
         <div className="bg-white dark:bg-[#1e293b] p-8 md:p-12 rounded-[32px] border border-gray-200 dark:border-white/10 mb-12 shadow-xl">
           <h2 className="font-display text-3xl font-bold mb-6 text-gray-900 dark:text-white">

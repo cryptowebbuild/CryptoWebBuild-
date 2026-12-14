@@ -20,6 +20,7 @@ const staticRoutes = [
   ['/', '1.0', 'weekly'],
   // Core offer pages
   ['/services/geo-ai-search-visibility', '0.9', 'monthly'],
+  ['/services/async-ai-search-visibility-audit', '0.9', 'monthly'],
   ['/geo-sample-report', '0.8', 'monthly'],
   ['/services', '0.9', 'monthly'],
   ['/pricing', '0.9', 'monthly'],
