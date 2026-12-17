@@ -75,9 +75,10 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 - [VanguardSaaS](https://cryptowebbuild.com/vanguardsaas): B2B analytics SaaS case study.
 - [SolanaNFT](https://cryptowebbuild.com/solananft): Solana NFT case study.
 
-## Blog — all 43 guides
+## Blog — all 44 guides
 
 ### AI, GEO & Automation
+- [Should Your Home Service Website Show Prices? (Yes — Here’s How)](https://cryptowebbuild.com/blog/home-service-pricing-page-that-gets-calls) (Dec 17, 2026): “Call for pricing” loses the midnight customer. How plumbers, HVAC and electricians can publish honest price ranges that get calls and get quoted by AI answers.
 - [GEO Audit: What It Is, What It Costs, and What You Get](https://cryptowebbuild.com/blog/geo-audit-cost-what-you-get) (Dec 12, 2026): A GEO audit tests what ChatGPT and Google AI say about your business — prompt log, competitor citations, factual conflicts, prioritized fixes, honest pricing and red flags.
 - [Google AI Overviews for Local Businesses: Who Gets Shown](https://cryptowebbuild.com/blog/google-ai-overviews-local-businesses) (Dec 12, 2026): How Google AI Overviews select local businesses, the consistency and corroboration factors owners control, and a monthly self-check.
 - [LocalBusiness Schema Markup: Complete Guide for Services](https://cryptowebbuild.com/blog/localbusiness-schema-markup-guide) (Dec 12, 2026): Required and recommended LocalBusiness properties, a valid JSON-LD example, Service and FAQ schema, common errors, and validation steps.

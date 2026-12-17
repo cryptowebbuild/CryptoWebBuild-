@@ -12,6 +12,25 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'home-service-pricing-page-that-gets-calls',
+    slug: 'home-service-pricing-page-that-gets-calls',
+    title: 'Should Your Home Service Website Show Prices? (Yes — Here’s How)',
+    excerpt:
+      '“Call for pricing” loses the midnight customer. How plumbers, HVAC and electricians can publish honest price ranges that get calls and get quoted by AI answers.',
+    date: 'Dec 17, 2026',
+    readTime: '5 min read',
+    category: 'Guide',
+    image: '/blog/covers/home-service-pricing-page-that-gets-calls.webp',
+    keywords: [
+      'should home service companies show prices on website',
+      'pricing page for plumbers',
+      'pricing page for HVAC companies',
+      'home service pricing page',
+      'show prices on website plumber',
+      'AI search visibility home services',
+    ],
+  },
+  {
     id: 'geo-audit-cost-what-you-get',
     slug: 'geo-audit-cost-what-you-get',
     title: 'GEO Audit: What It Is, What It Costs, and What You Get',
