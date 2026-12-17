@@ -37,7 +37,7 @@ const SEO: React.FC<SEOProps> = ({
   // 1. Unified Brand Identity: CryptoWebBuild by Sagor Ahamed
   const defaultTitle = "Sub-Second Web Engineering | CryptoWebBuild";
   const defaultDescription = "Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Sagor Ahamed.";
-  const defaultImage = `${siteUrl}/og-default.png`;
+  const defaultImage = `${siteUrl}/og-default.png?v=20261217`;
 
   // 2. Resolve Final Values with Strict Length Clamping for 100% Ahrefs Health Score
   const rawTitle = title ? title.replace(/CryptoWebBuild/gi, 'CryptoWebBuild') : defaultTitle;

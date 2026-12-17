@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/decode-blog-covers.js && node scripts/generate-sitemap.js && vite build && node scripts/prerender-ssg.js",
+    "build": "node scripts/generate-og.js && node scripts/decode-blog-covers.js && node scripts/generate-sitemap.js && vite build && node scripts/prerender-ssg.js",
     "preview": "vite preview",
     "indexnow": "node scripts/indexnow.mjs"
   },
