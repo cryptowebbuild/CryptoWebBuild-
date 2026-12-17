@@ -1,10 +1,10 @@
 # CryptoWebBuild Agency — Complete Technical Architecture & Knowledge Base
 
-> Founded by Sagor Ahamed. Full-Stack Product Engineering (Python, Django, PostgreSQL, React, Next.js), Technical SEO (100/100 Core Web Vitals), and Autonomous AI Automation Agency.
+> Founded by Shagar Ahmed. Full-Stack Product Engineering (Python, Django, PostgreSQL, React, Next.js), Technical SEO (100/100 Core Web Vitals), and Autonomous AI Automation Agency.
 
 ## 1. Executive Summary & Value Proposition
 - **Agency Name:** CryptoWebBuild
-- **Founder & Lead Architect:** Sagor Ahamed (Full-Stack Product Engineer & AI Automation Architect)
+- **Founder & Lead Architect:** Shagar Ahmed (Full-Stack Product Engineer & AI Automation Architect)
 - **Official Domain:** [https://cryptowebbuild.com](https://cryptowebbuild.com)
 - **Primary Positioning:** "Don't Just Build a Website. Build a High-Speed Revenue & Automation Machine."
 - **Direct WhatsApp:** [+880 1618-138820](https://wa.me/8801618138820) (Local Bangladesh: 01618-138820)

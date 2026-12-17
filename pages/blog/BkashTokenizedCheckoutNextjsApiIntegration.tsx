@@ -47,7 +47,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
       <SEO
         title="bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates"
         description="Complete guide to implementing official bKash Tokenized Checkout API inside Next.js 15 App Router. Save cards, enable 1-click repeat orders, and eliminate checkout drop-offs."
-        keywords={["bKash Tokenized Checkout Next.js","Next.js 15 bKash Payment Gateway","1-Click Payment Bangladesh E-Commerce","bKash API Server Actions Route Handler","CryptoWebBuild Sagor Ahamed"]}
+        keywords={["bKash Tokenized Checkout Next.js","Next.js 15 bKash Payment Gateway","1-Click Payment Bangladesh E-Commerce","bKash API Server Actions Route Handler","CryptoWebBuild Shagar Ahmed"]}
         canonical="/blog/bkash-tokenized-checkout-nextjs-api-integration"
         type="article"
         publishedTime="2026-10-25T05:23:07.715Z"
@@ -93,11 +93,11 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
         {/* Lead Engineer Metadata */}
         <div className="flex items-center gap-3 pt-4 border-t border-slate-200/80 dark:border-white/[0.08]">
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
-            <img src="/hero-avatar.webp" alt="Sagor Ahamed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            <img src="/hero-avatar.webp" alt="Shagar Ahmed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -184,7 +184,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

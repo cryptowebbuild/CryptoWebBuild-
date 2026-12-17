@@ -40,7 +40,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
     {
       question: 'How does CryptoWebBuild build and deliver this system with the 50/50 guarantee?',
       answer:
-        'Principal Engineer Sagor Ahamed architects your core system and delivers a live, clickable Next.js staging prototype within 48 hours. You pay 50% upfront to begin, test the working system live on staging, and only pay the final 50% after verifying 98–100 Google PageSpeed scores, automated checkout, and database reliability.',
+        'Principal Engineer Shagar Ahmed architects your core system and delivers a live, clickable Next.js staging prototype within 48 hours. You pay 50% upfront to begin, test the working system live on staging, and only pay the final 50% after verifying 98–100 Google PageSpeed scores, automated checkout, and database reliability.',
     },
   ];
 
@@ -56,7 +56,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           '1-Click Checkout bKash Stripe',
           'Steadfast Courier API Integration',
           'Core Web Vitals 100/100',
-          'Sagor Ahamed CryptoWebBuild',
+          'Shagar Ahmed CryptoWebBuild',
           'Django REST Framework E-Commerce',
         ]}
         canonical="/blog/nextjs-django-fullstack-architecture-2026"
@@ -88,7 +88,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           <span aria-hidden="true">·</span>
           <span>11 min read</span>
           <span aria-hidden="true">·</span>
-          <span>By Sagor Ahamed</span>
+          <span>By Shagar Ahmed</span>
         </div>
 
         <h1
@@ -143,7 +143,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           <li className="flex items-start gap-2.5">
             <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-1" />
             <span>
-              <strong>The 50/50 Guarantee:</strong> Built by Principal Engineer <Link to="/about" className="underline font-bold text-indigo-500">Sagor Ahamed</Link> with a clickable staging prototype delivered within 48 hours and final 50% paid only after live testing.
+              <strong>The 50/50 Guarantee:</strong> Built by Principal Engineer <Link to="/about" className="underline font-bold text-indigo-500">Shagar Ahmed</Link> with a clickable staging prototype delivered within 48 hours and final 50% paid only after live testing.
             </span>
           </li>
         </ul>
@@ -343,7 +343,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
       <ExpertBox
         title="Security & High Concurrency Advice"
         type="pro"
-        author="Sagor Ahamed"
+        author="Shagar Ahmed"
         role="Principal Full-Stack Architect"
         avatar="/hero-avatar.webp"
       >
@@ -459,7 +459,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
         </h2>
 
         <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-          Work 1-on-1 with Principal Architect <strong>Sagor Ahamed</strong>. We build your live, clickable prototype in 48 hours. You pay 50% upfront, test the live system on staging, and only pay the final 50% after verifying 98–100 PageSpeed scores.
+          Work 1-on-1 with Principal Architect <strong>Shagar Ahmed</strong>. We build your live, clickable prototype in 48 hours. You pay 50% upfront, test the live system on staging, and only pay the final 50% after verifying 98–100 PageSpeed scores.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">

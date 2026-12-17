@@ -211,7 +211,7 @@ const WebsiteCostBangladesh2026: React.FC = () => {
         .
       </p>
 
-      <ExpertBox author="Sagor Ahamed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
+      <ExpertBox author="Shagar Ahmed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
         &ldquo;The cheapest quote I see every week is BDT 12,000 for a WordPress theme. The same client then spends
         BDT 40,000 on boosted posts that land on a 4.8 second page. The site was never the expense. The traffic was.&rdquo;
       </ExpertBox>

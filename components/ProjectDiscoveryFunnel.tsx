@@ -155,7 +155,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               Configure Your Project & Claim Your 48-Hour Prototype
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-              Select your architecture pillar below. Dispatch directly to Sagor Ahamed via 1-Click WhatsApp (<span className="font-mono text-slate-900 dark:text-white">01618-138820</span>), Email, or instant form submission.
+              Select your architecture pillar below. Dispatch directly to Shagar Ahmed via 1-Click WhatsApp (<span className="font-mono text-slate-900 dark:text-white">01618-138820</span>), Email, or instant form submission.
             </p>
           </div>
 
@@ -336,7 +336,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
               <div className="text-xs md:text-sm text-slate-800 dark:text-slate-200">
                 <strong className="font-bold text-emerald-600 dark:text-emerald-400">Project Brief Logged!</strong>{' '}
-                Sagor Ahamed will review your architecture brief within 24 hours. For instant priority response, click <strong>1-Click WhatsApp Direct Dispatch</strong> below.
+                Shagar Ahmed will review your architecture brief within 24 hours. For instant priority response, click <strong>1-Click WhatsApp Direct Dispatch</strong> below.
               </div>
             </div>
           )}

@@ -41,7 +41,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
       <SEO
         title="Pathao Courier API Automation: Dynamic Delivery Fee Calculation and Instant Parcel Consignment in Next.js 15"
         description="Complete guide to connecting Pathao Courier API with Next.js 15 and Django. Auto-calculate city zones, generate parcel consignments in 0.3s, and sync webhook delivery statuses."
-        keywords={["Pathao Courier API Next.js","Automated Parcel Booking Bangladesh","Pathao Merchant API Integration","Next.js 15 Courier Webhook Sync","CryptoWebBuild Sagor Ahamed"]}
+        keywords={["Pathao Courier API Next.js","Automated Parcel Booking Bangladesh","Pathao Merchant API Integration","Next.js 15 Courier Webhook Sync","CryptoWebBuild Shagar Ahmed"]}
         canonical="/blog/pathao-courier-dynamic-consignment-nextjs"
         type="article"
         publishedTime="2026-11-08T09:56:08.750Z"
@@ -89,7 +89,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
             <img
               src="/hero-avatar.webp"
-              alt="Sagor Ahamed"
+              alt="Shagar Ahmed"
               width={44}
               height={44}
               loading="lazy"
@@ -99,7 +99,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -182,7 +182,7 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

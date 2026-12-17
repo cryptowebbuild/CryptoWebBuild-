@@ -10,12 +10,12 @@ const About: React.FC = () => {
     '@type': 'ProfilePage',
     mainEntity: {
       '@type': 'Person',
-      name: 'Sagor Ahamed',
+      name: 'Shagar Ahmed',
       alternateName: 'CryptoWebBuild',
       jobTitle: 'Founder & Lead Full-Stack, SEO & AI Architect',
       image: 'https://cryptowebbuild.com/hero-avatar.webp',
       description:
-        'I am Sagor Ahamed, founder of CryptoWebBuild. Full-Stack Product Engineer specializing in Python, Django, PostgreSQL, React, Next.js, Technical SEO, and 24/7 RAG AI Agents.',
+        'I am Shagar Ahmed, founder of CryptoWebBuild. Full-Stack Product Engineer specializing in Python, Django, PostgreSQL, React, Next.js, Technical SEO, and 24/7 RAG AI Agents.',
       url: 'https://cryptowebbuild.com/about',
       sameAs: [
         'https://x.com/CryptoWebBuildX',
@@ -125,10 +125,10 @@ const About: React.FC = () => {
   return (
     <div className="container mx-auto px-6 min-h-screen">
       <SEO
-        title="About Sagor Ahamed | Founder of CryptoWebBuild"
-        description="Meet Sagor Ahamed, founder of CryptoWebBuild. Full-stack product engineer specialized in Python/Django, React/Next.js, Technical SEO, and 24/7 RAG AI Agents."
+        title="About Shagar Ahmed | Founder of CryptoWebBuild"
+        description="Meet Shagar Ahmed, founder of CryptoWebBuild. Full-stack product engineer specialized in Python/Django, React/Next.js, Technical SEO, and 24/7 RAG AI Agents."
         keywords={[
-          'Sagor Ahamed',
+          'Shagar Ahmed',
           'CryptoWebBuild Founder',
           'Full-Stack Python Django Developer',
           'Next.js Architect',
@@ -147,7 +147,7 @@ const About: React.FC = () => {
               <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-[2rem] overflow-hidden border-2 border-purple-500/30 shadow-2xl bg-[#0F172A]">
                 <OptimizedImage
                   src="/hero-avatar.webp"
-                  alt="Sagor Ahamed - CryptoWebBuild Founder"
+                  alt="Shagar Ahmed - CryptoWebBuild Founder"
                   className="w-full h-full object-cover"
                   fill={true}
                   priority={true}
@@ -157,7 +157,7 @@ const About: React.FC = () => {
                   <div className="inline-block px-3 py-1 mb-1.5 rounded-full bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 text-xs font-bold uppercase tracking-wider">
                     ● Direct Founder Access
                   </div>
-                  <h2 className="text-white font-display font-bold text-2xl tracking-tight">Sagor Ahamed</h2>
+                  <h2 className="text-white font-display font-bold text-2xl tracking-tight">Shagar Ahmed</h2>
                   <p className="text-slate-300 text-xs font-medium">Principal Full-Stack, SEO &amp; AI Architect</p>
                 </div>
               </div>
@@ -170,7 +170,7 @@ const About: React.FC = () => {
               </div>
 
               <h1 className="font-display text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-5 leading-tight">
-                Sagor Ahamed <br />
+                Shagar Ahmed <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-blue-500 to-cyan-500 dark:from-purple-400 dark:via-cyan-300 dark:to-blue-400">
                   Full-Stack, SEO &amp; AI Architect
                 </span>
@@ -286,7 +286,7 @@ const About: React.FC = () => {
             Ready to build your platform?
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed">
-            Message Sagor Ahamed directly with your URL or project brief to get your 48-Hour Live Prototype.
+            Message Shagar Ahmed directly with your URL or project brief to get your 48-Hour Live Prototype.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

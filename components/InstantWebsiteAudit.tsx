@@ -346,7 +346,7 @@ export const InstantWebsiteAudit: React.FC = () => {
           <div className="p-5 rounded-2xl bg-indigo-500/5 border border-indigo-500/20 flex flex-col lg:flex-row items-center justify-between gap-5">
             <div className="space-y-1 text-center lg:text-left">
               <div className="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">
-                Sagor Ahamed&rsquo;s 50/50 Engineering Guarantee
+                Shagar Ahmed&rsquo;s 50/50 Engineering Guarantee
               </div>
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                 We rebuild this system to <strong>0.4s Next.js 15 speed</strong> with <strong>1-click checkout</strong> in 48 hours. Pay 50% upfront, test on staging, and only pay the final 50% after verifying 98–100 PageSpeed scores.

@@ -47,7 +47,7 @@ const Contact: React.FC = () => {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: 'Contact CryptoWebBuild',
-    description: 'Claim your 48-Hour Prototype or Free Website & SEO Audit. Contact Sagor Ahamed at CryptoWebBuild.',
+    description: 'Claim your 48-Hour Prototype or Free Website & SEO Audit. Contact Shagar Ahmed at CryptoWebBuild.',
     url: 'https://cryptowebbuild.com/contact',
     mainEntity: {
       '@type': 'ProfessionalService',
@@ -159,7 +159,7 @@ const Contact: React.FC = () => {
               </svg>
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Brief Received!</h3>
               <p className="text-gray-600 dark:text-gray-400">
-                Sagor Ahamed will inspect your specifications and prepare your 48-hour prototype scope within 24 hours. Want an instant reply?
+                Shagar Ahmed will inspect your specifications and prepare your 48-hour prototype scope within 24 hours. Want an instant reply?
               </p>
               <a
                 href={whatsappDirectUrl}

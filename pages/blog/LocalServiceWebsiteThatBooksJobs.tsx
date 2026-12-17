@@ -228,7 +228,7 @@ const LocalServiceWebsiteThatBooksJobs: React.FC = () => {
         is worth reading before you template 30 towns at once.
       </p>
 
-      <ExpertBox author="Sagor Ahamed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
+      <ExpertBox author="Shagar Ahmed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
         &ldquo;Every trade site I audit has the same missing page: the one for the job that pays best. They write five
         hundred words about being family run and nothing about the certificate a landlord needs before Friday.&rdquo;
       </ExpertBox>

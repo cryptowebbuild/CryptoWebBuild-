@@ -33,7 +33,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           'Next.js Django E-Commerce Agency',
           '100/100 Google PageSpeed SEO',
           'Bangladesh bKash Steadfast Website',
-          'Sagor Ahamed CryptoWebBuild',
+          'Shagar Ahmed CryptoWebBuild',
         ]}
         canonical="/blog/sub-second-sales-psychology-architecture-2026"
         type="article"
@@ -62,7 +62,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           <span aria-hidden="true">·</span>
           <span>8 min read</span>
           <span aria-hidden="true">·</span>
-          <span>By Sagor Ahamed</span>
+          <span>By Shagar Ahmed</span>
         </div>
 
         <h1
@@ -236,7 +236,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           Ready to Replace Your Slow Website With a 0.4s Revenue Engine?
         </h2>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
-          Work directly with Principal Architect <strong>Sagor Ahamed</strong>. Test your live prototype on staging before paying the final 50%.
+          Work directly with Principal Architect <strong>Shagar Ahmed</strong>. Test your live prototype on staging before paying the final 50%.
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
           <Link

@@ -46,7 +46,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
         'Next.js vs WordPress',
         '1-Click Checkout Conversion',
         'Core Web Vitals 100/100',
-        'Sagor Ahamed CryptoWebBuild',
+        'Shagar Ahmed CryptoWebBuild',
       ]}
       canonical="/blog/why-sub-second-websites-crush-wordpress-ecommerce-2026"
       faq={faq}
@@ -130,7 +130,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
       </p>
 
       <ExpertBox
-        author="Sagor Ahamed"
+        author="Shagar Ahmed"
         role="Founder & Lead Architect"
         avatar="/hero-avatar.webp"
       >

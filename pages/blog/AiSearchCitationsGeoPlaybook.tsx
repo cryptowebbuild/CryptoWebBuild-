@@ -238,7 +238,7 @@ const AiSearchCitationsGeoPlaybook: React.FC = () => {
         explains how these surfaces relate to normal indexing.
       </p>
 
-      <ExpertBox author="Sagor Ahamed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
+      <ExpertBox author="Shagar Ahmed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
         &ldquo;The sites that get quoted are boring in the best way. Every section states a fact, then proves it. There
         is nothing for the model to misinterpret, which is exactly why it gets used.&rdquo;
       </ExpertBox>

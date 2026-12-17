@@ -11,7 +11,7 @@ const AuthorBio: React.FC = () => {
         <div className="w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-[4px] border-white dark:border-[#0f172a] shadow-lg ring-2 ring-purple-100 dark:ring-purple-900/30">
           <img
             src="/hero-avatar.webp"
-            alt="Sagor Ahamed - Founder of CryptoWebBuild"
+            alt="Shagar Ahmed - Founder of CryptoWebBuild"
             className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110"
             loading="lazy"
           />
@@ -30,7 +30,7 @@ const AuthorBio: React.FC = () => {
           <h3 className="text-2xl font-bold text-gray-900 dark:text-white m-0 tracking-tight">
             Written by{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-indigo-600 to-cyan-500 dark:from-indigo-400 dark:via-cyan-300 dark:to-indigo-300 font-extrabold">
-              Sagor Ahamed
+              Shagar Ahmed
             </span>
           </h3>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 text-[11px] font-black uppercase tracking-wider border border-blue-100 dark:border-blue-800">

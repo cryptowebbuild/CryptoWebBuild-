@@ -147,7 +147,7 @@ const FAQ: React.FC = () => {
         <div className="p-8 rounded-3xl inline-block glass-panel border border-gray-200 dark:border-white/5 shadow-xl">
           <p className="text-gray-900 dark:text-white font-bold text-lg mb-2">Require Custom Architecture?</p>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Connect directly with Sagor Ahamed for a free technical consultation.
+            Connect directly with Shagar Ahmed for a free technical consultation.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link

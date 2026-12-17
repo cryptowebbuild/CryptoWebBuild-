@@ -38,7 +38,7 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
     },
     {
         "question": "How long does CryptoWebBuild take to deploy this system?",
-        "answer": "Principal Engineer Sagor Ahamed provides a working, clickable staging prototype within 48 hours under our 50/50 guarantee—you test live before paying the final milestone."
+        "answer": "Principal Engineer Shagar Ahmed provides a working, clickable staging prototype within 48 hours under our 50/50 guarantee—you test live before paying the final milestone."
     }
 ];
 
@@ -47,7 +47,7 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
       <SEO
         title="Django, Celery & Redis: Architecting Asynchronous Order Pipelines That Never Drop Flash-Sale Orders in 2026"
         description="How we engineer asynchronous order pipelines for high-traffic e-commerce and SaaS. Benchmark results, Redis queue strategies, and zero-downtime database locking patterns."
-        keywords={["Django Celery Redis Order Pipeline","High Volume Ecommerce Architecture","Asynchronous Checkout Processing","PostgreSQL Row Locking Flash Sale","Sagor Ahamed CryptoWebBuild"]}
+        keywords={["Django Celery Redis Order Pipeline","High Volume Ecommerce Architecture","Asynchronous Checkout Processing","PostgreSQL Row Locking Flash Sale","Shagar Ahmed CryptoWebBuild"]}
         canonical="/blog/django-celery-redis-ecommerce-order-pipeline"
         type="article"
         publishedTime="2026-10-25T04:59:20.450Z"
@@ -93,11 +93,11 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
         {/* Lead Engineer Metadata */}
         <div className="flex items-center gap-3 pt-4 border-t border-slate-200/80 dark:border-white/[0.08]">
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
-            <img src="/hero-avatar.webp" alt="Sagor Ahamed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            <img src="/hero-avatar.webp" alt="Shagar Ahmed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -184,7 +184,7 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

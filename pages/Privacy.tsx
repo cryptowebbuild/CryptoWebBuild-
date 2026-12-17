@@ -20,7 +20,7 @@ const Privacy: React.FC = () => {
 
         <div className="prose prose-lg dark:prose-invert max-w-none text-gray-600 dark:text-gray-300 space-y-6">
           <p>
-            At <strong>CryptoWebBuild</strong> (<code>https://cryptowebbuild.com</code>), founded by Sagor Ahamed, we respect your privacy and are committed to protecting your personal and business information.
+            At <strong>CryptoWebBuild</strong> (<code>https://cryptowebbuild.com</code>), founded by Shagar Ahmed, we respect your privacy and are committed to protecting your personal and business information.
           </p>
           <h2>1. Information We Collect</h2>
           <p>

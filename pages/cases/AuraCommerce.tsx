@@ -12,7 +12,7 @@ const AuraCommerce: React.FC = () => {
     image: 'https://cryptowebbuild.com/hero-avatar.webp',
     author: {
       '@type': 'Person',
-      name: 'Sagor Ahamed',
+      name: 'Shagar Ahmed',
       jobTitle: 'Lead Full-Stack Architect',
       url: 'https://cryptowebbuild.com/about',
     },
@@ -25,7 +25,7 @@ const AuraCommerce: React.FC = () => {
       },
     },
     description:
-      'How Sagor Ahamed engineered a sub-second, 1-click storefront for Edel Bangladesh, eliminating "Inbox for Price" friction and scaling mobile orders by +240%.',
+      'How Shagar Ahmed engineered a sub-second, 1-click storefront for Edel Bangladesh, eliminating "Inbox for Price" friction and scaling mobile orders by +240%.',
     keywords:
       'Edel Bangladesh, F-Commerce Website, 1-Click Checkout bKash, Steadfast Courier API, React Headless Commerce, Sub-Second Storefront',
   };
@@ -41,7 +41,7 @@ const AuraCommerce: React.FC = () => {
           '1-Click Checkout bKash',
           'Steadfast Courier API Integration',
           'Fast Mobile Commerce Bangladesh',
-          'CryptoWebBuild Sagor Ahamed',
+          'CryptoWebBuild Shagar Ahmed',
         ]}
         type="article"
         publishedTime="2026-10-21"
@@ -156,7 +156,7 @@ const AuraCommerce: React.FC = () => {
 
           <h2>The CryptoWebBuild Architecture: Sub-Second Luxury &amp; Zero Friction</h2>
           <p>
-            Instead of installing a slow, generic WordPress theme that takes 5 seconds to load on mobile networks, Sagor Ahamed engineered a dedicated, high-speed headless storefront:
+            Instead of installing a slow, generic WordPress theme that takes 5 seconds to load on mobile networks, Shagar Ahmed engineered a dedicated, high-speed headless storefront:
           </p>
           <ol>
             <li>

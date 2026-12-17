@@ -76,7 +76,7 @@ export const RemotionContributionCard: React.FC<{ className?: string }> = ({ cla
             </a>
             <span className="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5 font-mono">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
-              <span>Verified Commit by Sagor Ahamed</span>
+              <span>Verified Commit by Shagar Ahmed</span>
             </span>
           </div>
         </div>
