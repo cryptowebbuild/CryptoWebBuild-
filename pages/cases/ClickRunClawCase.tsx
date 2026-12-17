@@ -13,7 +13,7 @@ const ClickRunClawCase: React.FC = () => {
         image: 'https://cryptowebbuild.com/projects/clickrunclaw.webp',
         author: {
           '@type': 'Person',
-          name: 'Sagor Ahamed',
+          name: 'Shagar Ahmed',
           jobTitle: 'Principal Full-Stack Architect',
           url: 'https://cryptowebbuild.com/about',
         },
@@ -26,7 +26,7 @@ const ClickRunClawCase: React.FC = () => {
           },
         },
         description:
-          'How Sagor Ahamed architected ClickRunClaw.com — a managed 24/7 cloud runtime serving 7,000+ active users with 1-click webhook provisioning for WhatsApp, Telegram, and Web.',
+          'How Shagar Ahmed architected ClickRunClaw.com — a managed 24/7 cloud runtime serving 7,000+ active users with 1-click webhook provisioning for WhatsApp, Telegram, and Web.',
       },
       {
         '@type': 'SoftwareApplication',
@@ -53,7 +53,7 @@ const ClickRunClawCase: React.FC = () => {
           'OpenClaw Cloud Hosting',
           'WhatsApp Order Automation SaaS',
           'Python Django Cloud Architecture',
-          'Sagor Ahamed Case Study',
+          'Shagar Ahmed Case Study',
           'CryptoWebBuild',
         ]}
         type="article"

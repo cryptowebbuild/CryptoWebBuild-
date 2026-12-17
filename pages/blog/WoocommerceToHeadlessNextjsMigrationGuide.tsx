@@ -47,7 +47,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
       <SEO
         title="Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions"
         description="Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history, rank #1 on Google, and double checkout velocity."
-        keywords={["WooCommerce to Next.js Migration","Headless WordPress Next.js 15","E-Commerce Speed Optimization 2026","ShopFast Case Study CryptoWebBuild","Sagor Ahamed Full Stack Architect"]}
+        keywords={["WooCommerce to Next.js Migration","Headless WordPress Next.js 15","E-Commerce Speed Optimization 2026","ShopFast Case Study CryptoWebBuild","Shagar Ahmed Full Stack Architect"]}
         canonical="/blog/woocommerce-to-headless-nextjs-migration-guide"
         type="article"
         publishedTime="2026-10-27T08:43:06.471Z"
@@ -93,11 +93,11 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
         {/* Lead Engineer Metadata */}
         <div className="flex items-center gap-3 pt-4 border-t border-slate-200/80 dark:border-white/[0.08]">
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
-            <img src="/hero-avatar.webp" alt="Sagor Ahamed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            <img src="/hero-avatar.webp" alt="Shagar Ahmed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -184,7 +184,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

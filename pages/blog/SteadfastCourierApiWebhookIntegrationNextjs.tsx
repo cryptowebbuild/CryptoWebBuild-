@@ -47,7 +47,7 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
       <SEO
         title="Steadfast Courier API Automation: How to Auto-Book Parcel Shipments from Next.js Stores in 0.4 Seconds"
         description="Stop manually copying customer addresses into courier dashboards. Learn how to connect Steadfast Courier API with Next.js and Django for automated consignment booking and real-time tracking."
-        keywords={["Steadfast Courier API Next.js","Automated Courier Dispatch Bangladesh","Next.js E-Commerce Courier Sync","Steadfast Consignment Webhook","Sagor Ahamed CryptoWebBuild"]}
+        keywords={["Steadfast Courier API Next.js","Automated Courier Dispatch Bangladesh","Next.js E-Commerce Courier Sync","Steadfast Consignment Webhook","Shagar Ahmed CryptoWebBuild"]}
         canonical="/blog/steadfast-courier-api-webhook-integration-nextjs"
         type="article"
         publishedTime="2026-10-26T08:35:47.342Z"
@@ -93,11 +93,11 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
         {/* Lead Engineer Metadata */}
         <div className="flex items-center gap-3 pt-4 border-t border-slate-200/80 dark:border-white/[0.08]">
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
-            <img src="/hero-avatar.webp" alt="Sagor Ahamed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            <img src="/hero-avatar.webp" alt="Shagar Ahmed" width={44} height={44} loading="lazy" decoding="async" className="w-full h-full object-cover" />
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -184,7 +184,7 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

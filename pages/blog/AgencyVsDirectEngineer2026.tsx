@@ -201,7 +201,7 @@ const AgencyVsDirectEngineer2026: React.FC = () => {
         </li>
       </ol>
 
-      <ExpertBox author="Sagor Ahamed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
+      <ExpertBox author="Shagar Ahmed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
         &ldquo;The cheapest project I have rescued was quoted at a third of the eventual cost, because the first
         quote excluded checkout, migration and the courier integration. Nobody lied. Nobody read the exclusions
         either.&rdquo;

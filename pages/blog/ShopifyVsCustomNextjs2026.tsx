@@ -194,7 +194,7 @@ const ShopifyVsCustomNextjs2026: React.FC = () => {
         documents that migration, including the 4.8 second starting point.
       </p>
 
-      <ExpertBox author="Sagor Ahamed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
+      <ExpertBox author="Shagar Ahmed" role="Lead Full-Stack and AI Architect" avatar="/hero-avatar.webp">
         &ldquo;The migration question is rarely about design. It is almost always about the three steps between
         choosing a product and confirming an order. On a hosted platform you rent those steps. On your own storefront
         you own them.&rdquo;

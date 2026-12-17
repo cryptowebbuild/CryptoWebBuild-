@@ -46,7 +46,7 @@ const HowToAutomateEcommerceWhatsAppAIAgents: React.FC = () => {
         'Autonomous Customer Support',
         'WhatsApp Business API',
         'OpenClaw AI Workflow',
-        'Sagor Ahamed CryptoWebBuild',
+        'Shagar Ahmed CryptoWebBuild',
       ]}
       canonical="/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents"
       faq={faq}
@@ -103,7 +103,7 @@ const HowToAutomateEcommerceWhatsAppAIAgents: React.FC = () => {
       />
 
       <ExpertBox
-        author="Sagor Ahamed"
+        author="Shagar Ahmed"
         role="Lead Full-Stack & AI Architect"
         avatar="/hero-avatar.webp"
       >

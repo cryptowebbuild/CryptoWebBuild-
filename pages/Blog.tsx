@@ -68,7 +68,7 @@ const Blog: React.FC = () => {
       image: t.image,
       author: {
         '@type': 'Person',
-        name: 'Sagor Ahamed',
+        name: 'Shagar Ahmed',
       },
     })),
   };

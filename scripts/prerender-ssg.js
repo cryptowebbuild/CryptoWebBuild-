@@ -133,17 +133,17 @@ try {
 const routeMeta = {
   '/': {
     title: 'Sub-Second Web Engineering | CryptoWebBuild',
-    description: 'Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Sagor Ahamed.',
+    description: 'Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Shagar Ahmed.',
     h1: 'Sub-Second Websites & 1-Click Stores That Multiply Revenue.',
   },
   '/about': {
-    title: 'About Sagor Ahamed | Lead Full-Stack Architect',
-    description: 'Meet Sagor Ahamed, Principal Full-Stack Engineer behind CryptoWebBuild. Building 0.4s Next.js and Python/Django platforms with 50/50 terms.',
-    h1: 'Direct Principal Engineering by Sagor Ahamed',
+    title: 'About Shagar Ahmed | Lead Full-Stack Architect',
+    description: 'Meet Shagar Ahmed, Principal Full-Stack Engineer behind CryptoWebBuild. Building 0.4s Next.js and Python/Django platforms with 50/50 terms.',
+    h1: 'Direct Principal Engineering by Shagar Ahmed',
   },
   '/services': {
     title: 'Engineering Services | CryptoWebBuild',
-    description: 'Sub-second web development, 100/100 Technical SEO, and 24/7 autonomous WhatsApp automation systems engineered by Sagor Ahamed.',
+    description: 'Sub-second web development, 100/100 Technical SEO, and 24/7 autonomous WhatsApp automation systems engineered by Shagar Ahmed.',
     h1: 'Production Engineering Services & Architectures',
   },
   '/services/ecommerce-development-bangladesh': {
@@ -193,7 +193,7 @@ const routeMeta = {
   },
   '/thank-you': {
     title: 'Message Received — Thank You | CryptoWebBuild',
-    description: 'Thank you for contacting CryptoWebBuild. Principal Full-Stack Engineer Sagor Ahamed has received your brief and will respond within 24 hours.',
+    description: 'Thank you for contacting CryptoWebBuild. Principal Full-Stack Engineer Shagar Ahmed has received your brief and will respond within 24 hours.',
     h1: 'Inquiry Received — Direct Response Within 24 Hours',
     noIndex: true,
   },
@@ -230,7 +230,7 @@ const routeMeta = {
   },
   '/contact': {
     title: 'Claim 48-Hour Prototype | CryptoWebBuild',
-    description: 'Start your project with Principal Engineer Sagor Ahamed. 48-hour live staging prototype. Pay 50% only after live testing.',
+    description: 'Start your project with Principal Engineer Shagar Ahmed. 48-hour live staging prototype. Pay 50% only after live testing.',
     h1: 'Claim Your 48-Hour Live Staging Prototype',
   },
   '/services/geo-ai-search-visibility': {
@@ -270,12 +270,12 @@ const routeMeta = {
   },
   '/clickrunclaw': {
     title: 'ClickRunClaw Case Study | 7,000+ Active Users SaaS',
-    description: 'How Sagor Ahamed architected ClickRunClaw.com — a 24/7 managed cloud runtime for WhatsApp & web automation with 99.98% uptime.',
+    description: 'How Shagar Ahmed architected ClickRunClaw.com — a 24/7 managed cloud runtime for WhatsApp & web automation with 99.98% uptime.',
     h1: 'ClickRunClaw: Managed 24/7 Cloud Engine for 7,000+ Users',
   },
   '/auracommerce': {
     title: 'Edel Bangladesh Case Study | 1-Click Luxury Store',
-    description: 'How Sagor Ahamed transformed Edel Bangladesh from manual chat chaos into a 0.4s storefront with 1-click bKash and +240% sales.',
+    description: 'How Shagar Ahmed transformed Edel Bangladesh from manual chat chaos into a 0.4s storefront with 1-click bKash and +240% sales.',
     h1: 'Edel Bangladesh: 1-Click Luxury Storefront & Courier Sync',
   },
   '/shopfast': {
@@ -439,7 +439,7 @@ const runSSG = () => {
     }
 
     // Keep the authored description complete for the same reason.
-    const smartDesc = (post.description || 'In-depth guide by Sagor Ahamed on sub-second web architecture, technical SEO, and conversion engineering.').trim();
+    const smartDesc = (post.description || 'In-depth guide by Shagar Ahmed on sub-second web architecture, technical SEO, and conversion engineering.').trim();
 
     routeMeta[`/blog/${post.slug}`] = {
       title: smartTitle,
@@ -459,7 +459,7 @@ const runSSG = () => {
   allRoutes.forEach((route) => {
     const meta = routeMeta[route] || {
       title: 'Sub-Second Web Engineering | CryptoWebBuild',
-      description: 'Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Sagor Ahamed.',
+      description: 'Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Shagar Ahmed.',
       h1: 'Sub-Second Web & Full-Stack Engineering Studio',
     };
 
@@ -601,7 +601,7 @@ const crawlableShell = `
           </article>
         </main>
         <footer class="mt-16 pt-8 border-t border-slate-200 dark:border-white/10 text-xs text-slate-500 flex flex-wrap justify-between gap-4">
-          <p>© 2026 CryptoWebBuild. Principal Full-Stack Engineering by Sagor Ahamed.</p>
+          <p>© 2026 CryptoWebBuild. Principal Full-Stack Engineering by Shagar Ahmed.</p>
           <div class="flex flex-wrap gap-4">
             <a href="/services">Services</a>
             <a href="/projects">Case Studies</a>
@@ -715,13 +715,13 @@ const crawlableShell = `
         {
           '@type': 'Person',
           '@id': personId,
-          name: 'Sagor Ahamed',
-          alternateName: 'Shagar Ahmed',
+          name: 'Shagar Ahmed',
+          alternateName: 'Sagor Ahamed',
           jobTitle: 'Founder & Principal Full-Stack Engineer',
           url: `${BASE_URL}/about`,
           sameAs: [
             'https://github.com/cryptowebbuild',
-            'https://www.linkedin.com/in/sagorahamed',
+            'https://www.linkedin.com/in/shagar-ahmed',
             'https://medium.com/@cryptowebbuild',
             'https://www.youtube.com/@cryptowebbuildYT',
             'https://www.facebook.com/cryptowebbuild',
@@ -746,7 +746,7 @@ const crawlableShell = `
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [
             'https://github.com/cryptowebbuild',
-            'https://www.linkedin.com/in/sagorahamed',
+            'https://www.linkedin.com/in/shagar-ahmed',
             'https://medium.com/@cryptowebbuild',
             'https://www.youtube.com/@cryptowebbuildYT',
             'https://www.facebook.com/cryptowebbuild',

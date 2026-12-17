@@ -31,7 +31,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
     },
     {
         "question": "How quickly can CryptoWebBuild deploy server-side CAPI on our store?",
-        "answer": "Principal Engineer Sagor Ahamed deploys and verifies server-side CAPI within 48 hours under our 50/50 terms."
+        "answer": "Principal Engineer Shagar Ahmed deploys and verifies server-side CAPI within 48 hours under our 50/50 terms."
     }
 ];
   const technicalDeepDiveCode = "### Server-Side CAPI Implementation in Next.js 15\n\nWhen a customer completes a checkout, your server generates a unique `event_id` and sends the payload to Meta's Graph API asynchronously:\n\n```typescript\n// app/api/tracking/meta-capi/route.ts\nimport { NextResponse } from 'next/server';\nimport crypto from 'crypto';\n\nfunction hashData(val: string): string {\n  return crypto.createHash('sha256').update(val.trim().toLowerCase()).digest('hex');\n}\n\nexport async function POST(req: Request) {\n  const { eventId, eventName, customerEmail, customerPhone, value, currency } = await req.json();\n\n  const payload = {\n    data: [\n      {\n        event_name: eventName || 'Purchase',\n        event_time: Math.floor(Date.now() / 1000),\n        event_id: eventId, // Critical for client & server deduplication\n        action_source: 'website',\n        user_data: {\n          em: customerEmail ? [hashData(customerEmail)] : [],\n          ph: customerPhone ? [hashData(customerPhone)] : [],\n          client_user_agent: req.headers.get('user-agent') || '',\n        },\n        custom_data: {\n          currency: currency || 'BDT',\n          value: Number(value),\n        },\n      },\n    ],\n  };\n\n  const response = await fetch(\n    `https://graph.facebook.com/v19.0/${process.env.META_PIXEL_ID}/events?access_token=${process.env.META_CAPI_ACCESS_TOKEN}`,\n    {\n      method: 'POST',\n      headers: { 'Content-Type': 'application/json' },\n      body: JSON.stringify(payload),\n    }\n  );\n\n  return NextResponse.json(await response.json());\n}\n```";
@@ -41,7 +41,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
       <SEO
         title="Meta Conversions API (CAPI) in Next.js 15: How to Recover 35% Lost Ad Conversions Bypassing iOS 14 Tracking Blockers"
         description="Client-side Meta Pixel drops up to 35% of purchase events due to ad-blockers and iOS privacy. Learn how to engineer direct Server-Side Meta CAPI inside Next.js 15 Route Handlers with 100% event deduplication."
-        keywords={["Meta Conversions API Next.js 15","Facebook CAPI Server Side Tracking","Meta Pixel Deduplication Event ID","Next.js 15 Route Handler CAPI","Sagor Ahamed CryptoWebBuild"]}
+        keywords={["Meta Conversions API Next.js 15","Facebook CAPI Server Side Tracking","Meta Pixel Deduplication Event ID","Next.js 15 Route Handler CAPI","Shagar Ahmed CryptoWebBuild"]}
         canonical="/blog/meta-capi-server-side-nextjs15-conversion-boost"
         type="article"
         publishedTime="2026-11-07T16:46:43.001Z"
@@ -89,7 +89,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
             <img
               src="/hero-avatar.webp"
-              alt="Sagor Ahamed"
+              alt="Shagar Ahmed"
               width={44}
               height={44}
               loading="lazy"
@@ -99,7 +99,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -182,7 +182,7 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

@@ -76,7 +76,7 @@ export const FloatingChatWidget: React.FC = () => {
                   CryptoWebBuild Direct
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Sagor Ahamed · 50/50 Risk-Free
+                  Shagar Ahmed · 50/50 Risk-Free
                 </p>
               </div>
             </div>

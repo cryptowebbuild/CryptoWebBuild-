@@ -48,7 +48,7 @@ const FCommerceBangladesh: React.FC = () => {
           'Steadfast Courier API Integration Website',
           'bKash Nagad Payment Gateway Website',
           'Next.js Ecommerce Developer Bangladesh',
-          'Sagor Ahamed CryptoWebBuild',
+          'Shagar Ahmed CryptoWebBuild',
         ]}
         canonical="/fcommerce"
         schemaType="Service"

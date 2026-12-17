@@ -115,7 +115,7 @@ const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({
         schemaType="Article"
         publishedTime={publishedTime}
         image={finalImage}
-        author="Sagor Ahamed"
+        author="Shagar Ahmed"
         faq={faq}
       />
 
@@ -162,13 +162,13 @@ const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({
               <div className="relative w-8 h-8 rounded-full border border-gray-200 dark:border-gray-700 overflow-hidden">
                 <OptimizedImage
                   src="/hero-avatar.webp"
-                  alt="Sagor Ahamed"
+                  alt="Shagar Ahmed"
                   fill={true}
                   priority={false}
                   className="object-cover"
                 />
               </div>
-              <span className="text-slate-900 dark:text-slate-200 font-bold">Sagor Ahamed</span>
+              <span className="text-slate-900 dark:text-slate-200 font-bold">Shagar Ahmed</span>
             </div>
             <span className="opacity-30">•</span>
             <span>{displayDate}</span>

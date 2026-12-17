@@ -61,7 +61,7 @@ const Home: React.FC = () => {
     <div className="space-y-20 md:space-y-28 overflow-x-clip">
       <SEO
         title="CryptoWebBuild | Sub-Second Web & 100/100 SEO"
-        description="Sub-second Next.js & Python websites, 1-click E-Commerce checkouts, and 100/100 SEO by Sagor Ahamed. Pay 50% only after live testing."
+        description="Sub-second Next.js & Python websites, 1-click E-Commerce checkouts, and 100/100 SEO by Shagar Ahmed. Pay 50% only after live testing."
         keywords={[
           'Full-Stack Web Developer',
           'Python Django Developer',
@@ -69,7 +69,7 @@ const Home: React.FC = () => {
           '1-Click Checkout Website Bangladesh',
           'Technical SEO Web Design',
           'CryptoWebBuild',
-          'Sagor Ahamed',
+          'Shagar Ahmed',
         ]}
         canonical="/"
         schemaType="Organization"
@@ -155,7 +155,7 @@ const Home: React.FC = () => {
                 <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-slate-200 dark:border-white/15 shrink-0 bg-slate-900">
                   <OptimizedImage
                     src="/hero-avatar.webp"
-                    alt="Sagor Ahamed — Founder & Principal Architect at CryptoWebBuild"
+                    alt="Shagar Ahmed — Founder & Principal Architect at CryptoWebBuild"
                     className="w-full h-full object-cover"
                     fill={true}
                     priority={true}
@@ -166,7 +166,7 @@ const Home: React.FC = () => {
                     Direct Lead Engineer · Zero Outsourcing
                   </div>
                   <h2 className="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white truncate">
-                    Sagor Ahamed
+                    Shagar Ahmed
                   </h2>
                   <p className="text-xs text-slate-600 dark:text-slate-400">
                     Python/Django · Next.js 15 · 100/100 SEO
@@ -814,7 +814,7 @@ const Home: React.FC = () => {
           </h2>
 
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Work 1-on-1 with Principal Engineer <strong className="text-slate-900 dark:text-white">Sagor Ahamed</strong>. Launch a sub-second storefront or web app in days—backed by verifiable PageSpeed 100/100 benchmarks.
+            Work 1-on-1 with Principal Engineer <strong className="text-slate-900 dark:text-white">Shagar Ahmed</strong>. Launch a sub-second storefront or web app in days—backed by verifiable PageSpeed 100/100 benchmarks.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">

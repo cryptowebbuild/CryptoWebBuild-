@@ -6,7 +6,7 @@ This plan addresses all requested upgrades for **CryptoWebBuild**:
 1. Complete technical error fixes (TypeScript compilation, Vite circular chunks, Service Worker caching bug, stray files).
 2. Advanced SEO, Dynamic Social OpenGraph metadata, and Schema.org rich snippets.
 3. High-converting sales psychology, dual-market positioning (International USD & Bangladesh BDT), and objection busters.
-4. Trust, authority, and founder positioning (Sagor Ahamed, Principal Engineer, 50/50 risk-free guarantee).
+4. Trust, authority, and founder positioning (Shagar Ahmed, Principal Engineer, 50/50 risk-free guarantee).
 5. UI/UX design polish across mobile and desktop with crisp contrast in both dark and light modes.
 
 ---

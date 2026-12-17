@@ -27,7 +27,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
     },
     {
         "question": "Can you build custom Anchor smart contracts as well as frontends?",
-        "answer": "Yes. Principal Engineer Sagor Ahamed builds both the Rust Anchor program and the sub-second React/Next.js frontend directly."
+        "answer": "Yes. Principal Engineer Shagar Ahmed builds both the Rust Anchor program and the sub-second React/Next.js frontend directly."
     },
     {
         "question": "What is the staging timeline?",
@@ -41,7 +41,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
       <SEO
         title="Solana Anchor & React: Engineering Sub-0.3s DEX Swaps & Presale Mints with Zero RPC Throttling"
         description="High-throughput Web3 engineering guide: How to build sub-second Solana dApps with Anchor, priority fee dynamic estimation, and private WebSocket RPC clusters."
-        keywords={["Solana Anchor Web3 DApp","Sub-Second Solana DEX Swap","Dynamic Priority Fees Solana","Solana RPC WebSocket Clusters","Sagor Ahamed Full Stack Web3"]}
+        keywords={["Solana Anchor Web3 DApp","Sub-Second Solana DEX Swap","Dynamic Priority Fees Solana","Solana RPC WebSocket Clusters","Shagar Ahmed Full Stack Web3"]}
         canonical="/blog/solana-anchor-sub-second-rpc-dapp"
         type="article"
         publishedTime="2026-11-10T10:49:54.781Z"
@@ -89,7 +89,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
             <img
               src="/hero-avatar.webp"
-              alt="Sagor Ahamed"
+              alt="Shagar Ahmed"
               width={44}
               height={44}
               loading="lazy"
@@ -99,7 +99,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -182,7 +182,7 @@ const SolanaAnchorSubSecondRpcDapp: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

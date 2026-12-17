@@ -16,7 +16,7 @@ export const CURATED_TOPICS = [
       'Facebook CAPI Server Side Tracking',
       'Meta Pixel Deduplication Event ID',
       'Next.js 15 Route Handler CAPI',
-      'Sagor Ahamed CryptoWebBuild'
+      'Shagar Ahmed CryptoWebBuild'
     ],
     summaryHeading: 'The iOS Tracking Blindspot: Why 35% of Your Paid Ad Sales Never Reach Ads Manager',
     hookStory: 'If you run Facebook or Instagram Ads for your e-commerce store, browser ad-blockers, Brave shields, and Apple iOS 14.5+ ATT privacy prompts silently discard more than a third of your purchase signals. Meta Ads Manager thinks your campaigns are underperforming, driving up your Customer Acquisition Cost (CAC) by 40%. The only fix is moving event tracking from the fragile client browser to a server-side Next.js 15 Node/Edge pipeline.',
@@ -88,7 +88,7 @@ export async function POST(req: Request) {
       },
       {
         question: 'How quickly can CryptoWebBuild deploy server-side CAPI on our store?',
-        answer: 'Principal Engineer Sagor Ahamed deploys and verifies server-side CAPI within 48 hours under our 50/50 terms.'
+        answer: 'Principal Engineer Shagar Ahmed deploys and verifies server-side CAPI within 48 hours under our 50/50 terms.'
       }
     ]
   },
@@ -105,7 +105,7 @@ export async function POST(req: Request) {
       'Automated Parcel Booking Bangladesh',
       'Pathao Merchant API Integration',
       'Next.js 15 Courier Webhook Sync',
-      'CryptoWebBuild Sagor Ahamed'
+      'CryptoWebBuild Shagar Ahmed'
     ],
     summaryHeading: 'Stop Manual Parcel Entry: Why Real-Time Courier Sync Multiplies Delivery Velocity',
     hookStory: 'Fulfillment delays kill repeat customers. When an e-commerce business relies on spreadsheet data-entry or manual merchant panel copy-pasting, shipping mistakes skyrocket. With direct Pathao API integration, the second a customer taps "Place Order", city zones are resolved, consignment tracking numbers are booked in under 0.3 seconds, and the customer receives instant live tracking via SMS.',
@@ -187,7 +187,7 @@ def create_pathao_order(order):
       'Nagad Merchant API Integration',
       'RSA Cryptography Payment Gateway',
       'Nagad Direct Checkout Bangladesh',
-      'CryptoWebBuild Sagor Ahamed'
+      'CryptoWebBuild Shagar Ahmed'
     ],
     summaryHeading: 'Why Modern E-Commerce Cannot Depend Solely on One Payment Rail',
     hookStory: 'Offering only bKash or only Cash on Delivery leaves up to 28% of qualified buyers stranded. Nagad has over 80 million registered accounts in Bangladesh. Implementing direct Nagad Merchant PG with RSA public-key signatures gives your customers an instant, professional checkout experience while completely automating accounting reconciliation.',
@@ -254,7 +254,7 @@ export function encryptWithPublicKey(data: string, publicKeyPem: string): string
       'Sub-Second Solana DEX Swap',
       'Dynamic Priority Fees Solana',
       'Solana RPC WebSocket Clusters',
-      'Sagor Ahamed Full Stack Web3'
+      'Shagar Ahmed Full Stack Web3'
     ],
     summaryHeading: 'The 429 Throttle Nightmare: Why Public RPCs Destroy Web3 Presales',
     hookStory: 'When a meme coin presale or NFT mint launches, public RPC endpoints drop up to 80% of transaction signatures due to rate limits and network congestion. Buyers get frustrated, hype evaporates, and capital moves elsewhere. We architect Web3 interfaces with private dedicated RPC load balancing, dynamic micro-lamport priority fee estimators, and sub-0.3s local wallet signing.',
@@ -303,7 +303,7 @@ export async function createOptimizedTransaction(
       },
       {
         question: 'Can you build custom Anchor smart contracts as well as frontends?',
-        answer: 'Yes. Principal Engineer Sagor Ahamed builds both the Rust Anchor program and the sub-second React/Next.js frontend directly.'
+        answer: 'Yes. Principal Engineer Shagar Ahmed builds both the Rust Anchor program and the sub-second React/Next.js frontend directly.'
       },
       {
         question: 'What is the staging timeline?',
@@ -324,7 +324,7 @@ export async function createOptimizedTransaction(
       'Anti-Bot Protection Web3 Presale',
       'Cloudflare Turnstile Next.js 15',
       'DDoS Protection High Volume E-Commerce',
-      'Sagor Ahamed CryptoWebBuild'
+      'Shagar Ahmed CryptoWebBuild'
     ],
     summaryHeading: 'How Sniper Bots Drain Web3 Allocations in Under 2 Seconds',
     hookStory: 'Unprotected presale smart contracts and website checkout forms get slammed by automated bot scripts that consume all early bird allocations within milliseconds. Real community members and retail buyers get left out, causing community backlash. We deploy dual-layer defense: Cloudflare Turnstile cryptographic challenges at the edge and Redis sliding-window token buckets at the API layer.',
@@ -386,7 +386,7 @@ end
       'Core Web Vitals 2026 Optimization',
       'React 18 Concurrent Transitions',
       'Sub-Second JavaScript Execution',
-      'Sagor Ahamed CryptoWebBuild'
+      'Shagar Ahmed CryptoWebBuild'
     ],
     summaryHeading: 'The Hidden INP Trap: Why Fast LCP Still Results in Poor Google Rankings',
     hookStory: 'Many web agencies brag about fast initial loading (LCP), but when a mobile user clicks "Add to Cart" or taps a navigation menu, the screen freezes for 300ms while heavy React bundles block the CPU. Google Core Web Vitals measures this delay as Interaction to Next Paint (INP). High INP scores directly hurt organic Google search ranking and cause frustrating mobile UI stutter.',
@@ -457,7 +457,7 @@ async function fetchGeminiGeneratedTopic(existingSlugs) {
 
   console.log('⚡ Querying Gemini AI to craft an original high-converting architectural article...');
 
-  const systemPrompt = `You are Sagor Ahamed, Principal Full-Stack Architect at CryptoWebBuild (cryptowebbuild.com).
+  const systemPrompt = `You are Shagar Ahmed, Principal Full-Stack Architect at CryptoWebBuild (cryptowebbuild.com).
 You specialize in 0.4s sub-second Next.js 15, Python/Django & Celery asynchronous pipelines, 1-click bKash/Nagad/Stripe checkouts, Steadfast/Pathao courier automations, Web3 Solana/EVM high-throughput dApps, and 100/100 Core Web Vitals.
 Your target audience: Serious business owners, e-commerce brands, and Web3 founders looking for custom engineering with 50/50 milestone terms.
 
@@ -474,7 +474,7 @@ Return ONLY valid JSON with this exact schema (no markdown, no extra commentary)
   "category": "Tech", // Must be one of: 'Tech', 'Guide', 'Case Study', 'Business'
   "readTime": "9 min read",
   "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&fm=webp&q=80",
-  "keywords": ["Keyword 1", "Keyword 2", "Keyword 3", "Keyword 4", "Sagor Ahamed CryptoWebBuild"],
+  "keywords": ["Keyword 1", "Keyword 2", "Keyword 3", "Keyword 4", "Shagar Ahmed CryptoWebBuild"],
   "summaryHeading": "Punchy Problem Statement Heading",
   "hookStory": "Engaging real-world hook paragraph explaining client pain points and why ordinary approaches fail...",
   "benchmarkMetrics": [
@@ -487,7 +487,7 @@ Return ONLY valid JSON with this exact schema (no markdown, no extra commentary)
     { "question": "Technical question 1?", "answer": "Clear, authoritative answer." },
     { "question": "Question 2?", "answer": "Clear, authoritative answer." },
     { "question": "Question 3?", "answer": "Clear, authoritative answer." },
-    { "question": "How fast can CryptoWebBuild deploy this?", "answer": "Principal Engineer Sagor Ahamed provides a working staging prototype in 48 hours under our 50/50 terms." }
+    { "question": "How fast can CryptoWebBuild deploy this?", "answer": "Principal Engineer Shagar Ahmed provides a working staging prototype in 48 hours under our 50/50 terms." }
   ]
 }`;
 
@@ -614,7 +614,7 @@ const ${componentName}: React.FC = () => {
           <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-200 dark:border-white/20 shrink-0">
             <img
               src="/hero-avatar.webp"
-              alt="Sagor Ahamed"
+              alt="Shagar Ahmed"
               width={44}
               height={44}
               loading="lazy"
@@ -624,7 +624,7 @@ const ${componentName}: React.FC = () => {
           </div>
           <div>
             <div className="font-bold text-sm text-slate-900 dark:text-white">
-              Sagor Ahamed
+              Shagar Ahmed
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               Principal Full-Stack Architect at CryptoWebBuild · 50/50 Milestone Terms
@@ -695,7 +695,7 @@ const ${componentName}: React.FC = () => {
       <div className="my-10">
         <ExpertBox
           title="Direct Engineering Note"
-          author="Sagor Ahamed"
+          author="Shagar Ahmed"
           role="Principal Architect at CryptoWebBuild"
           avatar="/hero-avatar.webp"
         >

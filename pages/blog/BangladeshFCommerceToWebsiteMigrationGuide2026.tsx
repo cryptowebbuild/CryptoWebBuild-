@@ -46,7 +46,7 @@ const BangladeshFCommerceToWebsiteMigrationGuide2026: React.FC = () => {
         'Steadfast Courier API Integration',
         'Edel Bangladesh Case Study',
         'F-Commerce to E-Commerce Migration',
-        'Sagor Ahamed CryptoWebBuild',
+        'Shagar Ahmed CryptoWebBuild',
       ]}
       canonical="/blog/bangladesh-fcommerce-to-website-migration-guide-2026"
       faq={faq}
@@ -116,7 +116,7 @@ const BangladeshFCommerceToWebsiteMigrationGuide2026: React.FC = () => {
       </p>
 
       <ExpertBox
-        author="Sagor Ahamed"
+        author="Shagar Ahmed"
         role="Lead Full-Stack & AI Architect"
         avatar="/hero-avatar.webp"
       >

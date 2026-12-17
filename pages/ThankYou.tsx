@@ -7,7 +7,7 @@ const ThankYou: React.FC = () => {
     <div className="container mx-auto px-6 py-20 text-center min-h-[60vh] flex flex-col justify-center items-center">
       <SEO
         title="Message Received — Thank You | CryptoWebBuild"
-        description="Thank you for contacting CryptoWebBuild. Principal Full-Stack Engineer Sagor Ahamed has received your brief and will respond within 24 hours."
+        description="Thank you for contacting CryptoWebBuild. Principal Full-Stack Engineer Shagar Ahmed has received your brief and will respond within 24 hours."
         canonical="/thank-you"
         noIndex={true}
       />
@@ -24,7 +24,7 @@ const ThankYou: React.FC = () => {
         </h1>
 
         <p className="text-gray-600 dark:text-gray-400 text-lg mb-8 leading-relaxed">
-          Thank you for reaching out to <strong className="text-gray-900 dark:text-white">CryptoWebBuild</strong>. Sagor Ahamed will review your project details and get back to you within 24 hours.
+          Thank you for reaching out to <strong className="text-gray-900 dark:text-white">CryptoWebBuild</strong>. Shagar Ahmed will review your project details and get back to you within 24 hours.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

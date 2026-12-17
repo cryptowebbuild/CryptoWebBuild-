@@ -62,7 +62,7 @@ const schema = {
         email: 'hello@cryptowebbuild.com',
         sameAs: [
           'https://github.com/cryptowebbuild',
-          'https://www.linkedin.com/in/sagorahamed',
+          'https://www.linkedin.com/in/shagar-ahmed',
           'https://medium.com/@cryptowebbuild',
           'https://www.youtube.com/@cryptowebbuildYT',
           'https://www.facebook.com/cryptowebbuild',
@@ -210,11 +210,11 @@ const AsyncAiVisibilityAudit: React.FC = () => {
             Who you are dealing with
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
-            CryptoWebBuild is run by Sagor Ahamed (Shagar Ahmed). The same identity is corroborated
+            CryptoWebBuild is run by Shagar Ahmed. The same identity is corroborated
             across public profiles, so you can check who is behind the report before you pay:
           </p>
           <ul className="list-disc pl-6 mt-4 space-y-2 text-gray-600 dark:text-gray-300 text-lg">
-            <li><a href="https://www.linkedin.com/in/sagorahamed" target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">LinkedIn — Sagor Ahamed</a></li>
+            <li><a href="https://www.linkedin.com/in/shagar-ahmed" target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">LinkedIn — Shagar Ahmed</a></li>
             <li><a href="https://github.com/cryptowebbuild" target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">GitHub — cryptowebbuild</a></li>
             <li><a href="https://medium.com/@cryptowebbuild" target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">Medium — @cryptowebbuild</a></li>
             <li><a href="https://www.youtube.com/@cryptowebbuildYT" target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">YouTube — @cryptowebbuildYT</a></li>

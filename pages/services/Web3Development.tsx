@@ -7,7 +7,7 @@ const Web3Development: React.FC = () => {
     <div className="min-h-screen bg-gray-50 dark:bg-[#020617] pt-16 pb-24">
       <SEO
         title="Full-Stack Web, E-Commerce & Web3 Development | CryptoWebBuild"
-        description="Sub-second E-Commerce storefronts, Python/Django & PostgreSQL SaaS platforms, Next.js web apps, and Web3 dApps by Sagor Ahamed."
+        description="Sub-second E-Commerce storefronts, Python/Django & PostgreSQL SaaS platforms, Next.js web apps, and Web3 dApps by Shagar Ahmed."
         canonical="/services/web3-development"
         schemaType="Service"
       />

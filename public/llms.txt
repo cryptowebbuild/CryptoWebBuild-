@@ -1,6 +1,6 @@
 # CryptoWebBuild
 
-> CryptoWebBuild is a web engineering, technical SEO and AI automation agency founded by Sagor Ahamed. It builds sub-second Next.js and Python/Django websites, 1-click e-commerce checkouts, and GEO / AI search visibility diagnostics for local service businesses. Most work is written and asynchronous — no call needed.
+> CryptoWebBuild is a web engineering, technical SEO and AI automation agency founded by Shagar Ahmed. It builds sub-second Next.js and Python/Django websites, 1-click e-commerce checkouts, and GEO / AI search visibility diagnostics for local service businesses. Most work is written and asynchronous — no call needed.
 
 ## Contact
 
@@ -9,8 +9,8 @@
 - [WhatsApp](https://wa.me/8801618138820): +880 1618-138820 (public on the website).
 - [GitHub](https://github.com/cryptowebbuild): Open-source and shipped project work.
 - Location: Dhaka, Bangladesh (remote, asynchronous, no call needed).
-- Founder: Sagor Ahamed (Shagar Ahmed).
-- [LinkedIn](https://www.linkedin.com/in/sagorahamed)
+- Founder: Shagar Ahmed.
+- [LinkedIn](https://www.linkedin.com/in/shagar-ahmed)
 - [Facebook](https://www.facebook.com/cryptowebbuild)
 - [Instagram](https://www.instagram.com/cryptowebbuild)
 - [X](https://x.com/CryptoWebBuildX)
@@ -51,7 +51,7 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 
 ## Company
 
-- [About Sagor Ahamed](https://cryptowebbuild.com/about): Founder and lead engineer.
+- [About Shagar Ahmed](https://cryptowebbuild.com/about): Founder and lead engineer.
 - [Projects and case studies](https://cryptowebbuild.com/projects): Shipped client and product work.
 - [Blog](https://cryptowebbuild.com/blog): Guides on GEO, e-commerce, engineering and Web3.
 - [Contact](https://cryptowebbuild.com/contact): Start by email — no call needed.

@@ -189,7 +189,7 @@ export const blogPosts: BlogPost[] = [
       "Sub-Second Solana DEX Swap",
       "Dynamic Priority Fees Solana",
       "Solana RPC WebSocket Clusters",
-      "Sagor Ahamed Full Stack Web3"
+      "Shagar Ahmed Full Stack Web3"
 ]
   },
 
@@ -207,7 +207,7 @@ export const blogPosts: BlogPost[] = [
       "Nagad Merchant API Integration",
       "RSA Cryptography Payment Gateway",
       "Nagad Direct Checkout Bangladesh",
-      "CryptoWebBuild Sagor Ahamed"
+      "CryptoWebBuild Shagar Ahmed"
 ]
   },
 
@@ -225,7 +225,7 @@ export const blogPosts: BlogPost[] = [
       "Automated Parcel Booking Bangladesh",
       "Pathao Merchant API Integration",
       "Next.js 15 Courier Webhook Sync",
-      "CryptoWebBuild Sagor Ahamed"
+      "CryptoWebBuild Shagar Ahmed"
 ]
   },
 
@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
       "Facebook CAPI Server Side Tracking",
       "Meta Pixel Deduplication Event ID",
       "Next.js 15 Route Handler CAPI",
-      "Sagor Ahamed CryptoWebBuild"
+      "Shagar Ahmed CryptoWebBuild"
 ]
   },
 
@@ -261,7 +261,7 @@ export const blogPosts: BlogPost[] = [
       "Headless WordPress Next.js 15",
       "E-Commerce Speed Optimization 2026",
       "ShopFast Case Study CryptoWebBuild",
-      "Sagor Ahamed Full Stack Architect"
+      "Shagar Ahmed Full Stack Architect"
 ]
   },
 
@@ -279,7 +279,7 @@ export const blogPosts: BlogPost[] = [
       "Automated Courier Dispatch Bangladesh",
       "Next.js E-Commerce Courier Sync",
       "Steadfast Consignment Webhook",
-      "Sagor Ahamed CryptoWebBuild"
+      "Shagar Ahmed CryptoWebBuild"
 ]
   },
 
@@ -297,7 +297,7 @@ export const blogPosts: BlogPost[] = [
       "Next.js 15 bKash Payment Gateway",
       "1-Click Payment Bangladesh E-Commerce",
       "bKash API Server Actions Route Handler",
-      "CryptoWebBuild Sagor Ahamed"
+      "CryptoWebBuild Shagar Ahmed"
 ]
   },
 
@@ -315,7 +315,7 @@ export const blogPosts: BlogPost[] = [
       "High Volume Ecommerce Architecture",
       "Asynchronous Checkout Processing",
       "PostgreSQL Row Locking Flash Sale",
-      "Sagor Ahamed CryptoWebBuild"
+      "Shagar Ahmed CryptoWebBuild"
 ]
   },
 
@@ -334,7 +334,7 @@ export const blogPosts: BlogPost[] = [
       '1-Click Checkout bKash Stripe',
       'Steadfast Courier API Integration',
       'Core Web Vitals 100/100',
-      'Sagor Ahamed CryptoWebBuild'
+      'Shagar Ahmed CryptoWebBuild'
     ]
   },
   {

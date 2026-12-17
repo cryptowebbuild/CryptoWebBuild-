@@ -65,7 +65,7 @@ const schema = {
         email: 'hello@cryptowebbuild.com',
         sameAs: [
           'https://github.com/cryptowebbuild',
-          'https://www.linkedin.com/in/sagorahamed',
+          'https://www.linkedin.com/in/shagar-ahmed',
           'https://medium.com/@cryptowebbuild',
           'https://www.youtube.com/@cryptowebbuildYT',
           'https://www.facebook.com/cryptowebbuild',

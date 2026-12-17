@@ -25,7 +25,7 @@ const SEO: React.FC<SEOProps> = ({
   image, 
   type = 'website',
   publishedTime,
-  author = 'Sagor Ahamed',
+  author = 'Shagar Ahmed',
   noIndex = false,
   schema,
   schemaType = 'Organization',
@@ -34,9 +34,9 @@ const SEO: React.FC<SEOProps> = ({
 }) => {
   const siteUrl = 'https://cryptowebbuild.com';
   
-  // 1. Unified Brand Identity: CryptoWebBuild by Sagor Ahamed
+  // 1. Unified Brand Identity: CryptoWebBuild by Shagar Ahmed
   const defaultTitle = "Sub-Second Web Engineering | CryptoWebBuild";
-  const defaultDescription = "Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Sagor Ahamed.";
+  const defaultDescription = "Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Shagar Ahmed.";
   const defaultImage = `${siteUrl}/og-default.png?v=20261217`;
 
   // 2. Resolve Final Values with Strict Length Clamping for 100% Ahrefs Health Score
@@ -68,7 +68,7 @@ const SEO: React.FC<SEOProps> = ({
   // 4. Comprehensive High-Intent Keywords
   const globalKeywords = [
     'CryptoWebBuild',
-    'Sagor Ahamed',
+    'Shagar Ahmed',
     'Full-Stack Product Engineer',
     'Python Django Developer',
     'React Next.js Agency',
@@ -94,7 +94,7 @@ const SEO: React.FC<SEOProps> = ({
       "description": finalDescription,
       "sameAs": [
         "https://github.com/cryptowebbuild",
-        "https://www.linkedin.com/in/sagorahamed",
+        "https://www.linkedin.com/in/shagar-ahmed",
         "https://www.facebook.com/cryptowebbuild",
         "https://www.instagram.com/cryptowebbuild",
         "https://x.com/CryptoWebBuildX",
@@ -116,7 +116,7 @@ const SEO: React.FC<SEOProps> = ({
             "@type": "ProfessionalService",
             "@id": `${siteUrl}/#organization`,
             "name": "CryptoWebBuild",
-            "alternateName": "CryptoWebBuild Engineering Studio by Sagor Ahamed",
+            "alternateName": "CryptoWebBuild Engineering Studio by Shagar Ahmed",
             "url": siteUrl,
             "image": finalImage,
             "description": finalDescription,
@@ -136,13 +136,13 @@ const SEO: React.FC<SEOProps> = ({
             "founder": {
               "@type": "Person",
               "@id": `${siteUrl}/#founder`,
-              "name": "Sagor Ahamed",
-              "alternateName": "Shagar Ahmed",
+              "name": "Shagar Ahmed",
+              "alternateName": "Sagor Ahamed",
               "jobTitle": "Founder & Principal Full-Stack Architect",
               "url": `${siteUrl}/about`,
               "sameAs": [
                 "https://github.com/cryptowebbuild",
-                "https://www.linkedin.com/in/sagorahamed",
+                "https://www.linkedin.com/in/shagar-ahmed",
                 "https://x.com/CryptoWebBuildX",
                 "https://www.youtube.com/@cryptowebbuildYT",
                 "https://medium.com/@cryptowebbuild"
@@ -150,7 +150,7 @@ const SEO: React.FC<SEOProps> = ({
             },
             "sameAs": [
               "https://github.com/cryptowebbuild",
-              "https://www.linkedin.com/in/sagorahamed",
+              "https://www.linkedin.com/in/shagar-ahmed",
               "https://www.facebook.com/cryptowebbuild",
               "https://www.instagram.com/cryptowebbuild",
               "https://x.com/CryptoWebBuildX",

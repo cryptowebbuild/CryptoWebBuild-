@@ -371,7 +371,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                 <span className="font-display font-bold text-2xl text-slate-900 dark:text-white">CryptoWebBuild</span>
               </Link>
               <p className="text-slate-600 dark:text-slate-400 text-base leading-relaxed max-w-sm">
-                Principal Full-Stack Web Engineering (Python/Django &amp; Next.js), 100/100 Technical SEO, and 24/7 RAG AI Systems. Built directly by Sagor Ahamed.
+                Principal Full-Stack Web Engineering (Python/Django &amp; Next.js), 100/100 Technical SEO, and 24/7 RAG AI Systems. Built directly by Shagar Ahmed.
               </p>
               <div className="flex flex-wrap gap-2.5 pt-1">
                 {SOCIAL_LINKS.map((item) => (
@@ -514,9 +514,17 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 
           <div className="mt-14 pt-8 border-t border-slate-200 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-500 dark:text-slate-400 text-sm font-medium">
-              © {new Date().getFullYear()} CryptoWebBuild • Engineered by Sagor Ahamed.
+              © {new Date().getFullYear()} CryptoWebBuild • Engineered by Shagar Ahmed.
             </p>
             <div className="flex flex-wrap gap-6 text-sm font-bold text-slate-600 dark:text-slate-400">
+              <a
+                href="https://www.linkedin.com/in/shagar-ahmed"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-slate-900 dark:hover:text-white transition-colors"
+              >
+                LinkedIn
+              </a>
               <a
                 href="https://github.com/cryptowebbuild"
                 target="_blank"
