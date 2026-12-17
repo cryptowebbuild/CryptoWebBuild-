@@ -448,7 +448,7 @@ const runSSG = () => {
       isArticle: true,
       image: post.image && post.image.startsWith('http')
         ? post.image
-        : `${BASE_URL}${post.image && post.image.startsWith('/') ? post.image : '/og-default.png'}`,
+        : `${BASE_URL}${post.image && post.image.startsWith('/') ? post.image : '/og-default.png?v=20261217'}`,
     };
   });
 
