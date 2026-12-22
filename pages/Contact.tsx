@@ -119,13 +119,23 @@ const Contact: React.FC = () => {
               <span>$149 GEO Diagnostic — No Call</span>
             </Link>
             <a
-              href="mailto:hello@cryptowebbuild.com"
+              href="mailto:hello@cryptowebbuild.com?subject=AUDIT%20%E2%80%94%20%24149%20AI%20Visibility%20Diagnostic&body=Hi%20Sagor%2C%0A%0AAUDIT%20%E2%80%94%20I%20want%20the%20%24149%20AI%20visibility%20diagnostic.%0A%0ABusiness%20name%3A%0AWebsite%3A%0ACity%20%2F%20service%20area%3A%0AMain%20services%3A%0A%0AThanks." 
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold text-sm shadow-sm hover:scale-105 transition-transform"
             >
               <Mail className="w-4 h-4 text-purple-500" />
-              <span>hello@cryptowebbuild.com</span>
+              <span>Reply AUDIT by email — $149, no call</span>
             </a>
           </div>
+
+          <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
+            Local service business? Start with the{' '}
+            <Link to="/tools/ai-visibility-checker" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+              free AI Visibility Checker
+            </Link>{' '}
+            (20 buyer prompts, no signup), or email AUDIT above for the $149 written diagnostic —
+            credited toward implementation within 14 days, no sales call, no guarantee of AI
+            citations or rankings.
+          </p>
 
           <div className="mt-10 p-5 rounded-2xl bg-slate-100 dark:bg-[#11131A] border border-slate-200 dark:border-white/10 text-left space-y-2">
             <div className="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">

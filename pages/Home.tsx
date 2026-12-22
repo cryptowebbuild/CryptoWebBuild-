@@ -26,7 +26,7 @@ const Home: React.FC = () => {
       id: 'auracommerce',
       title: 'Edel Bangladesh Luxury Store',
       category: '1-Click Luxury E-Commerce',
-      metric: '0.4s Load · +240% Sales',
+      metric: 'Live storefront build',
       desc: 'Replaced manual "Inbox for Price" chat with 1-click bKash/COD checkout and automated Steadfast courier sync.',
       tech: ['Next.js 15', '1-Click bKash/COD', 'Steadfast API'],
       link: '/auracommerce',
@@ -37,7 +37,7 @@ const Home: React.FC = () => {
       id: 'clickrunclaw',
       title: 'ClickRunClaw Cloud Engine',
       category: 'Global Automation SaaS',
-      metric: '7,000+ Active Users',
+      metric: 'Automation SaaS build',
       desc: 'Managed 24/7 cloud runtime deploying automated support and order agents to WhatsApp, Telegram, and Web.',
       tech: ['Python / Django', 'Vector RAG', 'Next.js'],
       link: '/clickrunclaw',
@@ -48,9 +48,9 @@ const Home: React.FC = () => {
       id: 'shopfast',
       title: 'ShopFast Headless Storefront',
       category: 'Global D2C E-Commerce',
-      metric: '100/100 Speed · +38% Lift',
+      metric: 'Headless storefront build',
       desc: 'Migrated a 4.8s WooCommerce store to a static-edge React storefront with instant Stripe and local checkout.',
-      tech: ['Next.js', 'Stripe / bKash', '100/100 SEO'],
+      tech: ['Next.js', 'Stripe / bKash', 'Technical SEO'],
       link: '/shopfast',
       liveUrl: 'https://cryptowebbuild.com/shopfast',
       img: '/projects/shopfast.webp',
@@ -60,8 +60,8 @@ const Home: React.FC = () => {
   return (
     <div className="space-y-20 md:space-y-28 overflow-x-clip">
       <SEO
-        title="CryptoWebBuild | Sub-Second Web & 100/100 SEO"
-        description="Sub-second Next.js & Python websites, 1-click E-Commerce checkouts, and 100/100 SEO by Shagar Ahmed. Pay 50% only after live testing."
+        title="AI Visibility Diagnostic $149 | CryptoWebBuild"
+        description="$149 AI Visibility Diagnostic for local service businesses — by email, no call. Free AI Visibility Checker, plus fast websites by Shagar Ahmed. No guarantee of AI citations or rankings."
         keywords={[
           'Full-Stack Web Developer',
           'Python Django Developer',
@@ -82,43 +82,52 @@ const Home: React.FC = () => {
           <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 text-xs font-mono font-semibold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span>0.4s Edge Architecture · 50/50 Risk-Free Build</span>
+              <span>$149 AI Visibility Diagnostic · By Email, No Call</span>
             </div>
 
             <h1
               className="font-display text-3xl sm:text-5xl lg:text-[56px] font-black tracking-tight leading-[1.08] text-slate-900 dark:text-white"
               style={{ textWrap: 'balance' }}
             >
-              Sub-Second Websites &amp; 1-Click Stores That{' '}
+              Does AI recommend your business — or your{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 dark:from-indigo-400 dark:via-cyan-300 dark:to-indigo-300">
-                Multiply Revenue.
+                competitor?
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-xl leading-relaxed font-normal">
-              Slow templates kill 60% of your paid traffic. I hand-code{' '}
-              <strong className="text-slate-900 dark:text-white">0.4s Next.js &amp; Python/Django systems</strong>,{' '}
-              <strong className="text-slate-900 dark:text-white">1-click Stripe/bKash checkouts</strong>, and{' '}
-              <strong className="text-slate-900 dark:text-white">100/100 Google SEO</strong>. Pay the final 50% only after testing your live staging system.
+              For local service businesses: a{' '}
+              <strong className="text-slate-900 dark:text-white">$149 AI Visibility Diagnostic</strong>{' '}
+              — 20 buyer prompts logged, competitor mentions recorded, website and Google profile
+              checked, prioritized fixes in writing. Everything by email, no sales call, credited
+              toward implementation within 14 days. I also build fast websites when the fix needs one.
             </p>
 
             {/* Clear, Focused 2-Button Action Bar */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 w-full sm:w-auto pt-1">
               <Link
-                to="/contact"
+                to="/tools/ai-visibility-checker"
                 className="w-full sm:w-auto min-h-[48px] flex items-center justify-center gap-2 px-7 py-3.5 neon-button text-white font-semibold rounded-xl text-sm whitespace-nowrap shadow-lg shadow-indigo-500/20 hover:scale-[1.02] transition-transform"
               >
                 <Zap className="w-4 h-4" />
-                <span>Claim 48-Hour Prototype</span>
+                <span>Free AI Visibility Checker</span>
               </Link>
               <Link
-                to="/services/geo-ai-search-visibility"
+                to="/services/async-ai-search-visibility-audit"
                 className="w-full sm:w-auto min-h-[48px] flex items-center justify-center gap-2 px-6 py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl hover:opacity-90 transition-opacity text-sm whitespace-nowrap shadow-sm"
               >
                 <Search className="w-4 h-4 text-indigo-500 dark:text-indigo-600" />
-                <span>$149 GEO Diagnostic — No Call</span>
+                <span>$149 AI Visibility Diagnostic — No Call</span>
               </Link>
             </div>
+            <p className="text-sm text-slate-500 dark:text-slate-400">
+              Need a website instead?{' '}
+              <Link to="/contact" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+                Claim a 48-hour prototype
+              </Link>{' '}
+              — pay the final 50% only after testing the live staging build. No guarantee of AI
+              citations, rankings, traffic or revenue.
+            </p>
 
             {/* Subtle WhatsApp & Availability Status */}
             <div className="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 font-mono">
@@ -129,10 +138,10 @@ const Home: React.FC = () => {
             {/* 4 Crisp Key Proof Metrics */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-200 dark:border-white/[0.07] w-full tabular-nums">
               {[
-                { val: '0.4s', label: 'Mobile Edge Load' },
-                { val: '100/100', label: 'Google PageSpeed' },
-                { val: '50 / 50', label: 'Pay After Live Test' },
-                { val: '100%', label: 'GitHub Code Handover' },
+                { val: '$149', label: 'AI Visibility Diagnostic' },
+                { val: '20', label: 'Buyer Prompts Logged' },
+                { val: 'No call', label: 'Written, By Email' },
+                { val: 'Free', label: 'AI Visibility Checker' },
               ].map((item) => (
                 <div
                   key={item.label}
@@ -597,7 +606,7 @@ const Home: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
-            Real feedback from live business owners whose revenue pipelines we engineered.
+            Feedback shown as provided for these projects; results vary and are not a guarantee for any other business.
           </p>
         </div>
 

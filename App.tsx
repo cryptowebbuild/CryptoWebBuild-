@@ -83,6 +83,16 @@ const FCommerceBangladesh = lazyWithRetry(() => import('./pages/FCommerceBanglad
 const GeoAiSearchVisibility = lazyWithRetry(() => import('./pages/services/GeoAiSearchVisibility'));
 const GeoSampleReport = lazyWithRetry(() => import('./pages/GeoSampleReport'));
 const AsyncAiVisibilityAudit = lazyWithRetry(() => import('./pages/services/AsyncAiVisibilityAudit'));
+const AiVisibilityChecker = lazyWithRetry(() => import('./pages/tools/AiVisibilityChecker'));
+const AiVisibilityForHvac = lazyWithRetry(() =>
+  import('./pages/services/AiVisibilityIndustry').then((m) => ({ default: m.AiVisibilityForHvac })),
+);
+const AiVisibilityForPlumbers = lazyWithRetry(() =>
+  import('./pages/services/AiVisibilityIndustry').then((m) => ({ default: m.AiVisibilityForPlumbers })),
+);
+const AiVisibilityForDentists = lazyWithRetry(() =>
+  import('./pages/services/AiVisibilityIndustry').then((m) => ({ default: m.AiVisibilityForDentists })),
+);
 
 // --- Case Studies ---
 const TokenLaunch = lazyWithRetry(() => import('./pages/cases/TokenLaunch'));
@@ -181,6 +191,10 @@ const App: React.FC = () => {
           <Route path="/services/geo-ai-search-visibility" element={<GeoAiSearchVisibility />} />
           <Route path="/geo-sample-report" element={<GeoSampleReport />} />
           <Route path="/services/async-ai-search-visibility-audit" element={<AsyncAiVisibilityAudit />} />
+          <Route path="/tools/ai-visibility-checker" element={<AiVisibilityChecker />} />
+          <Route path="/services/ai-visibility-for-hvac" element={<AiVisibilityForHvac />} />
+          <Route path="/services/ai-visibility-for-plumbers" element={<AiVisibilityForPlumbers />} />
+          <Route path="/services/ai-visibility-for-dentists" element={<AiVisibilityForDentists />} />
           <Route path="/fcommerce" element={<FCommerceBangladesh />} />
           <Route path="/bangladesh" element={<Navigate to="/fcommerce" replace />} />
 

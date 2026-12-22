@@ -131,13 +131,12 @@ const GeoAiSearchVisibility: React.FC = () => {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-[#020617] pt-16 pb-24">
       <SEO
-        title="GEO Diagnostic $149 — AI Search Visibility | CryptoWebBuild"
-        description="$149 GEO audit for plumbing companies and AI visibility audit for HVAC: 20 buyer prompts, competitor citation log, schema/GBP audit. By email, no call needed."
+        title="GEO Diagnostic for Local Businesses — $149 | CryptoWebBuild"
+        description="General GEO diagnostic for local service businesses: $149 written AI search visibility audit, 20 buyer prompts, competitor citation log, schema/GBP audit. By email, no call. US home services: see the async audit page."
         canonical="/services/geo-ai-search-visibility"
         keywords={[
           'GEO audit for plumbing companies',
           'AI visibility audit for HVAC',
-          'async AI search visibility audit for US home service businesses',
           'ChatGPT visibility audit local business $149',
           'AI search audit no call',
           'GEO audit',
@@ -164,8 +163,20 @@ const GeoAiSearchVisibility: React.FC = () => {
           $149 GEO diagnostic shows you — in writing, with dated evidence — what AI currently says
           about you, where competitors appear instead, and exactly what to fix first.
         </p>
-        <p className="text-lg font-bold text-gray-900 dark:text-white mb-12">
+        <p className="text-lg font-bold text-gray-900 dark:text-white mb-6">
           No call needed — everything is by email.
+        </p>
+        <p className="text-gray-600 dark:text-gray-300 max-w-3xl mb-12 leading-relaxed">
+          This is the general local-business page. If you run a US home service business
+          (plumbing, HVAC, roofing, electrical), the primary page for you is the{' '}
+          <Link to="/services/async-ai-search-visibility-audit" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+            async AI search visibility audit for US home service businesses
+          </Link>
+          . Not sure yet? Run the{' '}
+          <Link to="/tools/ai-visibility-checker" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+            free AI Visibility Checker
+          </Link>{' '}
+          first — 20 buyer prompts, no signup.
         </p>
 
         <div className="bg-white dark:bg-[#1e293b] p-8 md:p-12 rounded-[32px] border border-cyan-500/30 dark:border-cyan-500/20 mb-12 shadow-xl">
@@ -234,6 +245,24 @@ const GeoAiSearchVisibility: React.FC = () => {
               sample GEO diagnostic report
             </Link>{' '}
             (clearly labelled sample, public evidence only).
+          </p>
+        </div>
+
+        <div className="bg-white dark:bg-[#1e293b] p-8 md:p-12 rounded-[32px] border border-gray-200 dark:border-white/10 mb-12 shadow-xl">
+          <h2 className="font-display text-3xl font-bold mb-6 text-gray-900 dark:text-white">
+            How it works — 3 steps, all by email
+          </h2>
+          <ol className="list-decimal pl-6 space-y-4 text-gray-600 dark:text-gray-300 text-lg">
+            <li><strong>Email AUDIT</strong> with your business name, website, city or service area and main services.</li>
+            <li><strong>We test and log</strong> 20 buyer prompts, record competitor mentions, and audit your website, Google Business Profile and schema.</li>
+            <li><strong>You receive the written report</strong> with a prioritized fix list. Apply it yourself, hand it to your developer, or have us implement it — the $149 is credited within 14 days. Monitoring retests are $149/month, cancel anytime.</li>
+          </ol>
+          <p className="mt-6 text-gray-600 dark:text-gray-300">
+            See the format before you pay:{' '}
+            <Link to="/geo-sample-report" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+              labelled sample GEO diagnostic report
+            </Link>{' '}
+            (sample, public evidence only, not a client result).
           </p>
         </div>
 

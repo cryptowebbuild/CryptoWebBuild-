@@ -160,6 +160,12 @@ const HomeServicePricingPageThatGetsCalls: React.FC = () => {
         >
           See the sample GEO report
         </Link>
+        <Link
+          to="/tools/ai-visibility-checker"
+          className="inline-block px-8 py-3 rounded-xl bg-white dark:bg-white/10 border border-indigo-300 dark:border-indigo-500/40 text-indigo-700 dark:text-indigo-300 font-bold hover:opacity-90 transition-colors ml-3 mt-3"
+        >
+          Free AI Visibility Checker
+        </Link>
       </div>
     </BlogPostLayout>
   );

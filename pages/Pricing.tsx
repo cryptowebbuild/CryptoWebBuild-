@@ -66,6 +66,34 @@ const Pricing: React.FC = () => {
         </p>
       </div>
 
+      <section aria-label="Module prices" className="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-[#11131A] p-6 sm:p-10 overflow-x-auto">
+        <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white mb-4">Module prices (USD / BDT)</h2>
+        <table className="w-full text-left text-sm text-slate-600 dark:text-slate-300">
+          <thead>
+            <tr className="border-b border-slate-200 dark:border-white/10">
+              <th className="py-2 pr-4">Module</th><th className="py-2 pr-4">USD</th><th className="py-2">BDT</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Next.js storefront / web app', '$450', 'BDT 54,000'],
+              ['1-click checkout (Stripe, bKash, Nagad, COD)', '$250', 'BDT 30,000'],
+              ['Python / Django REST API & PostgreSQL', '$400', 'BDT 48,000'],
+              ['Technical SEO & AI Search (GEO)', '$200', 'BDT 24,000'],
+              ['WhatsApp & web order automation', '$300', 'BDT 36,000'],
+              ['Single landing page with contact form', '$350–550', 'BDT 42,000–66,000'],
+            ].map(([name, usd, bdt]) => (
+              <tr key={name} className="border-b border-slate-100 dark:border-white/5">
+                <td className="py-2 pr-4">{name}</td><td className="py-2 pr-4 font-bold">{usd}</td><td className="py-2">{bdt}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="mt-4 text-xs text-slate-500 dark:text-slate-400">
+          Estimate until scope is confirmed in writing by email; final 50% only after you test the staging build.
+        </p>
+      </section>
+
       <ProjectScopeBuilder hideStep />
 
       <section className="rounded-2xl border border-cyan-500/30 bg-white dark:bg-[#11131A] p-6 sm:p-10">
@@ -97,7 +125,7 @@ const Pricing: React.FC = () => {
         </div>
         <div className="flex flex-wrap gap-3">
           <Link
-            to="/services/geo-ai-search-visibility"
+            to="/services/async-ai-search-visibility-audit"
             className="inline-flex items-center justify-center min-h-[48px] px-6 py-3 neon-button text-white font-semibold rounded-xl text-sm"
           >
             Get the $149 GEO Diagnostic — No Call

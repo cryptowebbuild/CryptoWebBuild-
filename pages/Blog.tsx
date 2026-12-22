@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import OptimizedImage from '../components/OptimizedImage';
@@ -35,7 +35,15 @@ const CATEGORY_STYLES: Record<
 };
 
 const Blog: React.FC = () => {
-  const posts = blogPosts.map((post) => {
+  const [category, setCategory] = useState('All');
+  const geoFirst = [...blogPosts].sort((a, b) => {
+    const score = (p: (typeof blogPosts)[number]) =>
+      /geo|ai-search|ai visibility|chatgpt|local|hvac|pricing-page|schema/i.test(`${p.slug} ${p.title}`) ? 0 : 1;
+    return score(a) - score(b);
+  });
+  const posts = geoFirst
+    .filter((post) => category === 'All' || post.category === category)
+    .map((post) => {
     const style = CATEGORY_STYLES[post.category] || CATEGORY_STYLES.Guide;
     return {
       ...post,
@@ -99,6 +107,26 @@ const Blog: React.FC = () => {
         </div>
 
         <h2 className="sr-only">All engineering guides</h2>
+        <div className="flex flex-wrap justify-center gap-2 mb-12" role="group" aria-label="Filter guides by category">
+          {['All', 'Business', 'Guide', 'Tech', 'Case Study'].map((c) => (
+            <button
+              key={c}
+              type="button"
+              onClick={() => setCategory(c)}
+              aria-pressed={category === c}
+              className={`min-h-[44px] px-5 py-2 rounded-full text-sm font-bold border transition-colors ${
+                category === c
+                  ? 'bg-indigo-600 text-white border-indigo-600'
+                  : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-indigo-400'
+              }`}
+            >
+              {c}
+            </button>
+          ))}
+        </div>
+        <p className="text-center text-sm text-slate-500 dark:text-slate-400 -mt-6 mb-12">
+          AI visibility and local-business guides are listed first.
+        </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {posts.map((t, r) => (

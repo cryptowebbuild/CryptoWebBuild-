@@ -290,6 +290,18 @@ const WhyChatGPTDoesntRecommendYourHvacCompany: React.FC = () => {
         because nobody honestly can.
       </p>
 
+      <p>
+        For the service version of this check, see{' '}
+        <Link to="/services/ai-visibility-for-hvac" className={linkClass}>
+          AI visibility for HVAC companies
+        </Link>{' '}
+        — or run the{' '}
+        <Link to="/tools/ai-visibility-checker" className={linkClass}>
+          free AI Visibility Checker
+        </Link>{' '}
+        yourself first.
+      </p>
+
       <BlogFAQ items={faq} />
 
       <div className="my-12 rounded-3xl border border-indigo-200 dark:border-indigo-500/30 bg-indigo-50 dark:bg-indigo-500/10 p-8 text-center">
