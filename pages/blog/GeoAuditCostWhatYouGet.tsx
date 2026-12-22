@@ -325,7 +325,7 @@ const GeoAuditCostWhatYouGet: React.FC = () => {
 
       <p>
         Our{' '}
-        <Link to="/services/geo-ai-search-visibility" className={linkClass}>
+        <Link to="/services/async-ai-search-visibility-audit" className={linkClass}>
           GEO / AI search visibility diagnostic
         </Link>{' '}
         runs 20 buyer prompts for your city, logs which competitors get named and cited, audits your website,
@@ -343,10 +343,16 @@ const GeoAuditCostWhatYouGet: React.FC = () => {
           toward implementation within 14 days.
         </p>
         <Link
-          to="/services/geo-ai-search-visibility"
+          to="/services/async-ai-search-visibility-audit"
           className="inline-block px-8 py-3 rounded-xl bg-indigo-600 text-white font-bold hover:bg-indigo-500 transition-colors"
         >
           See the GEO diagnostic
+        </Link>
+        <Link
+          to="/tools/ai-visibility-checker"
+          className="inline-block px-8 py-3 rounded-xl bg-white dark:bg-white/10 border border-indigo-300 dark:border-indigo-500/40 text-indigo-700 dark:text-indigo-300 font-bold hover:opacity-90 transition-colors ml-3 mt-3"
+        >
+          Free AI Visibility Checker
         </Link>
       </div>
     </BlogPostLayout>

@@ -534,7 +534,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                 GitHub
               </a>
               <a
-                href="https://www.youtube.com/@cryptowebbuild"
+                href="https://www.youtube.com/@cryptowebbuildYT"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-slate-900 dark:hover:text-white transition-colors"
@@ -548,6 +548,28 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                 className="hover:text-slate-900 dark:hover:text-white transition-colors"
               >
                 X (Twitter)
+              </a>
+              <Link to="/tools/ai-visibility-checker" className="hover:text-slate-900 dark:hover:text-white transition-colors">
+                Free AI Checker
+              </Link>
+              <a href="/sitemap.xml" className="hover:text-slate-900 dark:hover:text-white transition-colors">
+                Sitemap
+              </a>
+              <a
+                href="https://www.facebook.com/cryptowebbuild"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-slate-900 dark:hover:text-white transition-colors"
+              >
+                Facebook
+              </a>
+              <a
+                href="https://www.instagram.com/cryptowebbuild"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-slate-900 dark:hover:text-white transition-colors"
+              >
+                Instagram
               </a>
               <a
                 href="https://wa.me/8801618138820"

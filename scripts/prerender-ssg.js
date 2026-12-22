@@ -48,6 +48,10 @@ const staticRoutes = [
   '/services/geo-ai-search-visibility',
   '/services/async-ai-search-visibility-audit',
   '/geo-sample-report',
+  '/tools/ai-visibility-checker',
+  '/services/ai-visibility-for-hvac',
+  '/services/ai-visibility-for-plumbers',
+  '/services/ai-visibility-for-dentists',
   '/fcommerce',
   '/projects',
   '/justimagine',
@@ -81,6 +85,10 @@ const SERVICE_LINKS = [
   { href: '/services/ai-automation', label: 'RAG AI Agents & Automation' },
   { href: '/services/geo-ai-search-visibility', label: 'GEO / AI Search Visibility Diagnostic ($149, no call)' },
   { href: '/services/async-ai-search-visibility-audit', label: 'Async AI Search Visibility Audit for US Home Service Businesses ($149, no call)' },
+  { href: '/tools/ai-visibility-checker', label: 'Free AI Visibility Checker for Local Businesses' },
+  { href: '/services/ai-visibility-for-hvac', label: 'AI Visibility for HVAC Companies' },
+  { href: '/services/ai-visibility-for-plumbers', label: 'AI Visibility for Plumbers' },
+  { href: '/services/ai-visibility-for-dentists', label: 'AI Visibility for Dentists' },
 ];
 
 const CASE_STUDY_LINKS = [
@@ -132,9 +140,9 @@ try {
 // Route metadata dictionary for pre-rendering
 const routeMeta = {
   '/': {
-    title: 'Sub-Second Web Engineering | CryptoWebBuild',
-    description: 'Sub-second Next.js storefronts, Django backends, and technical SEO. Public builds, public numbers, and full source handover by Shagar Ahmed.',
-    h1: 'Sub-Second Websites & 1-Click Stores That Multiply Revenue.',
+    title: 'AI Visibility Diagnostic $149 | CryptoWebBuild',
+    description: '$149 AI Visibility Diagnostic for local service businesses — by email, no call. Free AI Visibility Checker, plus fast websites by Shagar Ahmed. No guarantee of AI citations or rankings.',
+    h1: 'Does AI recommend your business — or your competitor?',
   },
   '/about': {
     title: 'About Shagar Ahmed | Lead Full-Stack Architect',
@@ -242,6 +250,26 @@ const routeMeta = {
     title: 'Async AI Search Visibility Audit for US Home Services — $149, No Call | CryptoWebBuild',
     description: 'Async AI search visibility audit for US home service businesses: a no-call, under-$150 ($149) written audit for plumbers, HVAC and other trades. 20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fixes by email. No guarantee of citations or rankings.',
     h1: 'Async AI search visibility audit for US home service businesses',
+  },
+  '/tools/ai-visibility-checker': {
+    title: 'Free AI Visibility Checker | CryptoWebBuild',
+    description: 'Free AI Visibility Prompt Checker: generate 20 buyer prompts for your local business, test them in ChatGPT and Gemini, and see if AI recommends you. No signup, no call.',
+    h1: 'Free AI Visibility Checker for Local Businesses',
+  },
+  '/services/ai-visibility-for-hvac': {
+    title: "AI Visibility for HVAC Companies | CryptoWebBuild",
+    description: "AI visibility for HVAC companies: check whether ChatGPT and Google AI recommend your heating and cooling business, then fix what stops them. Free checker, $149 email-only audit, no call.",
+    h1: "AI Visibility for HVAC Companies",
+  },
+  '/services/ai-visibility-for-plumbers': {
+    title: "AI Visibility for Plumbers | CryptoWebBuild",
+    description: "AI visibility for plumbers: see whether ChatGPT and Google AI recommend your plumbing business for leaks, drains, and emergencies. Free checker, $149 email-only audit, no call.",
+    h1: "AI Visibility for Plumbers",
+  },
+  '/services/ai-visibility-for-dentists': {
+    title: "AI Visibility for Dentists | CryptoWebBuild",
+    description: "AI visibility for dentists: check whether ChatGPT and Google AI recommend your dental clinic to nearby patients. Free checker, $149 email-only audit, no call, no guarantee claims.",
+    h1: "AI Visibility for Dentists",
   },
   '/geo-sample-report': {
     title: 'Sample GEO Diagnostic Report | CryptoWebBuild',
@@ -351,14 +379,17 @@ function extractArticleBlocks(source) {
   let match;
   while ((match = pattern.exec(body)) !== null) {
     const tag = match[1];
-    const inner = match[2];
+    let inner = match[2]
+      .replace(/\{' '\}/g, ' ')
+      .replace(/\{`[^`]*`\}/g, ' ')
+      .replace(/\{[a-zA-Z0-9_.]+\}/g, ' ');
     if (/[{}]/.test(inner)) continue;
     const text = decodeEntities(stripTags(inner));
     if (!text) continue;
     if (tag !== 'h2' && tag !== 'h3' && text.length < 45) continue;
     if (text.length > 900) continue;
     blocks.push({ tag, text });
-    if (blocks.length >= 45) break;
+    if (blocks.length >= 140) break;
   }
   return blocks;
 }
@@ -509,7 +540,7 @@ const runSSG = () => {
             <li><a href="/blog" class="font-bold hover:underline">Browse All ${blogPosts.length} Engineering Articles →</a></li>
           </ul>
         </section>`;
-    } else if (route === '/services/geo-ai-search-visibility' || route === '/services/async-ai-search-visibility-audit' || route === '/pricing' || route === '/geo-sample-report') {
+    } else if (route === '/services/geo-ai-search-visibility' || route === '/services/async-ai-search-visibility-audit' || route === '/pricing' || route === '/geo-sample-report' || route === '/tools/ai-visibility-checker' || route === '/services/ai-visibility-for-hvac' || route === '/services/ai-visibility-for-plumbers' || route === '/services/ai-visibility-for-dentists') {
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">GEO / AI Search Visibility — pricing</h2>
@@ -519,8 +550,17 @@ const runSSG = () => {
             <li><strong>GEO Deep + Monitoring Start — $999</strong>: up to 40 prompts, up to 20 priority pages.</li>
             <li><strong>GEO Monitoring — $149/month</strong>: monthly retest, cancel anytime.</li>
           </ul>
+          <p class="text-sm">Website module prices: Next.js storefront/web app $450 (BDT 54,000), 1-click checkout $250 (BDT 30,000), Django API $400 (BDT 48,000), technical SEO and GEO $200 (BDT 24,000), WhatsApp automation $300 (BDT 36,000), single landing page $350-550 (BDT 42,000-66,000). Estimate until scope is confirmed in writing.</p>
           <p class="text-sm">No call needed — everything by email: <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a>. No guarantee of AI citations, rankings, traffic or revenue.</p>
           <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/services/geo-ai-search-visibility" class="font-bold underline">GEO service page</a> · <a href="/geo-sample-report" class="font-bold underline">Sample GEO report (labelled sample, not a client result)</a> · <a href="/pricing" class="font-bold underline">Pricing</a></p>
+        </section>`;
+    } else if (route === '/about' || route === '/faq' || route === '/contact') {
+      extraLinksSection = `
+        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white">How working with CryptoWebBuild works</h2>
+          <p class="text-sm">CryptoWebBuild is run by Shagar Ahmed. The $149 AI Visibility Diagnostic for local service businesses is written and delivered by email, no call: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, prioritized fix list, credited toward implementation within 14 days. No guarantee of AI citations, rankings, traffic or revenue.</p>
+          <p class="text-sm">Start free with the <a href="/tools/ai-visibility-checker" class="font-bold underline">free AI Visibility Checker</a>, read the <a href="/geo-sample-report" class="font-bold underline">labelled sample report</a> (sample, not a client result), or email <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">AUDIT to hello@cryptowebbuild.com</a>. Website builds: written scope by email, staging build to test on your own device, final 50% only after testing, repository handover at launch.</p>
+          <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/pricing" class="font-bold underline">Pricing</a> · <a href="/contact" class="font-bold underline">Contact</a></p>
         </section>`;
     } else if (route === '/projects') {
       extraLinksSection = `
