@@ -137,3 +137,7 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 
 - [Sitemap](https://cryptowebbuild.com/sitemap.xml): Every indexable page.
 - [Full text version](https://cryptowebbuild.com/llms-full.txt): Extended llms.txt.
+
+- [One Page Per Service](https://cryptowebbuild.com/blog/one-page-per-service-home-service-seo) (Dec 23, 2026)
+
+- [Your Contact Form Is Losing You Jobs](https://cryptowebbuild.com/blog/home-service-contact-form-losing-leads) (Dec 23, 2026)
