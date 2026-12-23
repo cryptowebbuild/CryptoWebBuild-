@@ -12,6 +12,20 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'one-page-per-service-home-service-seo', slug: 'one-page-per-service-home-service-seo',
+    title: 'One Page Per Service: How Home-Service Companies Get Found for Every Job',
+    excerpt: 'A single crowded Services page cannot rank for twelve different jobs. Give each profitable service its own page.',
+    date: 'Dec 23, 2026', readTime: '6 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ['one page per service', 'home service service pages'],
+  },
+  {
+    id: 'home-service-contact-form-losing-leads', slug: 'home-service-contact-form-losing-leads',
+    title: "Your Contact Form Is Losing You Jobs (Here's the 2-Minute Test)",
+    excerpt: 'Homeowners fill in your form, hear silence, and call your competitor. The five places contact forms quietly fail.',
+    date: 'Dec 23, 2026', readTime: '5 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ['home service contact form losing leads'],
+  },
+  {
     id: 'home-service-pricing-page-that-gets-calls',
     slug: 'home-service-pricing-page-that-gets-calls',
     title: 'Should Your Home Service Website Show Prices? (Yes — Here’s How)',
