@@ -141,3 +141,5 @@ Written diagnostic of what ChatGPT, Gemini and Google AI say about a local servi
 - [One Page Per Service](https://cryptowebbuild.com/blog/one-page-per-service-home-service-seo) (Dec 23, 2026)
 
 - [Your Contact Form Is Losing You Jobs](https://cryptowebbuild.com/blog/home-service-contact-form-losing-leads) (Dec 23, 2026)
+
+- [Google Business Profile vs Website](https://cryptowebbuild.com/blog/google-business-profile-vs-website-customers-check-both) (Dec 24, 2026)
