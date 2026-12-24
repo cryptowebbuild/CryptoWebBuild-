@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'google-business-profile-vs-website-customers-check-both', slug: 'google-business-profile-vs-website-customers-check-both',
+    title: 'Google Business Profile vs Website: Why Customers Check Both Before Calling',
+    excerpt: "Customers find you on Google, then check your website to be sure you're real. If the two tell different stories, they call a competitor.",
+    date: 'Dec 24, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ['google business profile vs website', 'customers check website after google'],
+  },
+  {
     id: 'one-page-per-service-home-service-seo', slug: 'one-page-per-service-home-service-seo',
     title: 'One Page Per Service: How Home-Service Companies Get Found for Every Job',
     excerpt: 'A single crowded Services page cannot rank for twelve different jobs. Give each profitable service its own page.',

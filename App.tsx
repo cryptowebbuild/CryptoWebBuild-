@@ -140,6 +140,7 @@ const OpenClawAIWorkflowAutomation = lazyWithRetry(() => import('./pages/blog/Op
 const AISEO2026 = lazyWithRetry(() => import('./pages/blog/AISEO2026'));
 const AiSearchCitationsGeoPlaybook = lazyWithRetry(() => import('./pages/blog/AiSearchCitationsGeoPlaybook'));
 const WhyChatGPTDoesntRecommendYourHvacCompany = lazyWithRetry(() => import('./pages/blog/WhyChatGPTDoesntRecommendYourHvacCompany'));
+const GoogleBusinessProfileVsWebsiteCustomersCheckBoth = lazyWithRetry(() => import('./pages/blog/GoogleBusinessProfileVsWebsiteCustomersCheckBoth'));
 const OnePagePerServiceHomeServiceSeo = lazyWithRetry(() => import('./pages/blog/OnePagePerServiceHomeServiceSeo'));
 const HomeServiceContactFormLosingLeads = lazyWithRetry(() => import('./pages/blog/HomeServiceContactFormLosingLeads'));
 const HomeServicePricingPageThatGetsCalls = lazyWithRetry(() => import('./pages/blog/HomeServicePricingPageThatGetsCalls'));
@@ -243,6 +244,7 @@ const App: React.FC = () => {
           <Route path="/blog/openclaw-ai-workflow-automation" element={<OpenClawAIWorkflowAutomation />} />
           <Route path="/blog/ai-seo-generative-engine-optimization-2026" element={<AISEO2026 />} />
           <Route path="/blog/ai-search-citations-geo-playbook" element={<AiSearchCitationsGeoPlaybook />} />
+          <Route path="/blog/google-business-profile-vs-website-customers-check-both" element={<GoogleBusinessProfileVsWebsiteCustomersCheckBoth />} />
           <Route path="/blog/one-page-per-service-home-service-seo" element={<OnePagePerServiceHomeServiceSeo />} />
           <Route path="/blog/home-service-contact-form-losing-leads" element={<HomeServiceContactFormLosingLeads />} />
           <Route path="/blog/home-service-pricing-page-that-gets-calls" element={<HomeServicePricingPageThatGetsCalls />} />
