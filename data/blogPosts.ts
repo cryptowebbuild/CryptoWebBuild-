@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'outdated-website-looks-closed-customers', slug: 'outdated-website-looks-closed-customers',
+    title: 'Your Website Looks Closed: 7 Outdated Signals That Cost Local Businesses Calls',
+    excerpt: "An old footer year, stale photos and last year's holiday notice can make a busy local business look shut down. Here are the 7 outdated signals to fix first.",
+    date: 'Dec 25, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ['outdated website losing customers', 'website looks closed'],
+  },
+  {
     id: 'google-business-profile-vs-website-customers-check-both', slug: 'google-business-profile-vs-website-customers-check-both',
     title: 'Google Business Profile vs Website: Why Customers Check Both Before Calling',
     excerpt: "Customers find you on Google, then check your website to be sure you're real. If the two tell different stories, they call a competitor.",
