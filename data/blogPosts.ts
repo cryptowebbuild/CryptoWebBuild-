@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'missed-calls-losing-customers-local-business', slug: 'missed-calls-losing-customers-local-business',
+    title: 'Missed Calls Are Quietly Costing Local Businesses Booked Jobs',
+    excerpt: "A homeowner who gets no answer rarely leaves a voicemail — she calls the next company. Here's how to catch missed calls with a fast callback and text-back.",
+    date: 'Dec 26, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ['missed calls losing customers local business', 'missed call text-back'],
+  },
+  {
     id: 'outdated-website-looks-closed-customers', slug: 'outdated-website-looks-closed-customers',
     title: 'Your Website Looks Closed: 7 Outdated Signals That Cost Local Businesses Calls',
     excerpt: "An old footer year, stale photos and last year's holiday notice can make a busy local business look shut down. Here are the 7 outdated signals to fix first.",
