@@ -141,6 +141,7 @@ const AISEO2026 = lazyWithRetry(() => import('./pages/blog/AISEO2026'));
 const AiSearchCitationsGeoPlaybook = lazyWithRetry(() => import('./pages/blog/AiSearchCitationsGeoPlaybook'));
 const WhyChatGPTDoesntRecommendYourHvacCompany = lazyWithRetry(() => import('./pages/blog/WhyChatGPTDoesntRecommendYourHvacCompany'));
 const OutdatedWebsiteLooksClosedCustomers = lazyWithRetry(() => import('./pages/blog/OutdatedWebsiteLooksClosedCustomers'));
+const MissedCallsLosingCustomers = lazyWithRetry(() => import('./pages/blog/MissedCallsLosingCustomers'));
 const GoogleBusinessProfileVsWebsiteCustomersCheckBoth = lazyWithRetry(() => import('./pages/blog/GoogleBusinessProfileVsWebsiteCustomersCheckBoth'));
 const OnePagePerServiceHomeServiceSeo = lazyWithRetry(() => import('./pages/blog/OnePagePerServiceHomeServiceSeo'));
 const HomeServiceContactFormLosingLeads = lazyWithRetry(() => import('./pages/blog/HomeServiceContactFormLosingLeads'));
@@ -246,6 +247,7 @@ const App: React.FC = () => {
           <Route path="/blog/ai-seo-generative-engine-optimization-2026" element={<AISEO2026 />} />
           <Route path="/blog/ai-search-citations-geo-playbook" element={<AiSearchCitationsGeoPlaybook />} />
           <Route path="/blog/outdated-website-looks-closed-customers" element={<OutdatedWebsiteLooksClosedCustomers />} />
+          <Route path="/blog/missed-calls-losing-customers-local-business" element={<MissedCallsLosingCustomers />} />
           <Route path="/blog/google-business-profile-vs-website-customers-check-both" element={<GoogleBusinessProfileVsWebsiteCustomersCheckBoth />} />
           <Route path="/blog/one-page-per-service-home-service-seo" element={<OnePagePerServiceHomeServiceSeo />} />
           <Route path="/blog/home-service-contact-form-losing-leads" element={<HomeServiceContactFormLosingLeads />} />
