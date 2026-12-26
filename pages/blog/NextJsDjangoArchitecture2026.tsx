@@ -370,7 +370,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
                 Edel Bangladesh Storefront
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Replaced manual &ldquo;Inbox for Price&rdquo; chat selling with a 0.4s Next.js storefront, 1-click bKash/Nagad checkout, and automated Steadfast courier synchronization. First month sales increased by <strong>+240%</strong>.
+                Replaced manual &ldquo;Inbox for Price&rdquo; chat selling with a 0.4s Next.js storefront, 1-click bKash/Nagad checkout, and automated Steadfast courier synchronization. This is a sample build; no sales results are claimed.
               </p>
             </div>
             <div className="pt-3 border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs">
@@ -399,7 +399,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
                 ClickRunClaw Cloud Engine
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Architected a high-concurrency Python/Django and Vector RAG backend serving <strong>7,000+ active users</strong> across WhatsApp and Telegram with sub-0.6s response times and 99.99% uptime.
+                Built ClickRunClaw, our own Python/Django automation product for enquiry-to-CRM workflows. It is new; no user or uptime results are claimed.
               </p>
             </div>
             <div className="pt-3 border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs">
@@ -480,13 +480,13 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           </a>
 
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: 01618-138820</span>
+            <span>WhatsApp: 01999-520514</span>
           </a>
         </div>
       </div>

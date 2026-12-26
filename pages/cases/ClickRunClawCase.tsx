@@ -26,7 +26,7 @@ const ClickRunClawCase: React.FC = () => {
           },
         },
         description:
-          'How Shagar Ahmed architected ClickRunClaw.com — a managed 24/7 cloud runtime serving 7,000+ active users with 1-click webhook provisioning for WhatsApp, Telegram, and Web.',
+          'How Shagar Ahmed architected ClickRunClaw.com — our own enquiry-to-CRM automation product for EU small businesses (new; no client results claimed).',
       },
       {
         '@type': 'SoftwareApplication',
@@ -47,7 +47,7 @@ const ClickRunClawCase: React.FC = () => {
     <div className="max-w-5xl mx-auto px-6 py-8 min-h-screen space-y-12">
       <SEO
         title="ClickRunClaw Case Study | 24/7 Cloud Engine for WhatsApp & Web Automation"
-        description="Explore the engineering behind ClickRunClaw.com: a high-concurrency Python/Django & Next.js cloud runtime serving 7,000+ users with 99.98% uptime."
+        description="Explore the engineering behind ClickRunClaw.com: our own Python/Django automation product; new, with no user or uptime results claimed."
         keywords={[
           'ClickRunClaw',
           'OpenClaw Cloud Hosting',
@@ -85,7 +85,7 @@ const ClickRunClawCase: React.FC = () => {
           style={{ textWrap: 'balance' }}
         >
           ClickRunClaw: Managed 24/7 Cloud Runtime Scaling to{' '}
-          <span className="text-indigo-600 dark:text-indigo-400">7,000+ Active Users.</span>
+          <span className="text-indigo-600 dark:text-indigo-400">Own Product, Honestly Labelled.</span>
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
           Businesses wanted 24/7 WhatsApp, Telegram, and Web order automation without managing Docker servers, Linux VPS terminals, or broken webhook tunnels. We engineered{' '}
@@ -127,8 +127,8 @@ const ClickRunClawCase: React.FC = () => {
       {/* 4 Production Benchmarks */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 tabular-nums">
         {[
-          { label: 'Active Users', val: '7,000+', sub: 'Global SaaS Adoption' },
-          { label: 'System Uptime', val: '99.98%', sub: 'Isolated Docker Nodes' },
+          { label: 'Status', val: 'New', sub: 'Own product, no client results claimed' },
+          { label: 'Hosting', val: 'EU', sub: 'Agreed in writing' },
           { label: 'Webhook Latency', val: '< 120ms', sub: 'WhatsApp / Telegram' },
           { label: 'Provisioning Time', val: '8 Seconds', sub: '1-Click Container Boot' },
         ].map((stat) => (
@@ -180,7 +180,7 @@ const ClickRunClawCase: React.FC = () => {
             03 · Commercial Impact
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Scaled organically to 7,000+ users via 100/100 Technical SEO and sub-second page loads, proving our ability to ship production-grade global SaaS platforms.
+            Built and operated by CryptoWebBuild as our own product. It is new, so we claim no user numbers or client results for it yet.
           </p>
         </div>
       </div>
@@ -228,13 +228,13 @@ const ClickRunClawCase: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20inspected%20your%20ClickRunClaw%20case%20study%20and%20want%20to%20build%20a%20custom%20SaaS%20or%20automation%20system."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20inspected%20your%20ClickRunClaw%20case%20study%20and%20want%20to%20build%20a%20custom%20SaaS%20or%20automation%20system."
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm inline-flex items-center justify-center gap-2 hover:border-indigo-500/40 transition-colors"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: 01618-138820</span>
+            <span>WhatsApp: 01999-520514</span>
           </a>
         </div>
       </div>

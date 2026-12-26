@@ -67,7 +67,7 @@ const BangladeshFCommerceToWebsiteMigrationGuide2026: React.FC = () => {
       </p>
 
       {/* --- REAL EXAMPLE: EDEL BANGLADESH --- */}
-      <h2>The Blueprint: How Edel Bangladesh Scaled Mobile Orders by +240%</h2>
+      <h2>The Blueprint: How Edel Bangladesh Sample Build: 1-Click Mobile Checkout</h2>
       <p>
         Take our recent production client, <strong>Edel Bangladesh</strong> (<a href="https://cryptowebbuild.github.io/edel-bangladesh/" target="_blank" rel="noopener noreferrer" className="text-purple-600 dark:text-cyan-400 font-bold hover:underline">inspect the live demo here</a>). Edel sells exquisite bridal jewelry and royal churi sets.
       </p>

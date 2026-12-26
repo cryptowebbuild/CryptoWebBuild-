@@ -156,7 +156,7 @@ export const ArchitectureComparison: React.FC = () => {
             ⚡ <strong>The Math:</strong> A 1-second delay in page load time reduces mobile conversions by 7%. Our architectures load in under 0.8 seconds.
           </div>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20replace%20my%20slow%20website%20with%20a%20sub-second%20Next.js%20architecture."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20replace%20my%20slow%20website%20with%20a%20sub-second%20Next.js%20architecture."
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 px-6 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs shadow-md transition-colors"

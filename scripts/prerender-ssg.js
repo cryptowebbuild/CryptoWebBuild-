@@ -228,7 +228,7 @@ const routeMeta = {
   },
   '/projects': {
     title: 'Verified Case Studies & Portfolio | CryptoWebBuild',
-    description: 'Inspect live production platforms: Edel Bangladesh, ClickRunClaw (7,000+ users), ShopFast, Vanguard SaaS, and AutoGit DevOps.',
+    description: 'Inspect live production platforms: Edel Bangladesh, ClickRunClaw (own product), ShopFast, Vanguard SaaS, and AutoGit DevOps.',
     h1: 'Shipped Systems & Verified Production Deployments',
   },
   '/justimagine': {
@@ -297,13 +297,13 @@ const routeMeta = {
     h1: 'Terms of Service & Engagement Terms',
   },
   '/clickrunclaw': {
-    title: 'ClickRunClaw Case Study | 7,000+ Active Users SaaS',
-    description: 'How Shagar Ahmed architected ClickRunClaw.com — a 24/7 managed cloud runtime for WhatsApp & web automation with 99.98% uptime.',
-    h1: 'ClickRunClaw: Managed 24/7 Cloud Engine for 7,000+ Users',
+    title: 'ClickRunClaw Case Study | Own Automation Product',
+    description: 'How Shagar Ahmed architected ClickRunClaw.com — our own enquiry-to-CRM automation product (new; no client results claimed).',
+    h1: 'ClickRunClaw: Our Own Enquiry-to-CRM Automation Product',
   },
   '/auracommerce': {
     title: 'Edel Bangladesh Case Study | 1-Click Luxury Store',
-    description: 'How Shagar Ahmed transformed Edel Bangladesh from manual chat chaos into a 0.4s storefront with 1-click bKash and +240% sales.',
+    description: 'How Shagar Ahmed built the Edel Bangladesh sample storefront with 1-click bKash checkout (no sales results claimed).',
     h1: 'Edel Bangladesh: 1-Click Luxury Storefront & Courier Sync',
   },
   '/shopfast': {
@@ -631,7 +631,7 @@ const crawlableShell = `
             </p>
             ${articleBlocksHtml}
             <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap gap-4 text-xs">
-              <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a>
+              <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a>
               <span>·</span>
               <a href="/services/geo-ai-search-visibility" class="font-bold underline">$149 GEO Diagnostic — by email, no call</a>
               <span>·</span>
@@ -781,7 +781,7 @@ const crawlableShell = `
           image: `${BASE_URL}/hero-avatar.webp`,
           founder: { '@id': personId },
           email: 'hello@cryptowebbuild.com',
-          telephone: '+8801618138820',
+          telephone: '+8801999520514',
           priceRange: '$$$',
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [

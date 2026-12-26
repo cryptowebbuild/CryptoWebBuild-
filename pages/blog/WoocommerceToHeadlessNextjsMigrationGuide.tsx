@@ -199,7 +199,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
           <span>Real-World Proof: Edel Bangladesh &amp; ClickRunClaw</span>
         </h3>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          We implemented these exact sub-second checkout pipelines on <strong className="text-slate-900 dark:text-white">Edel Bangladesh</strong>, enabling 1-click bKash/COD orders and automated Steadfast courier booking that resulted in a <span className="text-emerald-600 dark:text-emerald-400 font-bold">+240% sales increase</span> in month one. For <strong className="text-slate-900 dark:text-white">ClickRunClaw Cloud</strong>, our Python/Django vector architecture currently handles 7,000+ active users with sub-0.6s response times.
+          You can test this checkout pattern in our <strong className="text-slate-900 dark:text-white">Edel Bangladesh sample build</strong>, with 1-click bKash/COD orders and automated Steadfast courier booking. <strong className="text-slate-900 dark:text-white">ClickRunClaw</strong> is our own automation product, built and operated by CryptoWebBuild; it is new and we claim no client results for it yet.
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <a
@@ -263,7 +263,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2"

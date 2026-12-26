@@ -9,7 +9,6 @@ import {
   ArrowRight,
   MessageSquare,
   ExternalLink,
-  Star,
 } from 'lucide-react';
 import SEO from '../components/SEO';
 import OptimizedImage from '../components/OptimizedImage';
@@ -25,7 +24,7 @@ const Home: React.FC = () => {
     {
       id: 'auracommerce',
       title: 'Edel Bangladesh Luxury Store',
-      category: '1-Click Luxury E-Commerce',
+      category: 'Sample Build · 1-Click E-Commerce',
       metric: 'Live storefront build',
       desc: 'Replaced manual "Inbox for Price" chat with 1-click bKash/COD checkout and automated Steadfast courier sync.',
       tech: ['Next.js 15', '1-Click bKash/COD', 'Steadfast API'],
@@ -36,9 +35,9 @@ const Home: React.FC = () => {
     {
       id: 'clickrunclaw',
       title: 'ClickRunClaw Cloud Engine',
-      category: 'Global Automation SaaS',
+      category: 'Own Product · Automation SaaS',
       metric: 'Automation SaaS build',
-      desc: 'Managed 24/7 cloud runtime deploying automated support and order agents to WhatsApp, Telegram, and Web.',
+      desc: 'Our own product, built and operated by CryptoWebBuild: enquiry-to-CRM automation for EU small businesses. New product, no client results claimed.',
       tech: ['Python / Django', 'Vector RAG', 'Next.js'],
       link: '/clickrunclaw',
       liveUrl: 'https://clickrunclaw.com/',
@@ -47,9 +46,9 @@ const Home: React.FC = () => {
     {
       id: 'shopfast',
       title: 'ShopFast Headless Storefront',
-      category: 'Global D2C E-Commerce',
+      category: 'Sample Build · Headless E-Commerce',
       metric: 'Headless storefront build',
-      desc: 'Migrated a 4.8s WooCommerce store to a static-edge React storefront with instant Stripe and local checkout.',
+      desc: 'Sample headless storefront build showing a fast static-edge React checkout with Stripe and local payment options.',
       tech: ['Next.js', 'Stripe / bKash', 'Technical SEO'],
       link: '/shopfast',
       liveUrl: 'https://cryptowebbuild.com/shopfast',
@@ -132,7 +131,7 @@ const Home: React.FC = () => {
             {/* Subtle WhatsApp & Availability Status */}
             <div className="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01618-138820</strong> · Available for December 2026</span>
+              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01999-520514</strong> · Available for December 2026</span>
             </div>
 
             {/* 4 Crisp Key Proof Metrics */}
@@ -178,7 +177,7 @@ const Home: React.FC = () => {
                     Shagar Ahmed
                   </h2>
                   <p className="text-xs text-slate-600 dark:text-slate-400">
-                    Python/Django · Next.js 15 · 100/100 SEO
+                    Python/Django · Next.js 15 · Technical SEO
                   </p>
                 </div>
               </div>
@@ -265,10 +264,10 @@ const Home: React.FC = () => {
                       stroke="rgba(16, 185, 129, 0.45)"
                     />
                     <text x="47" y="23" textAnchor="middle" fill="#F8FAFC" fontSize="10" fontWeight="700" fontFamily="monospace">
-                      100/100 SEO
+                      Technical SEO
                     </text>
                     <text x="47" y="39" textAnchor="middle" fill="#10B981" fontSize="10" fontWeight="700" fontFamily="monospace">
-                      +240% Sales
+                      Fast Checkout
                     </text>
                   </g>
                 </svg>
@@ -352,9 +351,9 @@ const Home: React.FC = () => {
             {
               icon: Search,
               badge: '02 · Speed & Technical SEO',
-              title: 'Technical SEO & Google #1 Ranking',
+              title: 'Technical SEO & AI Visibility',
               desc: 'Core Web Vitals engineering, Schema.org JSON-LD, and AI Search (GEO) indexing that capture high-intent buyers organically.',
-              tech: ['Engineered for 100/100 PageSpeed', 'JSON-LD Structured Data', 'Meta CAPI & GA4'],
+              tech: ['Engineered for fast PageSpeed', 'JSON-LD Structured Data', 'Meta CAPI & GA4'],
               link: '/services/crypto-growth',
               cta: 'Explore SEO System',
             },
@@ -535,7 +534,7 @@ const Home: React.FC = () => {
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 mb-2">
                   <span className="px-2.5 py-1 rounded-full bg-slate-900/[0.04] dark:bg-white/5 border border-slate-200 dark:border-white/10 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
-                    Local Service / SEO
+                    Sample Build · Local Service / SEO
                   </span>
                   <span className="text-xs font-mono text-slate-500 dark:text-slate-400">Rugby, UK</span>
                 </div>
@@ -596,35 +595,30 @@ const Home: React.FC = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div className="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">
-              03 · Client Feedback &amp; Real Outcomes
+              03 · Sample Work &amp; Own Products, Labelled
             </div>
             <h2
               className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight"
               style={{ textWrap: 'balance' }}
             >
-              Direct ROI. Zero Inbox Chaos.
+              Honest proof. No borrowed results.
             </h2>
           </div>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
-            Feedback shown as provided for these projects; results vary and are not a guarantee for any other business.
+            We do not publish client testimonials we cannot prove. What you see below is sample work and our own product, labelled as such — judge the builds themselves.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="p-6 sm:p-7 rounded-3xl glass-panel border border-amber-500/20 bg-amber-500/[0.02] flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                ))}
-              </div>
               <p lang="bn" className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed italic">
-                &ldquo;আমাদের ফেসবুক পেইজের ইনবক্সে সারাদিন মেসেজ রিপ্লাই দেওয়া আর সাইজ বোঝানোর প্যারা শেষ। সাগর ভাইয়ের তৈরি করা 1-ক্লিক ওয়েবসাইট লাইভ হওয়ার ১ম মাসেই অর্ডার বেড়েছে ২৪০% এবং স্টেডফাস্ট কুরিয়ারের সাথে সব অটোমেটিক বুকিং হয়ে যায়।&rdquo;
+                Sample build: a 1-click storefront with bKash/COD checkout and Steadfast courier booking, built to replace manual inbox selling. Open the live demo and test the checkout yourself.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-200/80 dark:border-white/[0.06] flex items-center justify-between">
               <div>
-                <div className="font-bold text-slate-900 dark:text-white text-sm">Edel Bangladesh</div>
+                <div className="font-bold text-slate-900 dark:text-white text-sm">Edel Bangladesh — Sample Build</div>
                 <div className="text-xs text-slate-500 dark:text-slate-400">Luxury Bridal Jewelry &amp; Churi</div>
               </div>
               <a
@@ -641,19 +635,14 @@ const Home: React.FC = () => {
 
           <div className="p-6 sm:p-7 rounded-3xl glass-panel border border-indigo-500/20 bg-indigo-500/[0.02] flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                ))}
-              </div>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed italic">
-                &ldquo;Managing 7,000+ active users across WhatsApp and Telegram used to crash our servers. Sagor architected our Python/Django vector runtime with sub-0.6s response times and zero downtime. Elite engineering.&rdquo;
+                Our own product, built and operated by CryptoWebBuild. It is new and we claim no client results for it yet — the site itself shows exactly what the $499 pilot builds.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-200/80 dark:border-white/[0.06] flex items-center justify-between">
               <div>
-                <div className="font-bold text-slate-900 dark:text-white text-sm">ClickRunClaw Cloud</div>
-                <div className="text-xs text-slate-500 dark:text-slate-400">Global Automation SaaS</div>
+                <div className="font-bold text-slate-900 dark:text-white text-sm">ClickRunClaw — Own Product</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400">Built &amp; operated by CryptoWebBuild</div>
               </div>
               <a
                 href="https://clickrunclaw.com/"
@@ -661,7 +650,7 @@ const Home: React.FC = () => {
                 rel="noopener noreferrer"
                 className="text-xs text-indigo-400 hover:text-indigo-300 font-bold inline-flex items-center gap-1"
               >
-                <span>Live SaaS</span>
+                <span>Live Site</span>
                 <ExternalLink className="w-3 h-3" />
               </a>
             </div>
@@ -669,18 +658,13 @@ const Home: React.FC = () => {
 
           <div className="p-6 sm:p-7 rounded-3xl glass-panel border border-emerald-500/20 bg-emerald-500/[0.02] flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                ))}
-              </div>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed italic">
-                &ldquo;Our WooCommerce store was loading in 4.8 seconds and bleeding paid ad spend. Sagor migrated us to a headless Next.js setup with 100/100 PageSpeed. Organic checkout completion jumped +38% in the first 3 weeks.&rdquo;
+                Sample build: a headless Next.js storefront showing fast product pages and a short checkout path. No sales results are claimed for this demo.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-200/80 dark:border-white/[0.06] flex items-center justify-between">
               <div>
-                <div className="font-bold text-slate-900 dark:text-white text-sm">ShopFast D2C</div>
+                <div className="font-bold text-slate-900 dark:text-white text-sm">ShopFast — Sample Build</div>
                 <div className="text-xs text-slate-500 dark:text-slate-400">Direct-to-Consumer Brand</div>
               </div>
               <Link
@@ -823,7 +807,7 @@ const Home: React.FC = () => {
           </h2>
 
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Work 1-on-1 with Principal Engineer <strong className="text-slate-900 dark:text-white">Shagar Ahmed</strong>. Launch a sub-second storefront or web app in days—backed by verifiable PageSpeed 100/100 benchmarks.
+            Work 1-on-1 with Principal Engineer <strong className="text-slate-900 dark:text-white">Shagar Ahmed</strong>. Launch a sub-second storefront or web app in days—backed by measurable PageSpeed benchmarks you can test yourself.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -844,13 +828,13 @@ const Home: React.FC = () => {
             </Link>
 
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm sm:text-base font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap tabular-nums"
             >
               <MessageSquare className="w-4 h-4 text-emerald-500" />
-              <span>WhatsApp: 01618-138820</span>
+              <span>WhatsApp: 01999-520514</span>
             </a>
           </div>
         </div>

@@ -177,7 +177,7 @@ const Services: React.FC = () => {
                 Sub-second headless E-commerce &amp; F-commerce storefronts, 1-click checkout (Stripe, PayPal, bKash, Nagad), and automated courier webhooks (Steadfast/Pathao) optimized for maximum conversion.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
-                {['1-Click Checkout', 'Stripe / bKash', 'Courier API', '+240% Conversion'].map((tag) => (
+                {['1-Click Checkout', 'Stripe / bKash', 'Courier API', '1-Click Checkout'].map((tag) => (
                   <span
                     key={tag}
                     className="px-4 py-1.5 bg-gray-100 dark:bg-white/5 rounded-full text-sm font-bold text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-white/5 group-hover:border-cyan-500/30 transition-colors"

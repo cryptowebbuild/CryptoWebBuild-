@@ -25,7 +25,7 @@ const AuraCommerce: React.FC = () => {
       },
     },
     description:
-      'How Shagar Ahmed engineered a sub-second, 1-click storefront for Edel Bangladesh, eliminating "Inbox for Price" friction and scaling mobile orders by +240%.',
+      'How Shagar Ahmed engineered a sub-second, 1-click storefront for Edel Bangladesh, eliminating "Inbox for Price" friction and with 1-click checkout (sample build).',
     keywords:
       'Edel Bangladesh, F-Commerce Website, 1-Click Checkout bKash, Steadfast Courier API, React Headless Commerce, Sub-Second Storefront',
   };
@@ -34,7 +34,7 @@ const AuraCommerce: React.FC = () => {
     <div className="container mx-auto px-6 min-h-screen">
       <SEO
         title="Edel Bangladesh Case Study | 1-Click Luxury E-Commerce Engine"
-        description="Discover how we engineered a sub-second 1-click storefront for Edel Bangladesh. Automated bKash & COD checkout, Steadfast courier sync, and +240% order growth."
+        description="Discover how we engineered a sub-second 1-click storefront for Edel Bangladesh. Automated bKash & COD checkout, Steadfast courier sync, and 1-click checkout."
         keywords={[
           'Edel Bangladesh',
           'F-Commerce Website Development',
@@ -115,10 +115,10 @@ const AuraCommerce: React.FC = () => {
           </div>
           <div className="glass-panel p-5 rounded-2xl border-t-2 border-amber-500 text-center">
             <span className="text-gray-500 dark:text-gray-400 text-xs font-bold uppercase tracking-wider block mb-1">
-              Order Lift
+              Status
             </span>
-            <p className="font-mono text-2xl font-black text-purple-600 dark:text-purple-400">+240%</p>
-            <span className="text-[11px] text-gray-500">Mobile Conversions</span>
+            <p className="font-mono text-2xl font-black text-purple-600 dark:text-purple-400">Sample</p>
+            <span className="text-[11px] text-gray-500">No sales results claimed</span>
           </div>
           <div className="glass-panel p-5 rounded-2xl border-t-2 border-cyan-500 text-center">
             <span className="text-gray-500 dark:text-gray-400 text-xs font-bold uppercase tracking-wider block mb-1">
@@ -206,13 +206,13 @@ const AuraCommerce: React.FC = () => {
               Claim Your 48-Hour Prototype
             </Link>
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20saw%20your%20Edel%20Bangladesh%20case%20study%20and%20want%20a%20similar%201-click%20storefront%20for%20my%20business!"
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20saw%20your%20Edel%20Bangladesh%20case%20study%20and%20want%20a%20similar%201-click%20storefront%20for%20my%20business!"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold rounded-xl text-sm transition-colors shadow-md flex items-center justify-center gap-2"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>WhatsApp (01618-138820)</span>
+              <span>WhatsApp (01999-520514)</span>
             </a>
           </div>
         </div>

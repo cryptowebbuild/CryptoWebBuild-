@@ -184,7 +184,7 @@ export const EdelMockup: React.FC<EdelMockupProps> = ({
           <span className="truncate">Production Store: <strong className="text-slate-200">facebook.com/edelbangladesh</strong></span>
         </div>
         <div className="font-mono text-slate-300 tabular-nums shrink-0 ml-2">
-          +240% Sales Lift
+          Sample Build
         </div>
       </div>
     </div>

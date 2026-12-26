@@ -85,7 +85,7 @@ const CASES: CaseProof[] = [
       speed: '< 1.5s Instant AI Reply',
       score: '24/7 Zero Hallucination',
       conversion: '82% Automated Resolution',
-      result: 'Over 7,000+ customer queries handled automatically with instant order & presale lookup.',
+      result: 'Example automation: instant order & presale lookup from your own catalog data.',
     },
     highlights: [
       'Vector Database RAG Architecture',

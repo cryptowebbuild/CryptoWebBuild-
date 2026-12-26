@@ -38,12 +38,12 @@ const HireUsCTA: React.FC = () => {
               Start by Email — No Call Needed
             </Link>
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%27m%20reading%20your%20CryptoWebBuild%20blog%20and%20want%20to%20discuss%20a%20project!"
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%27m%20reading%20your%20CryptoWebBuild%20blog%20and%20want%20to%20discuss%20a%20project!"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[48px] px-8 py-4 bg-transparent border-2 border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold text-lg rounded-2xl hover:bg-gray-50 dark:hover:bg-white/5 transition-colors duration-200 flex items-center justify-center"
             >
-              WhatsApp: 01618-138820
+              WhatsApp: 01999-520514
             </a>
           </div>
 
