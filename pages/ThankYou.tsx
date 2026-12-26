@@ -35,12 +35,12 @@ const ThankYou: React.FC = () => {
             Back to Home
           </Link>
           <a
-            href="https://wa.me/8801618138820"
+            href="https://wa.me/8801999520514"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-3.5 rounded-xl bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold hover:border-purple-500/40 transition-colors"
           >
-            WhatsApp: 01618-138820
+            WhatsApp: 01999-520514
           </a>
         </div>
       </div>

@@ -7,7 +7,7 @@
 - **Founder & Lead Architect:** Shagar Ahmed (Full-Stack Product Engineer & AI Automation Architect)
 - **Official Domain:** [https://cryptowebbuild.com](https://cryptowebbuild.com)
 - **Primary Positioning:** "Don't Just Build a Website. Build a High-Speed Revenue & Automation Machine."
-- **Direct WhatsApp:** [+880 1618-138820](https://wa.me/8801618138820) (Local Bangladesh: 01618-138820)
+- **Direct WhatsApp:** [+880 1999-520514](https://wa.me/8801999520514) (Local Bangladesh: 01999-520514)
 - **Email:** [hello@cryptowebbuild.com](mailto:hello@cryptowebbuild.com)
 - **Telegram:** [@cryptowebbuild](https://t.me/cryptowebbuild)
 - **GitHub:** [https://github.com/cryptowebbuild](https://github.com/cryptowebbuild)
@@ -47,7 +47,7 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 - **Key Results:**
   - 0.4s load time on mobile 4G networks.
   - Eliminated manual "Inbox for Price" drop-offs.
-  - +240% increase in mobile order conversion.
+  - Sample build; no sales results claimed.
 
 ### 2. ShopFast Headless Storefront
 - **Live URL:** [https://cryptowebbuild.com/shopfast](https://cryptowebbuild.com/shopfast)
@@ -58,7 +58,7 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 ### 3. ClickRunClaw (Flagship AI SaaS Engine)
 - **Live URL:** [https://clickrunclaw.com/](https://clickrunclaw.com/)
 - **Case Study URL:** [https://cryptowebbuild.com/clickrunclaw](https://cryptowebbuild.com/clickrunclaw)
-- **Category:** Managed AI Cloud Runtime (7,000+ Active Users)
+- **Category:** Own automation product, built and operated by CryptoWebBuild (new; no client results claimed)
 - **Description:** Managed 24/7 cloud infrastructure for autonomous OpenClaw & RAG AI agents with 1-click webhook provisioning for WhatsApp, Discord, and Telegram.
 
 ### 4. Vanguard B2B Financial SaaS
@@ -89,6 +89,6 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 ---
 
 ## 5. Contact & Booking Information
-- **WhatsApp:** [+880 1618-138820](https://wa.me/8801618138820)
+- **WhatsApp:** [+880 1999-520514](https://wa.me/8801999520514)
 - **Website:** [https://cryptowebbuild.com/contact](https://cryptowebbuild.com/contact)
 - **Email:** [hello@cryptowebbuild.com](mailto:hello@cryptowebbuild.com)

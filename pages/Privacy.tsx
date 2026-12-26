@@ -24,7 +24,7 @@ const Privacy: React.FC = () => {
           </p>
           <h2>1. Information We Collect</h2>
           <p>
-            When you request a 48-hour prototype, submit a project audit form, or contact us via Email, WhatsApp (<code>+880 1618-138820</code>), or Telegram (<code>@cryptowebbuild</code>), we collect only the details you voluntarily provide (such as your name, email address, website URL, and project requirements).
+            When you request a 48-hour prototype, submit a project audit form, or contact us via Email, WhatsApp (<code>+880 1999-520514</code>), or Telegram (<code>@cryptowebbuild</code>), we collect only the details you voluntarily provide (such as your name, email address, website URL, and project requirements).
           </p>
           <h2>2. How We Use Your Data</h2>
           <p>

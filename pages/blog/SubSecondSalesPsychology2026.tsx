@@ -26,7 +26,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
     <article className="max-w-4xl mx-auto px-6 py-8 md:py-12">
       <SEO
         title="The $100M Web Architecture: Why 0.4s Speed & 1-Click Checkout Double Sales in 2026"
-        description="Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that achieve 100/100 Google SEO and +240% conversion lift."
+        description="Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that achieve 100/100 Google SEO and faster checkout."
         keywords={[
           'Sub-Second Website Conversion Rate',
           '1-Click Checkout Sales Psychology',
@@ -105,7 +105,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           <li className="flex items-start gap-2.5">
             <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-1" />
             <span>
-              <strong>Zero-Distraction UI:</strong> Removing visual clutter, multi-step cart redirects, and &ldquo;Inbox for Price&rdquo; friction lifts completed checkouts by <strong>+140% to +240%</strong>.
+              <strong>Zero-Distraction UI:</strong> Removing visual clutter, multi-step cart redirects, and &ldquo;Inbox for Price&rdquo; friction removes checkout friction.
             </span>
           </li>
           <li className="flex items-start gap-2.5">
@@ -189,7 +189,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
 
         <section className="space-y-4">
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
-            3. Real Case Proof: How Edel Bangladesh Achieved +240% Sales Lift
+            3. Real Case Proof: How Edel Bangladesh Achieved Sample Build
           </h2>
           <p>
             For luxury Bangladeshi jewelry brand <strong>Edel Bangladesh</strong> (
@@ -205,7 +205,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
             ), customers were previously dropping off in Facebook Messenger waiting for manual price replies.
           </p>
           <p>
-            We engineered a <strong>0.4-second luxury storefront</strong> featuring an instant 1-click bKash/COD order drawer, automated Steadfast Courier API parcel creation, and server-side Meta Conversion API (CAPI) tracking—resulting in a <strong>+240% increase in completed mobile orders</strong>.
+            We engineered a <strong>0.4-second luxury storefront</strong> featuring an instant 1-click bKash/COD order drawer, automated Steadfast Courier API parcel creation, and server-side Meta Conversion API (CAPI) tracking—as a sample build; no order results are claimed.
           </p>
         </section>
 
@@ -247,13 +247,13 @@ const SubSecondSalesPsychology2026: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: +880 1618-138820</span>
+            <span>WhatsApp: +880 1999-520514</span>
           </a>
         </div>
       </div>

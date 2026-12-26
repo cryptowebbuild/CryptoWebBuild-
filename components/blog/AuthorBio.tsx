@@ -51,13 +51,13 @@ const AuthorBio: React.FC = () => {
 
         <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20just%20read%20your%20article%20on%20CryptoWebBuild.com%20and%20want%20to%20discuss%20a%20project."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20just%20read%20your%20article%20on%20CryptoWebBuild.com%20and%20want%20to%20discuss%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#25D366] text-white font-bold text-sm hover:-translate-y-0.5 transition-transform shadow-lg shadow-green-500/20"
           >
             <MessageSquare className="w-4 h-4" />
-            <span>WhatsApp (01618-138820)</span>
+            <span>WhatsApp (01999-520514)</span>
           </a>
           <a
             href="https://github.com/cryptowebbuild"

@@ -86,7 +86,7 @@ export const ProjectScopeBuilder: React.FC<{ hideStep?: boolean }> = ({ hideStep
 • Total Estimate: ${formattedPrice(totalPrice)} (${currency})
 • 50/50 Terms: ${formattedPrice(upfront50)} to start / ${formattedPrice(final50)} after live staging test.`;
 
-  const whatsappUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(briefText)}`;
+  const whatsappUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(briefText)}`;
   const telegramUrl = `https://t.me/cryptowebbuild?text=${encodeURIComponent(briefText)}`;
 
   const handleCopy = () => {
@@ -282,7 +282,7 @@ export const ProjectScopeBuilder: React.FC<{ hideStep?: boolean }> = ({ hideStep
                 className="w-full min-h-[48px] py-3.5 px-5 rounded-xl neon-button text-white font-semibold text-sm flex items-center justify-center gap-2 whitespace-normal sm:whitespace-nowrap text-center"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>Send Quote on WhatsApp (01618-138820)</span>
+                <span>Send Quote on WhatsApp (01999-520514)</span>
               </a>
 
               <div className="grid grid-cols-2 gap-2">

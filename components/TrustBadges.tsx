@@ -5,7 +5,7 @@ export const TrustBadges: React.FC<{ className?: string }> = ({ className = '' }
   const badges = [
     {
       icon: Zap,
-      title: '100/100 PageSpeed',
+      title: 'Fast PageSpeed, Measurable',
       subtitle: 'Google Core Web Vitals',
       badgeClass: 'text-amber-500 bg-amber-500/10 border-amber-500/20',
     },

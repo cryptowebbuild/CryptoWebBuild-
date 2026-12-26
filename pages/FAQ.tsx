@@ -157,12 +157,12 @@ const FAQ: React.FC = () => {
               Initialize Consultation
             </Link>
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20have%20a%20question%20about%20building%20a%20project%20with%20CryptoWebBuild."
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20have%20a%20question%20about%20building%20a%20project%20with%20CryptoWebBuild."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-3 bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold rounded-xl hover:border-purple-500/40 transition-colors"
             >
-              WhatsApp: 01618-138820
+              WhatsApp: 01999-520514
             </a>
           </div>
         </div>

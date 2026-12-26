@@ -53,7 +53,7 @@ export const FloatingChatWidget: React.FC = () => {
   const selectedEstimate =
     SERVICE_ESTIMATES.find((s) => s.id === selectedServiceId) || SERVICE_ESTIMATES[0];
 
-  const whatsappUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
     `Hi Sagor, I was on CryptoWebBuild.com and looked at the estimate for "${selectedEstimate.name}" (${selectedEstimate.priceUSD} / ${selectedEstimate.priceBDT}, ${selectedEstimate.days}). Let's discuss!`
   )}`;
 
@@ -150,7 +150,7 @@ export const FloatingChatWidget: React.FC = () => {
                 className="w-full py-3 px-4 rounded-xl neon-button text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-lg whitespace-nowrap"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>Discuss on WhatsApp (01618-138820)</span>
+                <span>Discuss on WhatsApp (01999-520514)</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
 

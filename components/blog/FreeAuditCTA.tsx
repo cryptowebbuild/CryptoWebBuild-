@@ -30,7 +30,7 @@ const FreeAuditCTA: React.FC = () => {
     }
   };
 
-  const whatsappAuditUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
+  const whatsappAuditUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
     `Hi Sagor, I'd like a Free Technical Audit from CryptoWebBuild.\n• Name: ${name || 'Founder'}\n• Email: ${email || 'N/A'}\n• Website URL: ${url || 'New Project'}`
   )}`;
 
