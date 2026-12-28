@@ -12,6 +12,20 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'local-business-faq-questions-customers-ask', slug: 'local-business-faq-questions-customers-ask',
+    title: "The Questions Your Customers Ask Every Day, Answered Nowhere on Your Website",
+    excerpt: "Customers ask the same five questions every day, but most local business websites answer none of them. Here's how plain, honest FAQ answers win calls and get quoted by AI search.",
+    date: 'Dec 28, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ["local business faq questions customers ask", "local business faq", "customer questions website"],
+  },
+  {
+    id: 'before-and-after-photos-local-business-website', slug: 'before-and-after-photos-local-business-website',
+    title: "Before-and-After Photos: The Proof Your Local Business Website Is Missing",
+    excerpt: "Your best job photos are sitting in your phone while your website says \"quality work\" like everyone else. Here's how before-and-after photos with real captions build trust and local visibility.",
+    date: 'Dec 27, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ["before and after photos local business website", "before and after photos", "local business proof photos"],
+  },
+  {
     id: 'missed-calls-losing-customers-local-business', slug: 'missed-calls-losing-customers-local-business',
     title: 'Missed Calls Are Quietly Costing Local Businesses Booked Jobs',
     excerpt: "A homeowner who gets no answer rarely leaves a voicemail — she calls the next company. Here's how to catch missed calls with a fast callback and text-back.",
