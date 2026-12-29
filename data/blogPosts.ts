@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'how-to-reply-to-negative-reviews-local-business', slug: 'how-to-reply-to-negative-reviews-local-business',
+    title: "How to Reply to a Negative Review (Without Losing the Next Customer)",
+    excerpt: "One bad review rarely loses the next customer — a defensive reply does. Here's the four-sentence pattern local businesses can use to turn a complaint into proof of trust.",
+    date: 'Dec 29, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ["how to reply to negative reviews local business", "reply to negative reviews", "negative review response local business"],
+  },
+  {
     id: 'local-business-faq-questions-customers-ask', slug: 'local-business-faq-questions-customers-ask',
     title: "The Questions Your Customers Ask Every Day, Answered Nowhere on Your Website",
     excerpt: "Customers ask the same five questions every day, but most local business websites answer none of them. Here's how plain, honest FAQ answers win calls and get quoted by AI search.",
