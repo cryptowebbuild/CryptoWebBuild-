@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'online-booking-home-service-businesses-after-hours', slug: 'online-booking-home-service-businesses-after-hours',
+    title: "Online Booking for Home Service Businesses: Capture the Customer Who Decides at Night",
+    excerpt: "Ready customers decide at night, then find only call during business hours. Here is how home service businesses can accept booking requests after hours, without fancy software.",
+    date: 'Dec 30, 2026', readTime: '4 min read', category: 'Guide', image: '/og-default.png',
+    keywords: ["online booking for home service businesses", "after hours booking requests", "home service online booking"],
+  },
+  {
     id: 'how-to-reply-to-negative-reviews-local-business', slug: 'how-to-reply-to-negative-reviews-local-business',
     title: "How to Reply to a Negative Review (Without Losing the Next Customer)",
     excerpt: "One bad review rarely loses the next customer — a defensive reply does. Here's the four-sentence pattern local businesses can use to turn a complaint into proof of trust.",
