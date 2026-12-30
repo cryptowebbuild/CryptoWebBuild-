@@ -50,7 +50,7 @@ const Terms: React.FC = () => {
           <p>
             For contract or service questions, reach us at{' '}
             <a href="mailto:hello@cryptowebbuild.com">hello@cryptowebbuild.com</a> or WhatsApp{' '}
-            <a href="https://wa.me/8801999520514">+880 1999-520514</a>.
+            <a href="https://wa.me/8801618138820">+880 1618-138820</a>.
           </p>
         </div>
       </div>

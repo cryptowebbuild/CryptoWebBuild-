@@ -263,7 +263,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
+            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2"

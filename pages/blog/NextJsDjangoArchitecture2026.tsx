@@ -480,13 +480,13 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           </a>
 
           <a
-            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
+            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: 01999-520514</span>
+            <span>WhatsApp: 01618-138820</span>
           </a>
         </div>
       </div>

@@ -40,8 +40,8 @@ const About: React.FC = () => {
   const socialButtons = [
     {
       name: 'WhatsApp',
-      label: '01999-520514',
-      url: 'https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20visited%20your%20About%20page%20on%20CryptoWebBuild.com!',
+      label: '01618-138820',
+      url: 'https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20visited%20your%20About%20page%20on%20CryptoWebBuild.com!',
       color: 'bg-[#25D366]',
       icon: (
         <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -296,12 +296,12 @@ const About: React.FC = () => {
               Claim Your 48-Hour Prototype
             </Link>
             <a
-              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%27d%20like%20to%20discuss%20a%20project!"
+              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%27d%20like%20to%20discuss%20a%20project!"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-4 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold rounded-xl transition-colors shadow-md"
             >
-              WhatsApp (01999-520514)
+              WhatsApp (01618-138820)
             </a>
           </div>
         </div>

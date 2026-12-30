@@ -138,7 +138,7 @@ const Home: React.FC = () => {
             {/* Subtle WhatsApp & Availability Status */}
             <div className="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01999-520514</strong> · Available for January 2027</span>
+              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01618-138820</strong> · Available for January 2027</span>
             </div>
 
             {/* 4 Crisp Key Proof Metrics */}
@@ -1017,7 +1017,7 @@ const Home: React.FC = () => {
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             Run the free audit, or send your website on WhatsApp and we will reply with the top
-            issues we find. hello@cryptowebbuild.com · WhatsApp +880 1999-520514
+            issues we find. hello@cryptowebbuild.com · WhatsApp +880 1618-138820
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
@@ -1027,7 +1027,7 @@ const Home: React.FC = () => {
               Run the free website audit
             </a>
             <a
-              href="https://wa.me/8801999520514"
+              href="https://wa.me/8801618138820"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
@@ -1075,13 +1075,13 @@ const Home: React.FC = () => {
             </Link>
 
             <a
-              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
+              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm sm:text-base font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap tabular-nums"
             >
               <MessageSquare className="w-4 h-4 text-emerald-500" />
-              <span>WhatsApp: 01999-520514</span>
+              <span>WhatsApp: 01618-138820</span>
             </a>
           </div>
         </div>
