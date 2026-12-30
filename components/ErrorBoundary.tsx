@@ -68,7 +68,7 @@ class ErrorBoundary extends React.Component<Props, State> {
               Reload the site
             </button>
             <a
-              href="https://wa.me/8801999520514"
+              href="https://wa.me/8801618138820"
               target="_blank"
               rel="noopener noreferrer"
               style={{

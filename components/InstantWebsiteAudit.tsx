@@ -37,7 +37,7 @@ export const InstantWebsiteAudit: React.FC = () => {
 
   const copyWhatsApp = async () => {
     try {
-      await navigator.clipboard.writeText('+8801999520514');
+      await navigator.clipboard.writeText('+8801618138820');
       setCopied(true);
       setTimeout(() => setCopied(false), 2200);
     } catch {
@@ -135,10 +135,10 @@ export const InstantWebsiteAudit: React.FC = () => {
   };
 
   const whatsappConsultUrl = result
-    ? `https://wa.me/8801999520514?text=${encodeURIComponent(
+    ? `https://wa.me/8801618138820?text=${encodeURIComponent(
         `Hi Sagor, I just ran the live speed audit on CryptoWebBuild.com!\n• Target Website: ${result.url}\n• Google PageSpeed Score: ${result.score}/100\n• Mobile LCP Load Time: ${result.lcp}\n• Est. Traffic Drop-Off: ~${result.estimatedLossPercent}%\n\nI want to claim the 48-Hour Sub-0.5s Prototype under your 50/50 Guarantee.`
       )}`
-    : `https://wa.me/8801999520514`;
+    : `https://wa.me/8801618138820`;
 
   return (
     <SpotlightCard className="w-full rounded-3xl glass-panel p-6 sm:p-10 border border-slate-200 dark:border-white/10 relative overflow-hidden space-y-8">
@@ -218,7 +218,7 @@ export const InstantWebsiteAudit: React.FC = () => {
             <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">{error}</p>
           </div>
           <a
-            href="https://wa.me/8801999520514"
+            href="https://wa.me/8801618138820"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 whitespace-nowrap"
@@ -363,12 +363,12 @@ export const InstantWebsiteAudit: React.FC = () => {
                 {copied ? (
                   <>
                     <Check className="w-4 h-4 text-emerald-500" />
-                    <span className="text-emerald-500 font-bold">Copied: 01999-520514</span>
+                    <span className="text-emerald-500 font-bold">Copied: 01618-138820</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-4 h-4 text-slate-400" />
-                    <span>Copy: 01999-520514</span>
+                    <span>Copy: 01618-138820</span>
                   </>
                 )}
               </button>

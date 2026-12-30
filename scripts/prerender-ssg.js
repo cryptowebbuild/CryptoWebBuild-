@@ -240,7 +240,7 @@ const routeMeta = {
   },
   '/contact': {
     title: 'Contact CryptoWebBuild | 48-Hour Prototype',
-    description: 'Contact Shagar Ahmed by email or WhatsApp 01999-520514. $149 GEO diagnostic by email, or a 48-hour staging prototype with final 50% after live testing.',
+    description: 'Contact Shagar Ahmed by email or WhatsApp 01618-138820. $149 GEO diagnostic by email, or a 48-hour staging prototype with final 50% after live testing.',
     h1: 'Claim Your 48-Hour Live Staging Prototype',
   },
   '/services/geo-ai-search-visibility': {
@@ -661,7 +661,7 @@ function renderFaqBlock(faq) {
 function renderMoneyPage(route) {
   const page = MONEY_PAGES[route];
   if (!page) return '';
-  return `\n        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">\n            ${renderSections(page.sections)}\n            ${renderFaqBlock(page.faq)}\n            <p class="text-sm pt-4">${page.links.map(([href, label]) => `<a href="${href}" class="font-bold underline">${escapeHtml(label)}</a>`).join(' · ')}</p>\n            <p class="text-sm">By email, no call: <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">hello@cryptowebbuild.com</a> · <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a></p>\n        </section>`;
+  return `\n        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">\n            ${renderSections(page.sections)}\n            ${renderFaqBlock(page.faq)}\n            <p class="text-sm pt-4">${page.links.map(([href, label]) => `<a href="${href}" class="font-bold underline">${escapeHtml(label)}</a>`).join(' · ')}</p>\n            <p class="text-sm">By email, no call: <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">hello@cryptowebbuild.com</a> · <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a></p>\n        </section>`;
 }
 function renderFaqPage() {
   return `\n        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">\n            ${renderSections(FAQ_PAGE.sections)}\n            ${renderFaqBlock(FAQ_PAGE.faq)}\n            <p class="text-sm pt-4">${FAQ_PAGE.links.map(([href, label]) => `<a href="${href}" class="font-bold underline">${escapeHtml(label)}</a>`).join(' · ')}</p>\n        </section>`;
@@ -785,7 +785,7 @@ const runSSG = () => {
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">How working with CryptoWebBuild works</h2>
           <p class="text-sm">CryptoWebBuild is run by Shagar Ahmed. The $149 AI Visibility Diagnostic for local service businesses is written and delivered by email, no call: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, prioritized fix list, credited toward the $599 implementation within 14 days. Implementation $599, deep package $999, monitoring $149/month. No guarantee of AI citations, rankings, traffic or revenue.</p>
-          <p class="text-sm">Start free with the <a href="/tools/ai-visibility-checker" class="font-bold underline">free AI Visibility Checker</a>, read the <a href="/geo-sample-report" class="font-bold underline">labelled sample report</a> (sample, not a client result), email <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">AUDIT to hello@cryptowebbuild.com</a>, or message <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp 01999-520514</a>. Website builds: written scope by email, staging build to test on your own device, final 50% only after testing, repository handover at launch.</p>
+          <p class="text-sm">Start free with the <a href="/tools/ai-visibility-checker" class="font-bold underline">free AI Visibility Checker</a>, read the <a href="/geo-sample-report" class="font-bold underline">labelled sample report</a> (sample, not a client result), email <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">AUDIT to hello@cryptowebbuild.com</a>, or message <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp 01618-138820</a>. Website builds: written scope by email, staging build to test on your own device, final 50% only after testing, repository handover at launch.</p>
           <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/pricing" class="font-bold underline">Pricing</a> · <a href="/contact" class="font-bold underline">Contact</a> · <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a></p>
         </section>`;
     } else if (route === '/projects') {
@@ -855,8 +855,8 @@ const runSSG = () => {
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">See what your website is losing</h2>
-            <p class="text-sm">Run the free audit, or send your website on WhatsApp and we will reply with the top issues we find. <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a> · WhatsApp +880 1999-520514</p>
-            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free guided self-audit</a> · <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp us</a></p>
+            <p class="text-sm">Run the free audit, or send your website on WhatsApp and we will reply with the top issues we find. <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a> · WhatsApp +880 1618-138820</p>
+            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free guided self-audit</a> · <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp us</a></p>
           </div>
           <div>
             <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Core Engineering Tracks</h2>
@@ -938,7 +938,7 @@ const crawlableShell = `
             </p>
             ${articleBlocksHtml}
             <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap gap-4 text-xs">
-              <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a>
+              <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a>
               <span>·</span>
               <a href="/services/geo-ai-search-visibility" class="font-bold underline">$149 GEO Diagnostic — by email, no call</a>
               <span>·</span>
@@ -1110,7 +1110,7 @@ const crawlableShell = `
           image: `${BASE_URL}/og-default.png`,
           founder: { '@id': personId },
           email: 'hello@cryptowebbuild.com',
-          telephone: '+8801999520514',
+          telephone: '+8801618138820',
           priceRange: '$$$',
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [

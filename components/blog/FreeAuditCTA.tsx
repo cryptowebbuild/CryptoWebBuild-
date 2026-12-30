@@ -25,17 +25,17 @@ const FreeAuditCTA: React.FC = () => {
       if (json.success) {
         setSubmitted(true);
       } else {
-        setError('Your request could not be sent. Please try again, or message us on WhatsApp (01999-520514) or email hello@cryptowebbuild.com.');
+        setError('Your request could not be sent. Please try again, or message us on WhatsApp (01618-138820) or email hello@cryptowebbuild.com.');
       }
     } catch (err) {
       console.error(err);
-      setError('Network error — your request was not sent. Please try again, or message us on WhatsApp (01999-520514) or email hello@cryptowebbuild.com.');
+      setError('Network error — your request was not sent. Please try again, or message us on WhatsApp (01618-138820) or email hello@cryptowebbuild.com.');
     } finally {
       setSubmitting(false);
     }
   };
 
-  const whatsappAuditUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
+  const whatsappAuditUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
     `Hi Sagor, I'd like a Free Technical Audit from CryptoWebBuild.\n• Name: ${name || 'Founder'}\n• Email: ${email || 'N/A'}\n• Website URL: ${url || 'New Project'}`
   )}`;
 

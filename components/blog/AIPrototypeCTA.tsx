@@ -22,12 +22,12 @@ const AIPrototypeCTA: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%27d%20like%20to%20claim%20a%2048-Hour%20Prototype%20with%20CryptoWebBuild."
+            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%27d%20like%20to%20claim%20a%2048-Hour%20Prototype%20with%20CryptoWebBuild."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-4 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold rounded-xl transition-colors shadow-md"
           >
-            WhatsApp (01999-520514)
+            WhatsApp (01618-138820)
           </a>
         </div>
       </div>
