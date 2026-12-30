@@ -314,7 +314,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'meta-capi-server-side-nextjs15-conversion-boost',
     slug: 'meta-capi-server-side-nextjs15-conversion-boost',
-    title: 'Meta Conversions API (CAPI) in Next.js 15: How to Recover 35% Lost Ad Conversions Bypassing iOS 14 Tracking Blockers',
+    title: 'Meta Conversions API (CAPI) in Next.js 15: Server-Side Tracking Beyond iOS 14 Blockers',
     excerpt: 'Client-side Meta Pixel drops up to 35% of purchase events due to ad-blockers and iOS privacy. Learn how to engineer direct Server-Side Meta CAPI inside Next.js 15 Route Handlers with 100% event deduplication.',
     date: 'Nov 7, 2026',
     readTime: '9 min read',
@@ -332,8 +332,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'woocommerce-to-headless-nextjs-migration-guide',
     slug: 'woocommerce-to-headless-nextjs-migration-guide',
-    title: 'Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions',
-    excerpt: 'Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history, rank #1 on Google, and double checkout velocity.',
+    title: 'Migrating from WooCommerce to Headless Next.js 15: A Step-by-Step Speed Guide',
+    excerpt: 'Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history and URLs while making checkout faster.',
     date: 'Oct 27, 2026',
     readTime: '11 min read',
     category: 'Case Study',
@@ -368,7 +368,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'bkash-tokenized-checkout-nextjs-api-integration',
     slug: 'bkash-tokenized-checkout-nextjs-api-integration',
-    title: 'bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates',
+    title: 'bKash Tokenized Checkout API in Next.js 15: Building 1-Click Payments',
     excerpt: 'Complete guide to implementing official bKash Tokenized Checkout API inside Next.js 15 App Router. Save cards, enable 1-click repeat orders, and eliminate checkout drop-offs.',
     date: 'Oct 25, 2026',
     readTime: '9 min read',
@@ -415,20 +415,20 @@ export const blogPosts: BlogPost[] = [
       'High-Volume E-Commerce Backend',
       '1-Click Checkout bKash Stripe',
       'Steadfast Courier API Integration',
-      'Core Web Vitals 100/100',
+      'Core Web Vitals optimization',
       'Shagar Ahmed CryptoWebBuild'
     ]
   },
   {
     id: 'sub-second-sales-psychology-architecture-2026',
     slug: 'sub-second-sales-psychology-architecture-2026',
-    title: 'The $100M Web Architecture: Why 0.4s Speed & 1-Click Checkout Double Sales in 2026',
-    excerpt: 'Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that achieve 100/100 Google SEO and faster checkout for global and Bangladesh brands.',
+    title: 'Fast Web Architecture: Why Speed and 1-Click Checkout Matter in 2026',
+    excerpt: 'Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that improve technical SEO and make checkout faster for global and Bangladesh brands.',
     date: 'Oct 21, 2026',
     readTime: '8 min read',
     category: 'Business',
     image: '/blog/covers/sub-second-sales-psychology-architecture-2026.webp',
-    keywords: ['Sub-Second Website Conversion Rate', '1-Click Checkout Sales Psychology', 'Next.js Django E-Commerce Agency', '100/100 Google PageSpeed SEO']
+    keywords: ['Sub-Second Website Conversion Rate', '1-Click Checkout Sales Psychology', 'Next.js Django E-Commerce Agency', 'Google PageSpeed and technical SEO']
   },
   {
     id: 'bangladesh-fcommerce-to-website-migration-guide-2026',
@@ -455,7 +455,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'how-to-automate-ecommerce-orders-whatsapp-ai-agents',
     slug: 'how-to-automate-ecommerce-orders-whatsapp-ai-agents',
-    title: 'How to Automate 80% of E-Commerce Sales & Customer Inquiries with 24/7 WhatsApp AI Agents',
+    title: 'How to Automate E-Commerce Inquiries with 24/7 WhatsApp AI Agents',
     excerpt: 'Stop losing late-night sales to slow customer support. Discover how custom RAG-trained WhatsApp AI agents automate product recommendations, order tracking, and 1-click checkout 24/7.',
     date: 'Oct 21, 2026',
     readTime: '8 min read',
@@ -488,7 +488,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'decentralized-ai-stack-web3-infrastructure-2026',
     slug: 'decentralized-ai-stack-web3-infrastructure-2026',
-    title: 'The Decentralized AI Stack: How 8-Figure Founders Combine Web3 Architecture with Autonomous Agents in 2026',
+    title: 'The Decentralized AI Stack: Web3 Architecture with Autonomous Agents in 2026',
     excerpt: 'Discover how elite founders build sovereign, decentralized AI stacks in 2026. Learn why combining Web3 architecture with autonomous agents is the future.',
     date: 'Jun 25, 2026',
     readTime: '15 min read',
@@ -532,7 +532,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'meme-coin-website-ultimate-guide',
     slug: 'meme-coin-website-ultimate-guide',
-    title: 'The Ultimate Guide to Building a Million-Dollar Meme Coin Website',
+    title: 'The Ultimate Guide to Building a Meme Coin Website',
     excerpt: 'A deep-dive, 3,000-word guide for crypto founders on how to build high-performance, conversion-optimized meme coin websites that scream legitimacy and attract whales.',
     date: 'May 20, 2024',
     readTime: '15 min read',
@@ -543,7 +543,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: '1',
     slug: 'crypto-seo-guide',
-    title: 'Crypto SEO Guide 2026: How to Rank Your Token #1',
+    title: 'Crypto SEO Guide 2026: How People Find Your Token',
     excerpt: 'The ultimate guide to ranking for "How to buy $TOKEN". Programmatic SEO, Schema Markup, and Speed Optimization strategies.',
     date: 'Feb 15, 2026',
     readTime: '25 min read',
@@ -555,7 +555,7 @@ export const blogPosts: BlogPost[] = [
     id: '2',
     slug: 'presale-guide', // Fixed slug match
     title: 'The Ultimate Crypto Presale Guide 2026',
-    excerpt: 'How to raise 1000 ETH in minutes. The "Hybrid Launch" strategy, smart contract vesting logic, and avoiding the post-presale dump.',
+    excerpt: 'How to plan a presale carefully. The "Hybrid Launch" strategy, smart contract vesting logic, and avoiding the post-presale dump.',
     date: 'Feb 15, 2026',
     readTime: '30 min read',
     category: 'Tech',
@@ -620,7 +620,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: '8',
     slug: 'meme-coin-website-features', // Fixed slug match
-    title: '5 Must-Have Features for Viral Meme Coin Sites',
+    title: '5 Must-Have Features for Meme Coin Sites',
     excerpt: 'Don’t launch without these. Conversions depend on trust signals, seamless UI, and "Buy Now" optimization.',
     date: 'Feb 20, 2026',
     readTime: '18 min read',

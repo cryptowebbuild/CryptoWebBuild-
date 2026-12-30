@@ -43,11 +43,24 @@ const AccordionItem: React.FC<{ question: string; answer: React.ReactNode }> = (
 const FAQ: React.FC = () => {
   const faqGroups = [
     {
+      category: 'AI Visibility (GEO) & Pricing',
+      questions: [
+        {
+          q: 'How much does the AI Visibility Diagnostic cost?',
+          a: 'It is $149, credited toward the $599 implementation within 14 days. Implementation is $599, the deep package is $999, and monitoring is $149/month. Start free with the AI Visibility Checker, or read the labelled sample report first.',
+        },
+        {
+          q: 'Can you guarantee AI will recommend my business?',
+          a: 'No. Nobody can honestly guarantee AI citations, rankings, traffic or revenue. The diagnostic gives dated evidence of what AI says today and what to fix first.',
+        },
+      ],
+    },
+    {
       category: 'Full-Stack Web, E-Commerce & Technical SEO',
       questions: [
         {
           q: 'Why should I choose custom Python/Django or Next.js over WordPress or Shopify?',
-          a: 'WordPress and bloated page builders rely on dozens of third-party plugins that slow load times to 4–7 seconds, hurting Google rankings and costing up to 50% of mobile buyers. Our custom React, Next.js, and Python/Django architectures load in under 0.8 seconds, score 100/100 on Google PageSpeed, and are 100% tailored to your exact checkout and business logic.',
+          a: 'WordPress and bloated page builders rely on dozens of third-party plugins that slow load times to 4–7 seconds, hurting Google rankings and costing up to 50% of mobile buyers. Our custom React, Next.js, and Python/Django architectures load in under 0.8 seconds, are built for strong Google PageSpeed scores, and are 100% tailored to your exact checkout and business logic.',
         },
         {
           q: 'Can you integrate local & global payment gateways and courier APIs?',
@@ -110,7 +123,7 @@ const FAQ: React.FC = () => {
     <div className="container mx-auto px-6 min-h-screen">
       <SEO
         title="FAQ | CryptoWebBuild - Full-Stack Web, SEO & AI Agency"
-        description="Frequently asked questions about CryptoWebBuild's Full-Stack Web Engineering, Technical SEO, 24/7 RAG AI Agents, and 50/50 Risk-Reversal Guarantee."
+        description="Answers on the $149 AI Visibility Diagnostic (credited toward the $599 implementation), websites, technical SEO, AI agents and 50/50 terms. No ranking guarantees."
         canonical="/faq"
         schema={faqSchema}
       />
@@ -157,12 +170,18 @@ const FAQ: React.FC = () => {
               Initialize Consultation
             </Link>
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20have%20a%20question%20about%20building%20a%20project%20with%20CryptoWebBuild."
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20have%20a%20question%20about%20building%20a%20project%20with%20CryptoWebBuild."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-3 bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold rounded-xl hover:border-purple-500/40 transition-colors"
             >
-              WhatsApp: 01618-138820
+              WhatsApp: 01999-520514
+            </a>
+            <a
+              href="mailto:hello@cryptowebbuild.com"
+              className="inline-flex items-center justify-center px-8 py-3 bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold rounded-xl hover:border-purple-500/40 transition-colors"
+            >
+              hello@cryptowebbuild.com
             </a>
           </div>
         </div>

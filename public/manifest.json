@@ -1,7 +1,7 @@
 {
   "name": "CryptoWebBuild",
   "short_name": "CryptoWebBuild",
-  "description": "CryptoWebBuild by Shagar Ahmed — Full-Stack Web Engineering, Technical SEO & AI Automation Agency",
+  "description": "CryptoWebBuild by Shagar Ahmed \u2014 Full-Stack Web Engineering, Technical SEO & AI Automation Agency",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#090A0F",
@@ -11,6 +11,16 @@
       "src": "/favicon.svg",
       "type": "image/svg+xml",
       "sizes": "512x512"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    },
+    {
+      "src": "/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "32x32"
     }
   ]
 }

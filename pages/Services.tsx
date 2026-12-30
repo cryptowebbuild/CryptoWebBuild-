@@ -74,6 +74,9 @@ const Services: React.FC = () => {
                 <span className="bg-gray-100 dark:bg-white/10 px-2 py-0.5 rounded mr-2 text-xs uppercase">Sample</span>
                 Sample Report →
               </Link>
+              <Link to="/services/ai-visibility-for-hvac" className="flex items-center text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for HVAC companies</Link>
+              <Link to="/services/ai-visibility-for-plumbers" className="flex items-center text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for plumbers</Link>
+              <Link to="/services/ai-visibility-for-dentists" className="flex items-center text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for dentists</Link>
             </div>
           </div>
         </div>
@@ -251,10 +254,10 @@ const Services: React.FC = () => {
                 Technical SEO &amp; Local Business Funnels
               </h2>
               <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed text-lg font-medium">
-                100/100 Google PageSpeed websites for local service businesses, startups, and global brands with programmatic Schema.org JSON-LD, Core Web Vitals optimization, and AI Search (GEO) readiness.
+                Fast websites built for strong Google PageSpeed scores, for local service businesses, startups, and global brands with programmatic Schema.org JSON-LD, Core Web Vitals optimization, and AI Search (GEO) readiness.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
-                {['100/100 PageSpeed', 'Local & Global SEO', 'JSON-LD Schema', 'Lead Generation'].map((tag) => (
+                {['PageSpeed work', 'Local & Global SEO', 'JSON-LD Schema', 'Lead Generation'].map((tag) => (
                   <span
                     key={tag}
                     className="px-4 py-1.5 bg-gray-100 dark:bg-white/5 rounded-full text-sm font-bold text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-white/5 group-hover:border-blue-500/30 transition-colors"

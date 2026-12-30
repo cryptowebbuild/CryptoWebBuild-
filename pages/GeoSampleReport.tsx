@@ -102,7 +102,7 @@ const GeoSampleReport: React.FC = () => {
 
           <h2 className="font-display text-2xl font-bold text-gray-900 dark:text-white">Offer fit</h2>
           <p>
-            Diagnostic $149 (credited toward implementation within 14 days) → Implementation $599 one
+            Diagnostic $149 (credited toward the $599 implementation within 14 days) → Implementation $599 one
             location/up to 10 pages → Monitoring $149/month. Async written delivery; no call required;
             no guarantee of citations/rankings/traffic/revenue.
           </p>

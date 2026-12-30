@@ -278,7 +278,7 @@ const WhyChatGPTDoesntRecommendYourHvacCompany: React.FC = () => {
         </Link>{' '}
         runs 20 buyer prompts for your city, logs which competitors get named and cited, audits your website, Google
         Business Profile and schema for exactly the conflicts above, and returns a prioritized fix list — $149,
-        credited toward implementation, everything by email, no call needed. You can see the format first in our{' '}
+        credited toward the $599 implementation, everything by email, no call needed. You can see the format first in our{' '}
         <Link to="/geo-sample-report" className={linkClass}>
           labelled sample GEO report
         </Link>{' '}

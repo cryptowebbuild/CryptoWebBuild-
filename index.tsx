@@ -54,8 +54,7 @@ if (appRoot && 'MutationObserver' in window) {
   const checkReady = () => {
     const main = document.querySelector('main');
     const shell = document.getElementById('ssg-prerender');
-    const spinner = document.querySelector('.animate-spin');
-    if (main && !shell && !spinner && (main.innerText || '').trim().length > 80) {
+    if (main && !shell && (main.innerText || '').trim().length > 80) {
       markAppReady();
       observer.disconnect();
     }
@@ -64,10 +63,10 @@ if (appRoot && 'MutationObserver' in window) {
   observer.observe(appRoot, { childList: true, subtree: true, characterData: true });
   window.setTimeout(() => {
     observer.disconnect();
-    checkReady();
-  }, 6000);
+    markAppReady();
+  }, 1200);
 }
-window.setTimeout(markAppReady, 8000);
+window.setTimeout(markAppReady, 1200);
 
 
 // The previous build registered a service worker that could serve stale HTML.

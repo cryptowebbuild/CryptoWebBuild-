@@ -8,12 +8,12 @@ const SubSecondSalesPsychology2026: React.FC = () => {
     {
       question: 'Why does a 0.4-second website convert more than a 4-second WordPress or Shopify site?',
       answer:
-        'Mobile buyers clicking from Meta, TikTok, or Google Ads decide within 800 milliseconds whether to stay or bounce. A 0.4s Next.js edge storefront eliminates white-screen bounce, retains 95%+ of paid clicks, and pairs with 1-click checkout to double or triple completed orders.',
+        'Mobile buyers clicking from Meta, TikTok, or Google Ads decide within 800 milliseconds whether to stay or bounce. A 0.4s Next.js edge storefront eliminates white-screen bounce, pairs with 1-click checkout to reduce checkout friction.',
     },
     {
       question: 'How does the 50/50 Risk-Reversal Guarantee work for both International and Bangladesh clients?',
       answer:
-        'Clients pay 50% upfront to initiate architecture and receive a live staging prototype within 48 hours. The remaining 50% is paid only after testing the live sub-second system, 1-click Stripe/bKash checkout, and verifying 98–100/100 Google PageSpeed scores.',
+        'Clients pay 50% upfront to initiate architecture and receive a live staging prototype within 48 hours. The remaining 50% is paid only after testing the live sub-second system, 1-click Stripe/bKash checkout, and verifying 98–strong Google PageSpeed scores scores.',
     },
     {
       question: 'Can a custom Next.js + Python/Django store integrate both bKash/Steadfast and international Stripe?',
@@ -25,13 +25,13 @@ const SubSecondSalesPsychology2026: React.FC = () => {
   return (
     <article className="max-w-4xl mx-auto px-6 py-8 md:py-12">
       <SEO
-        title="The $100M Web Architecture: Why 0.4s Speed & 1-Click Checkout Double Sales in 2026"
-        description="Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that achieve 100/100 Google SEO and faster checkout."
+        title="Fast Web Architecture: Why Speed and 1-Click Checkout Matter in 2026"
+        description="Learn the exact engineering and sales psychology behind sub-second Next.js & Python/Django websites that improve technical SEO and make checkout faster."
         keywords={[
           'Sub-Second Website Conversion Rate',
           '1-Click Checkout Sales Psychology',
           'Next.js Django E-Commerce Agency',
-          '100/100 Google PageSpeed SEO',
+          'Google PageSpeed and technical SEO',
           'Bangladesh bKash Steadfast Website',
           'Shagar Ahmed CryptoWebBuild',
         ]}
@@ -69,7 +69,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           className="font-display text-3xl sm:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-[1.1]"
           style={{ textWrap: 'balance' }}
         >
-          The $100M Web Architecture: Why 0.4s Speed &amp; 1-Click Checkout Double Sales in 2026
+          Fast Web Architecture: Why Speed and 1-Click Checkout Matter in 2026
         </h1>
 
         <p className="text-base sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -99,7 +99,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           <li className="flex items-start gap-2.5">
             <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-1" />
             <span>
-              <strong>The 800ms Dopamine Threshold:</strong> When a page loads in <strong>0.4s</strong> instead of 4.8s, mobile bounce rates drop by up to 58% on Meta and Google Ad campaigns.
+              <strong>The 800ms Dopamine Threshold:</strong> When a page loads fast instead of taking several seconds, fewer mobile visitors bounce before seeing the offer.
             </span>
           </li>
           <li className="flex items-start gap-2.5">
@@ -111,7 +111,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           <li className="flex items-start gap-2.5">
             <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-1" />
             <span>
-              <strong>100/100 Google &amp; AI Search (GEO):</strong> Clean semantic HTML5 and unified JSON-LD schema ensure your brand ranks #1 on both Google and AI Answer Engines (ChatGPT, Perplexity, Gemini).
+              <strong>Google &amp; AI Search (GEO):</strong> Clean semantic HTML5 and unified JSON-LD schema help search and AI answer engines (ChatGPT, Perplexity, Gemini) understand your brand — no ranking is guaranteed.
             </span>
           </li>
         </ul>
@@ -233,7 +233,7 @@ const SubSecondSalesPsychology2026: React.FC = () => {
           <span>50/50 Risk-Reversal Guarantee · 48-Hour Live Prototype</span>
         </div>
         <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white">
-          Ready to Replace Your Slow Website With a 0.4s Revenue Engine?
+          Ready to Replace Your Slow Website With a Fast One?
         </h2>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
           Work directly with Principal Architect <strong>Shagar Ahmed</strong>. Test your live prototype on staging before paying the final 50%.
@@ -247,13 +247,13 @@ const SubSecondSalesPsychology2026: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: +880 1618-138820</span>
+            <span>WhatsApp: +880 1999-520514</span>
           </a>
         </div>
       </div>

@@ -33,13 +33,13 @@ const Contact: React.FC = () => {
       }
     } catch (err: any) {
       console.error('Form submission error:', err);
-      setErrorMessage('Network connection error. Please contact directly via WhatsApp: +880 1618-138820 or email.');
+      setErrorMessage('Network connection error. Please contact directly via WhatsApp: +880 1999-520514 or email.');
     } finally {
       setSubmitting(false);
     }
   };
 
-  const whatsappDirectUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
+  const whatsappDirectUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
     `Hi Sagor, I'm reaching out from CryptoWebBuild.com!\n• Name: ${name || 'Prospective Client'}\n• Email: ${email || 'N/A'}\n• Service: ${category || 'Full-Stack Web / SEO / AI'}\n• Budget: ${budget || 'To Discuss'}\n• Details: ${message || 'I would like to claim my 48-hour prototype / free audit.'}`
   )}`;
 
@@ -58,12 +58,12 @@ const Contact: React.FC = () => {
       },
       image: 'https://cryptowebbuild.com/hero-avatar.webp',
       priceRange: '$$-$$$',
-      telephone: '+8801618138820',
+      telephone: '+8801999520514',
       email: 'hello@cryptowebbuild.com',
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        telephone: '+8801618138820',
+        telephone: '+8801999520514',
         email: 'hello@cryptowebbuild.com',
         availableLanguage: ['English', 'Bengali'],
       },
@@ -106,10 +106,10 @@ const Contact: React.FC = () => {
               href={whatsappDirectUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#25D366] text-white font-bold text-sm shadow-lg hover:scale-105 transition-transform"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0B6E4F] text-white font-bold text-sm shadow-lg hover:scale-105 transition-transform"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>WhatsApp: 01618-138820</span>
+              <span>WhatsApp: 01999-520514</span>
             </a>
             <Link
               to="/services/geo-ai-search-visibility"
@@ -123,7 +123,7 @@ const Contact: React.FC = () => {
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold text-sm shadow-sm hover:scale-105 transition-transform"
             >
               <Mail className="w-4 h-4 text-purple-500" />
-              <span>Reply AUDIT by email — $149, no call</span>
+              <span>hello@cryptowebbuild.com — AUDIT, $149, no call</span>
             </a>
           </div>
 
@@ -133,7 +133,7 @@ const Contact: React.FC = () => {
               free AI Visibility Checker
             </Link>{' '}
             (20 buyer prompts, no signup), or email AUDIT above for the $149 written diagnostic —
-            credited toward implementation within 14 days, no sales call, no guarantee of AI
+            credited toward the $599 implementation within 14 days, no sales call, no guarantee of AI
             citations or rankings.
           </p>
 
@@ -175,7 +175,7 @@ const Contact: React.FC = () => {
                 href={whatsappDirectUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] text-white font-bold text-sm shadow-lg hover:opacity-90 transition-opacity"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#0B6E4F] text-white font-bold text-sm shadow-lg hover:opacity-90 transition-opacity"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>Chat Instantly on WhatsApp</span>
@@ -298,8 +298,8 @@ const Contact: React.FC = () => {
                   <option value="" disabled className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     Select your budget range
                   </option>
-                  <option value="$149 GEO Diagnostic (credited toward implementation)" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
-                    $149 GEO Diagnostic (credited toward implementation)
+                  <option value="$149 GEO Diagnostic (credited toward the $599 implementation)" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
+                    $149 GEO Diagnostic (credited toward the $599 implementation)
                   </option>
                   <option value="$350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype" className="bg-white text-gray-900 dark:bg-[#11131A] dark:text-white">
                     $350 – $750 (৳35,000 – ৳75,000) · 1-Click Storefront / Fast Prototype
@@ -349,7 +349,7 @@ const Contact: React.FC = () => {
                   href={whatsappDirectUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="py-4 px-6 rounded-xl bg-[#25D366]/15 border border-[#25D366]/40 text-gray-900 dark:text-white hover:bg-[#25D366] hover:text-white font-bold text-sm flex items-center justify-center gap-2 transition-all shrink-0"
+                  className="py-4 px-6 rounded-xl bg-[#25D366]/15 border border-[#25D366]/40 text-gray-900 dark:text-white hover:bg-[#0B6E4F] hover:text-white font-bold text-sm flex items-center justify-center gap-2 transition-all shrink-0"
                 >
                   <MessageSquare className="w-4 h-4 text-emerald-500" />
                   <span>WhatsApp</span>

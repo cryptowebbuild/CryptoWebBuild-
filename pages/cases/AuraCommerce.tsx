@@ -206,13 +206,13 @@ const AuraCommerce: React.FC = () => {
               Claim Your 48-Hour Prototype
             </Link>
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20saw%20your%20Edel%20Bangladesh%20case%20study%20and%20want%20a%20similar%201-click%20storefront%20for%20my%20business!"
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20saw%20your%20Edel%20Bangladesh%20case%20study%20and%20want%20a%20similar%201-click%20storefront%20for%20my%20business!"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold rounded-xl text-sm transition-colors shadow-md flex items-center justify-center gap-2"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>WhatsApp (01618-138820)</span>
+              <span>WhatsApp (01999-520514)</span>
             </a>
           </div>
         </div>

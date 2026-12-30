@@ -20,7 +20,7 @@ const SERVICE_PILLARS = [
   {
     id: 'Technical SEO & Speed Optimization',
     title: 'Technical SEO & Speed Optimization',
-    subtitle: '100/100 Core Web Vitals, Schema & #1 Organic Ranking',
+    subtitle: 'strong Core Web Vitals, Schema & #1 Organic Ranking',
   },
   {
     id: 'Custom AI Agent / Automation',
@@ -87,7 +87,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
   }, [name, contactInfo, websiteUrl, selectedService, budget, timeline, notes, calculatorMetrics]);
 
   const whatsappDirectUrl = useMemo(
-    () => `https://wa.me/8801618138820?text=${encodeURIComponent(structuredBrief)}`,
+    () => `https://wa.me/8801999520514?text=${encodeURIComponent(structuredBrief)}`,
     [structuredBrief]
   );
 
@@ -155,7 +155,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               Configure Your Project & Claim Your 48-Hour Prototype
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-              Select your architecture pillar below. Dispatch directly to Shagar Ahmed via 1-Click WhatsApp (<span className="font-mono text-slate-900 dark:text-white">01618-138820</span>), Email, or instant form submission.
+              Select your architecture pillar below. Dispatch directly to Shagar Ahmed via 1-Click WhatsApp (<span className="font-mono text-slate-900 dark:text-white">01999-520514</span>), Email, or instant form submission.
             </p>
           </div>
 
@@ -350,7 +350,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               className="py-4 px-5 rounded-xl neon-button text-slate-950 font-bold text-sm flex items-center justify-center gap-2 whitespace-nowrap shadow-lg"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>1-Click WhatsApp Dispatch (01618-138820)</span>
+              <span>1-Click WhatsApp Dispatch (01999-520514)</span>
             </a>
 
             <button
@@ -415,7 +415,7 @@ const ProjectDiscoveryFunnel: React.FC<ProjectDiscoveryFunnelProps> = ({ calcula
               </a>
             </div>
             <div className="text-[11px] font-mono text-slate-400 text-center pt-1">
-              Direct WhatsApp: +880 1618-138820 · hello@cryptowebbuild.com
+              Direct WhatsApp: +880 1999-520514 · hello@cryptowebbuild.com
             </div>
           </div>
         </div>

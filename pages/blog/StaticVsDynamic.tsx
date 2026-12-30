@@ -10,7 +10,7 @@ const StaticVsDynamic: React.FC = () => {
     "The 'Database' Liability: WordPress requires a live database connection for every visitor. One SQL Injection vulnerability can drain your user's trust (and potentially their wallets via phishing injections).",
     "The 'Elon Musk' Effect: If a Tier-1 influencer tweets your project, 50,000 users will hit your site in 60 seconds. WordPress will crash. A Static Site (React/Vite) on Cloudflare will barely notice.",
     "Maintenance Math: WordPress requires weekly plugin updates to stay secure. Static sites are 'Immutable'—once deployed, they cannot be hacked because there is no backend code to exploit.",
-    "Speed = Trust: In Web3, a slow website signals 'Rug Pull'. Achieving a 100/100 PageSpeed score is effortless with Static Generation but nearly impossible with a heavy CMS."
+    "Speed = Trust: In Web3, a slow website signals 'Rug Pull'. Achieving a strong PageSpeed scores score is effortless with Static Generation but nearly impossible with a heavy CMS."
   ];
 
   return (

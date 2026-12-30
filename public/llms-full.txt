@@ -1,13 +1,13 @@
 # CryptoWebBuild Agency — Complete Technical Architecture & Knowledge Base
 
-> Founded by Shagar Ahmed. Full-Stack Product Engineering (Python, Django, PostgreSQL, React, Next.js), Technical SEO (100/100 Core Web Vitals), and Autonomous AI Automation Agency.
+> Founded by Shagar Ahmed. Full-Stack Product Engineering (Python, Django, PostgreSQL, React, Next.js), Technical SEO and GEO / AI search visibility diagnostics, and Autonomous AI Automation Agency.
 
 ## 1. Executive Summary & Value Proposition
 - **Agency Name:** CryptoWebBuild
 - **Founder & Lead Architect:** Shagar Ahmed (Full-Stack Product Engineer & AI Automation Architect)
 - **Official Domain:** [https://cryptowebbuild.com](https://cryptowebbuild.com)
 - **Primary Positioning:** "Don't Just Build a Website. Build a High-Speed Revenue & Automation Machine."
-- **Direct WhatsApp:** [+880 1618-138820](https://wa.me/8801618138820) (Local Bangladesh: 01618-138820)
+- **Direct WhatsApp:** [+880 1999-520514](https://wa.me/8801999520514) (Local Bangladesh: 01999-520514)
 - **Email:** [hello@cryptowebbuild.com](mailto:hello@cryptowebbuild.com)
 - **Telegram:** [@cryptowebbuild](https://t.me/cryptowebbuild)
 - **GitHub:** [https://github.com/cryptowebbuild](https://github.com/cryptowebbuild)
@@ -26,8 +26,8 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 - **Logistics & Courier Webhooks:** Automated order dispatch to Steadfast, Pathao, RedX, and international courier APIs.
 
 ### Pillar 2: Technical SEO & Core Web Vitals Domination
-- **100/100 Google PageSpeed Score:** Sub-0.8s load times, zero render-blocking scripts, and WebP/AVIF image pipeline.
-- **Programmatic Schema.org JSON-LD:** Structured data for Organization, ProfessionalService, Product, LocalBusiness, FAQPage, and BlogPosting.
+- **strong Google PageSpeed scores Score:** Sub-0.8s load times, zero render-blocking scripts, and WebP/AVIF image pipeline.
+- **Programmatic Schema.org JSON-LD:** Structured data actually used on this site includes Person, ProfessionalService, WebSite, Service with Offer pricing, FAQPage, BlogPosting and BreadcrumbList — matching visible content.
 - **Generative Engine Optimization (GEO):** Optimized for citation in AI Search engines including ChatGPT Search, Perplexity AI, Google AI Overviews, and Claude.
 - **Server-Side Tracking:** Server-Side Meta Conversion API (CAPI) and Google Analytics 4 (GA4) bypassing iOS 14.5 ad blockers.
 
@@ -45,15 +45,15 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 - **Category:** Luxury Bridal Jewelry & Churi (facebook.com/edelbangladesh)
 - **Tech Stack:** Next.js, 1-Click bKash/COD, Steadfast Courier API, Meta CAPI
 - **Key Results:**
-  - 0.4s load time on mobile 4G networks.
   - Eliminated manual "Inbox for Price" drop-offs.
   - Sample build; no sales results claimed.
 
-### 2. ShopFast Headless Storefront
+### 2. ShopFast Headless Storefront (build example)
 - **Live URL:** [https://cryptowebbuild.com/shopfast](https://cryptowebbuild.com/shopfast)
 - **Category:** Headless Commerce
-- **Tech Stack:** Next.js 15, Stripe / 1-Click Cart, 100/100 Core Web Vitals
-- **Key Results:** 0.4s LCP, +216% checkout completion lift over legacy WooCommerce.
+- **Tech Stack:** Next.js 15, Stripe / 1-Click Cart, Core Web Vitals work
+- **Label:** Build example; no client results claimed.
+- **Label:** Sample build; no sales or checkout results claimed.
 
 ### 3. ClickRunClaw (Flagship AI SaaS Engine)
 - **Live URL:** [https://clickrunclaw.com/](https://clickrunclaw.com/)
@@ -65,7 +65,7 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 - **Live URL:** [https://cryptowebbuild.com/vanguardsaas](https://cryptowebbuild.com/vanguardsaas)
 - **Category:** Python / Django B2B Analytics
 - **Tech Stack:** Python, Django REST, PostgreSQL, React, D3.js
-- **Key Results:** Sub-50ms query responses on tables querying 10M+ financial records.
+- **Label:** Build example; no client results claimed.
 
 ### 5. AutoGit Edge Deployer
 - **Live URL:** [https://cryptowebbuild.com/autogithub](https://cryptowebbuild.com/autogithub)
@@ -78,17 +78,31 @@ Clients pay 50% upfront to initiate architecture. The final 50% is paid ONLY aft
 
 ---
 
-## 4. Key Guides & Articles (2026)
-- **The $100M Web Architecture: Why 0.4s Speed & 1-Click Checkout Double Sales in 2026:** [https://cryptowebbuild.com/blog/sub-second-sales-psychology-architecture-2026](https://cryptowebbuild.com/blog/sub-second-sales-psychology-architecture-2026)
+## 4. GEO / AI Search Visibility (current offer)
+- **GEO Diagnostic:** $149 written report by email, no call — 20 buyer prompts logged, competitor mention/citation log, website/Google Business Profile/schema audit, prioritized fix list. Credited toward the $599 implementation within 14 days.
+- **GEO Implementation:** $599, one location, up to 10 priority pages.
+- **GEO Deep + Monitoring Start:** $999, up to 40 prompts, up to 20 priority pages.
+- **GEO Monitoring:** $149/month, monthly retest, cancel anytime.
+- **No guarantee** of AI citations, rankings, traffic or revenue.
+- Service: https://cryptowebbuild.com/services/geo-ai-search-visibility
+- Async audit for US home services: https://cryptowebbuild.com/services/async-ai-search-visibility-audit
+- By trade: https://cryptowebbuild.com/services/ai-visibility-for-hvac · https://cryptowebbuild.com/services/ai-visibility-for-plumbers · https://cryptowebbuild.com/services/ai-visibility-for-dentists
+- Free checker: https://cryptowebbuild.com/tools/ai-visibility-checker
+- Sample report (labelled sample, not a client result): https://cryptowebbuild.com/geo-sample-report
+- Pricing: https://cryptowebbuild.com/pricing
+- Blog: 53 guides listed in https://cryptowebbuild.com/llms.txt
+
+## 5. Key Guides & Articles (2026)
+- **Fast Web Architecture: Why Speed and 1-Click Checkout Matter in 2026:** [https://cryptowebbuild.com/blog/sub-second-sales-psychology-architecture-2026](https://cryptowebbuild.com/blog/sub-second-sales-psychology-architecture-2026)
 - **From Facebook Page to Automated Machine: Why Bangladeshi F-Commerce Brands Are Moving to 1-Click Websites in 2026:** [https://cryptowebbuild.com/blog/bangladesh-fcommerce-to-website-migration-guide-2026](https://cryptowebbuild.com/blog/bangladesh-fcommerce-to-website-migration-guide-2026)
 - **Why Sub-Second Headless Websites Crush WordPress & Shopify in 2026:** [https://cryptowebbuild.com/blog/why-sub-second-websites-crush-wordpress-ecommerce-2026](https://cryptowebbuild.com/blog/why-sub-second-websites-crush-wordpress-ecommerce-2026)
-- **How to Automate 80% of E-Commerce Sales & Customer Inquiries with 24/7 WhatsApp AI Agents:** [https://cryptowebbuild.com/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents](https://cryptowebbuild.com/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents)
+- **How to Automate E-Commerce Inquiries with 24/7 WhatsApp AI Agents:** [https://cryptowebbuild.com/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents](https://cryptowebbuild.com/blog/how-to-automate-ecommerce-orders-whatsapp-ai-agents)
 - **Automate Your Business with OpenClaw:** [https://cryptowebbuild.com/blog/openclaw-ai-workflow-automation](https://cryptowebbuild.com/blog/openclaw-ai-workflow-automation)
 - **The Hidden Cost of Slow Websites:** [https://cryptowebbuild.com/blog/hidden-cost-of-slow-websites](https://cryptowebbuild.com/blog/hidden-cost-of-slow-websites)
 
 ---
 
-## 5. Contact & Booking Information
-- **WhatsApp:** [+880 1618-138820](https://wa.me/8801618138820)
+## 6. Contact & Booking Information
+- **WhatsApp:** [+880 1999-520514](https://wa.me/8801999520514)
 - **Website:** [https://cryptowebbuild.com/contact](https://cryptowebbuild.com/contact)
 - **Email:** [hello@cryptowebbuild.com](mailto:hello@cryptowebbuild.com)

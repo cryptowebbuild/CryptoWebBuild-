@@ -10,7 +10,7 @@ import AIPrototypeCTA from '../../components/blog/AIPrototypeCTA';
 const BangladeshFCommerceToWebsiteMigrationGuide2026: React.FC = () => {
   const takeaways = [
     'The "Inbox for Price" Death Spiral: Over 65% of potential Bangladeshi buyers who ask for price or size in Facebook Messenger abandon the purchase if they do not receive an immediate response within 3 minutes.',
-    '1-Click Checkout Overhaul: Replacing manual chat ordering with an instant single-screen form (supporting bKash, Nagad, and Cash on Delivery) triples conversion rates on identical ad spend.',
+    '1-Click Checkout Overhaul: Replacing manual chat ordering with an instant single-screen form (supporting bKash, Nagad, and Cash on Delivery) removes manual chat steps from ordering.',
     'Automated Courier Webhook Sync: Eliminating manual address copy-pasting by connecting the storefront directly to Steadfast, Pathao, or RedX APIs generates courier consignment IDs automatically upon order placement.',
     'Server-Side Meta CAPI Tracking: iOS 14.5+ and browser ad-blockers blind standard Facebook pixels. A custom Next.js server-side Conversion API feeds 100% of purchase data back to Meta, cutting your Cost Per Purchase by 25–40%.',
   ];

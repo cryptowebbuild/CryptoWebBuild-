@@ -37,7 +37,7 @@ export const InstantWebsiteAudit: React.FC = () => {
 
   const copyWhatsApp = async () => {
     try {
-      await navigator.clipboard.writeText('+8801618138820');
+      await navigator.clipboard.writeText('+8801999520514');
       setCopied(true);
       setTimeout(() => setCopied(false), 2200);
     } catch {
@@ -135,10 +135,10 @@ export const InstantWebsiteAudit: React.FC = () => {
   };
 
   const whatsappConsultUrl = result
-    ? `https://wa.me/8801618138820?text=${encodeURIComponent(
+    ? `https://wa.me/8801999520514?text=${encodeURIComponent(
         `Hi Sagor, I just ran the live speed audit on CryptoWebBuild.com!\n• Target Website: ${result.url}\n• Google PageSpeed Score: ${result.score}/100\n• Mobile LCP Load Time: ${result.lcp}\n• Est. Traffic Drop-Off: ~${result.estimatedLossPercent}%\n\nI want to claim the 48-Hour Sub-0.5s Prototype under your 50/50 Guarantee.`
       )}`
-    : `https://wa.me/8801618138820`;
+    : `https://wa.me/8801999520514`;
 
   return (
     <SpotlightCard className="w-full rounded-3xl glass-panel p-6 sm:p-10 border border-slate-200 dark:border-white/10 relative overflow-hidden space-y-8">
@@ -149,7 +149,7 @@ export const InstantWebsiteAudit: React.FC = () => {
       <div className="space-y-3 max-w-2xl text-center sm:text-left">
         <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
           <Zap className="w-3.5 h-3.5" />
-          <span>100% Free · Real-Time Google PageSpeed Insights Diagnostic</span>
+          <span>Free · Google PageSpeed Insights diagnostic (Google quota can limit lookups)</span>
         </div>
         <h2 className="font-display text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
           How Much Revenue Is Your Current Website Leaking?
@@ -218,7 +218,7 @@ export const InstantWebsiteAudit: React.FC = () => {
             <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">{error}</p>
           </div>
           <a
-            href="https://wa.me/8801618138820"
+            href="https://wa.me/8801999520514"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 whitespace-nowrap"
@@ -349,7 +349,7 @@ export const InstantWebsiteAudit: React.FC = () => {
                 Shagar Ahmed&rsquo;s 50/50 Engineering Guarantee
               </div>
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                We rebuild this system to <strong>0.4s Next.js 15 speed</strong> with <strong>1-click checkout</strong> in 48 hours. Pay 50% upfront, test on staging, and only pay the final 50% after verifying 98–100 PageSpeed scores.
+                We rebuild this system as a <strong>fast Next.js 15 site</strong> with <strong>1-click checkout</strong> in 48 hours. Pay 50% upfront, test on staging, and only pay the final 50% after verifying the PageSpeed scores yourself.
               </p>
             </div>
 
@@ -363,12 +363,12 @@ export const InstantWebsiteAudit: React.FC = () => {
                 {copied ? (
                   <>
                     <Check className="w-4 h-4 text-emerald-500" />
-                    <span className="text-emerald-500 font-bold">Copied: 01618-138820</span>
+                    <span className="text-emerald-500 font-bold">Copied: 01999-520514</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-4 h-4 text-slate-400" />
-                    <span>Copy: 01618-138820</span>
+                    <span>Copy: 01999-520514</span>
                   </>
                 )}
               </button>

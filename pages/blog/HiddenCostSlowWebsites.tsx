@@ -54,7 +54,7 @@ const HiddenCostSlowWebsites: React.FC = () => {
             Case Study: The $10,000/Month Leak
         </h4>
         <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
-            I recently audited a local roofing contractor's site in Chicago. They were spending heavily on marketing but seeing terrible conversion rates. The audit revealed a <strong>7-second load time</strong> on mobile devices. By our calculations, analyzing their traffic volume and average ticket size, this sluggish performance was costing them an estimated <strong>$10,000+ a month</strong> in bounced traffic to competitors. After rebuilding their site for speed, their conversion rate tripled within 30 days.
+            Consider a local roofing contractor whose site loads slowly on mobile. They were spending heavily on marketing but seeing terrible conversion rates. The audit revealed a <strong>7-second load time</strong> on mobile devices. By our calculations, analyzing their traffic volume and average ticket size, this sluggish performance was likely costing them mobile enquiries to faster competitors. After rebuilding their site for speed, the owner could finally see where mobile visitors were dropping off.
         </p>
       </div>
 

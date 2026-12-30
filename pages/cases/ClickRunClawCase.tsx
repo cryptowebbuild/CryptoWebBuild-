@@ -197,7 +197,7 @@ const ClickRunClawCase: React.FC = () => {
             'PostgreSQL Multi-Tenant Isolation',
             'Automated WhatsApp & Telegram Webhooks',
             'Stripe & Global Subscription Billing',
-            '100/100 Core Web Vitals & JSON-LD SEO',
+            'strong Core Web Vitals & JSON-LD SEO',
           ].map((item) => (
             <div key={item} className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">
               <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
@@ -228,13 +228,13 @@ const ClickRunClawCase: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20inspected%20your%20ClickRunClaw%20case%20study%20and%20want%20to%20build%20a%20custom%20SaaS%20or%20automation%20system."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20inspected%20your%20ClickRunClaw%20case%20study%20and%20want%20to%20build%20a%20custom%20SaaS%20or%20automation%20system."
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm inline-flex items-center justify-center gap-2 hover:border-indigo-500/40 transition-colors"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: 01618-138820</span>
+            <span>WhatsApp: 01999-520514</span>
           </a>
         </div>
       </div>

@@ -15,7 +15,7 @@ const MODULES: ScopeModule[] = [
   {
     id: 'frontend',
     name: 'Next.js 15 Sub-0.5s Storefront / Web App',
-    description: 'Custom React & Next.js 15 edge architecture with 100/100 Google PageSpeed.',
+    description: 'Custom React & Next.js 15 edge architecture with strong Google PageSpeed scores.',
     days: 2,
     priceUSD: 450,
     priceBDT: 54000,
@@ -39,11 +39,11 @@ const MODULES: ScopeModule[] = [
   },
   {
     id: 'seo',
-    name: '100/100 Technical SEO & AI Search (GEO)',
+    name: 'Technical SEO & AI Search (GEO) diagnostic',
     description: 'Programmatic Schema.org JSON-LD, XML sitemaps, and LLM search indexing.',
     days: 1,
-    priceUSD: 200,
-    priceBDT: 24000,
+    priceUSD: 149,
+    priceBDT: 18000,
   },
   {
     id: 'ai-agent',
@@ -86,7 +86,7 @@ export const ProjectScopeBuilder: React.FC<{ hideStep?: boolean }> = ({ hideStep
 • Total Estimate: ${formattedPrice(totalPrice)} (${currency})
 • 50/50 Terms: ${formattedPrice(upfront50)} to start / ${formattedPrice(final50)} after live staging test.`;
 
-  const whatsappUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(briefText)}`;
+  const whatsappUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(briefText)}`;
   const telegramUrl = `https://t.me/cryptowebbuild?text=${encodeURIComponent(briefText)}`;
 
   const handleCopy = () => {
@@ -282,7 +282,7 @@ export const ProjectScopeBuilder: React.FC<{ hideStep?: boolean }> = ({ hideStep
                 className="w-full min-h-[48px] py-3.5 px-5 rounded-xl neon-button text-white font-semibold text-sm flex items-center justify-center gap-2 whitespace-normal sm:whitespace-nowrap text-center"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>Send Quote on WhatsApp (01618-138820)</span>
+                <span>Send Quote on WhatsApp (01999-520514)</span>
               </a>
 
               <div className="grid grid-cols-2 gap-2">

@@ -25,7 +25,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
     {
       question: 'Why pair Next.js 15 on the frontend with Python/Django on the backend instead of Node/Express (MERN)?',
       answer:
-        'Next.js 15 excels at Edge rendering, sub-0.4s Time to First Byte (TTFB), and 100/100 Core Web Vitals. Meanwhile, Python/Django provides battle-tested ORM data integrity, Redis/Celery asynchronous job queues for high-volume transactions, and rock-solid security without the memory leaks or callback bottlenecks common in large-scale Node.js runtimes.',
+        'Next.js 15 excels at Edge rendering, sub-0.4s Time to First Byte (TTFB), and strong Core Web Vitals. Meanwhile, Python/Django provides battle-tested ORM data integrity, Redis/Celery asynchronous job queues for high-volume transactions, and rock-solid security without the memory leaks or callback bottlenecks common in large-scale Node.js runtimes.',
     },
     {
       question: 'How does this architecture handle flash sales with 10,000+ concurrent visitors without crashing?',
@@ -55,7 +55,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           'Sub-Second Next.js Website',
           '1-Click Checkout bKash Stripe',
           'Steadfast Courier API Integration',
-          'Core Web Vitals 100/100',
+          'Core Web Vitals optimization',
           'Shagar Ahmed CryptoWebBuild',
           'Django REST Framework E-Commerce',
         ]}
@@ -261,7 +261,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           Why Next.js 15 for the Frontend?
         </h3>
         <p>
-          Next.js 15 introduces React 19 Server Components, Edge Incremental Static Regeneration (ISR), and Turbopack compilation. Product listings, categories, and landing pages are compiled into static edge HTML that loads in under <strong>400 milliseconds</strong> on mobile 4G networks. Search crawlers receive 100% crawlable semantic markup, yielding guaranteed <strong>98–100/100 Core Web Vitals scores</strong>.
+          Next.js 15 introduces React 19 Server Components, Edge Incremental Static Regeneration (ISR), and Turbopack compilation. Product listings, categories, and landing pages are compiled into static edge HTML that loads in under <strong>400 milliseconds</strong> on mobile 4G networks. Search crawlers receive 100% crawlable semantic markup, yielding guaranteed <strong>98–strong Core Web Vitals scores</strong>.
         </p>
 
         <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white pt-2">
@@ -459,7 +459,7 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
         </h2>
 
         <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-          Work 1-on-1 with Principal Architect <strong>Shagar Ahmed</strong>. We build your live, clickable prototype in 48 hours. You pay 50% upfront, test the live system on staging, and only pay the final 50% after verifying 98–100 PageSpeed scores.
+          Work 1-on-1 with Principal Architect <strong>Shagar Ahmed</strong>. We build your live, clickable prototype in 48 hours. You pay 50% upfront, test the live system on staging, and only pay the final 50% after verifying the PageSpeed scores yourself.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
@@ -480,13 +480,13 @@ const NextJsDjangoArchitecture2026: React.FC = () => {
           </a>
 
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Next.js%2015%20and%20Django%20Architecture%20article%20and%20want%20to%20claim%20my%2048-hour%20prototype!"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: 01618-138820</span>
+            <span>WhatsApp: 01999-520514</span>
           </a>
         </div>
       </div>

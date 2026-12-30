@@ -94,13 +94,13 @@ const EcommerceDevelopmentBD: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row gap-3.5 pt-1">
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20build%20a%200.4s%201-Click%20E-Commerce%20Website%20with%20 the%2050/50%20Guarantee."
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20build%20a%200.4s%201-Click%20E-Commerce%20Website%20with%20 the%2050/50%20Guarantee."
               target="_blank"
               rel="noopener noreferrer"
               className="px-7 py-4 rounded-xl neon-button text-white font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2 whitespace-nowrap"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>WhatsApp Direct: 01618-138820</span>
+              <span>WhatsApp Direct: 01999-520514</span>
             </a>
             <a
               href="https://cryptowebbuild.github.io/edel-bangladesh/"
@@ -246,7 +246,7 @@ const EcommerceDevelopmentBD: React.FC = () => {
             </div>
 
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20start%20the%201-Click%20Growth%20Storefront%20with%20the%2050/50%20Guarantee."
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20start%20the%201-Click%20Growth%20Storefront%20with%20the%2050/50%20Guarantee."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-3.5 rounded-xl neon-button text-white font-semibold text-sm flex items-center justify-center gap-2"
@@ -280,7 +280,7 @@ const EcommerceDevelopmentBD: React.FC = () => {
                   'Everything in Growth Storefront + Custom Django Admin',
                   'PostgreSQL Inventory, ERP & Role-Based Staff Portal',
                   '24/7 Automated WhatsApp & Messenger Order Replies',
-                  '100/100 Programmatic SEO & Google Shopping Schema',
+                  'Programmatic SEO & Google Shopping Schema',
                   'Fake Order Phone Score & OTP Verification Shield',
                 ].map((feat) => (
                   <li key={feat} className="flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200">
@@ -292,7 +292,7 @@ const EcommerceDevelopmentBD: React.FC = () => {
             </div>
 
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20start%20the%20Full-Stack%20Enterprise%20Store%20with%20the%2050/50%20Guarantee."
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20start%20the%20Full-Stack%20Enterprise%20Store%20with%20the%2050/50%20Guarantee."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-3.5 rounded-xl neon-button text-white font-semibold text-sm flex items-center justify-center gap-2"

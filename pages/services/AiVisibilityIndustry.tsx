@@ -18,8 +18,8 @@ const DATA: Record<string, IndustryData> = {
     "description": "AI visibility for HVAC companies: check whether ChatGPT and Google AI recommend your heating and cooling business, then fix what stops them. Free checker, $149 email-only audit, no call.",
     "h1": "AI Visibility for HVAC Companies",
     "lede": "It is 9:47 PM, the furnace has stopped, and the house is getting cold. A homeowner does not read ten websites. She asks her phone who can come out tonight — and hires whoever the answer names.",
-    "tldr": "TL;DR: AI visibility for HVAC companies means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward implementation within 14 days.",
-    "promptsTitle": "What customers actually ask AI",
+    "tldr": "TL;DR: AI visibility for HVAC companies means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward the $599 implementation within 14 days.",
+    "promptsTitle": "What HVAC customers ask AI",
     "promptsIntro": "These are the kinds of buyer prompts the free checker and the $149 audit test for your town:",
     "prompts": [
       "“Who is the best HVAC company in [town]?”",
@@ -91,7 +91,7 @@ const DATA: Record<string, IndustryData> = {
       },
       {
         "question": "What does the $149 audit include?",
-        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward implementation within 14 days."
+        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days."
       },
       {
         "question": "Can you guarantee AI will recommend us?",
@@ -105,8 +105,8 @@ const DATA: Record<string, IndustryData> = {
     "description": "AI visibility for plumbers: see whether ChatGPT and Google AI recommend your plumbing business for leaks, drains, and emergencies. Free checker, $149 email-only audit, no call.",
     "h1": "AI Visibility for Plumbers",
     "lede": "A pipe is leaking under the sink and water is spreading across the floor. The homeowner is not comparing five websites. He asks his phone for a plumber who can come now — and calls the name in the answer.",
-    "tldr": "TL;DR: AI visibility for plumbers means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward implementation within 14 days.",
-    "promptsTitle": "What customers actually ask AI",
+    "tldr": "TL;DR: AI visibility for plumbers means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward the $599 implementation within 14 days.",
+    "promptsTitle": "What plumbing customers ask AI",
     "promptsIntro": "These are the kinds of buyer prompts the free checker and the $149 audit test for your town:",
     "prompts": [
       "“Who is the best plumber near me?”",
@@ -178,7 +178,7 @@ const DATA: Record<string, IndustryData> = {
       },
       {
         "question": "What does the $149 audit include?",
-        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward implementation within 14 days."
+        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days."
       },
       {
         "question": "Can you guarantee AI will recommend us?",
@@ -192,8 +192,8 @@ const DATA: Record<string, IndustryData> = {
     "description": "AI visibility for dentists: check whether ChatGPT and Google AI recommend your dental clinic to nearby patients. Free checker, $149 email-only audit, no call, no guarantee claims.",
     "h1": "AI Visibility for Dentists",
     "lede": "A tooth has been hurting since last night. The patient is not reading clinic histories. She asks her phone for a good dentist nearby who can see her soon — and books with the clinic the answer names.",
-    "tldr": "TL;DR: AI visibility for dentists means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward implementation within 14 days.",
-    "promptsTitle": "What customers actually ask AI",
+    "tldr": "TL;DR: AI visibility for dentists means AI assistants name your business when a customer asks who to call. Check yourself free in minutes, or get the full written audit for $149 — by email, no sales call, credited toward the $599 implementation within 14 days.",
+    "promptsTitle": "What dental patients ask AI",
     "promptsIntro": "These are the kinds of buyer prompts the free checker and the $149 audit test for your town:",
     "prompts": [
       "“Who is the best dentist near me?”",
@@ -265,7 +265,7 @@ const DATA: Record<string, IndustryData> = {
       },
       {
         "question": "What does the $149 audit include?",
-        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward implementation within 14 days."
+        "answer": "A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days."
       },
       {
         "question": "Can you guarantee AI will recommend our clinic?",
@@ -273,6 +273,55 @@ const DATA: Record<string, IndustryData> = {
       }
     ]
   }
+};
+
+
+const DEEPEN: Record<string, { sections: { title: string; body: string }[]; blogs: { route: string; label: string }[]; extraFaq: { question: string; answer: string }[] }> = {
+  'ai-visibility-for-hvac': {
+    sections: [
+      { title: 'Google Business Profile specifics for HVAC', body: 'Use the primary category that matches the work you actually sell (for example HVAC contractor), list services individually — furnace repair, AC repair, heat pump installation, maintenance — and set up as a service-area business if customers do not visit your premises. Only claim 24/7 or emergency attributes if a human really answers then. Review topics AI tends to quote are response time, honest pricing, and whether options were explained.' },
+      { title: 'Service pages an HVAC company actually needs', body: 'One page per service, each answering cost factors, what happens on the visit, and which towns you cover: furnace repair, furnace replacement, AC repair, AC replacement, heat pump installation, ductless mini-splits, maintenance plans, and emergency heating repair. A furnace-repair page should open with a plain answer before any sales copy.' },
+      { title: 'Schema and seasonality for HVAC', body: 'The LocalBusiness subtype for this trade is HVACBusiness, with name, phone, hours, service area and services matching the visible page. Prompt volume spikes in the first cold snap and first heat wave — exactly when wrong emergency hours cost most. Fix hours and service towns before the season.' },
+    ],
+    blogs: [
+      { route: '/blog/why-chatgpt-doesnt-recommend-your-hvac-company', label: 'Why ChatGPT does not recommend your HVAC company' },
+      { route: '/blog/google-business-profile-vs-website-customers-check-both', label: 'Google Business Profile vs website' },
+    ],
+    extraFaq: [
+      { question: 'We already rank on Google Maps — why does AI not name us?', answer: 'Map rankings and AI answers use overlapping but different signals. AI answers also read service pages, hours consistency, review text and directory facts; a strong map listing with thin pages or conflicting hours can still be skipped.' },
+      { question: 'Do emergency hours really matter to AI answers?', answer: 'Yes, if they are true. Open-now and emergency prompts are decided by published hours. If sources disagree, AI tends to repeat the most cautious version. Only publish 24/7 if someone really answers.' },
+    ],
+  },
+  'ai-visibility-for-plumbers': {
+    sections: [
+      { title: 'Google Business Profile specifics for plumbers', body: 'The primary category is usually Plumber, with services listed one by one — leak repair, drain cleaning, water heater installation, sewer line work. Most plumbing companies are service-area businesses: publish the towns you genuinely cover. Claim emergency availability only if it is staffed. Review topics AI quotes are response speed, upfront pricing, and cleanliness.' },
+      { title: 'Service pages a plumbing company actually needs', body: 'One page per job people search: emergency plumber, leak detection and repair, drain cleaning, blocked drains, water heater repair and replacement, toilet repair, and sewer line repair. Each page answers what the job involves, what affects price, how fast you can usually come, and which towns you cover.' },
+      { title: 'Schema and seasonality for plumbers', body: 'The LocalBusiness subtype for this trade is Plumber; structured data must match the visible page. Demand spikes with winter freezes and burst pipes, when open-now accuracy and a named service area decide who gets the emergency call.' },
+    ],
+    blogs: [
+      { route: '/blog/google-business-profile-vs-website-customers-check-both', label: 'Google Business Profile vs website' },
+      { route: '/blog/one-page-per-service-home-service-seo', label: 'One page per service' },
+    ],
+    extraFaq: [
+      { question: 'We get work from word of mouth — why does AI visibility matter?', answer: 'The homeowner with water on the floor at midnight asks a phone, not a neighbour. If AI names a competitor for emergency prompts, that job never reaches your word-of-mouth network.' },
+      { question: 'Should we publish prices for drain cleaning and call-outs?', answer: 'Honest ranges or from-prices, with what changes the final quote, give AI something concrete to quote. A page that says only call for pricing gives the answer to a competitor who explains theirs.' },
+    ],
+  },
+  'ai-visibility-for-dentists': {
+    sections: [
+      { title: 'Google Business Profile specifics for dentists', body: 'A clinic is a place patients visit: primary category typically Dentist, exact address and pin, hours matching the website and directories, treatments listed as services, and real photos. Review topics AI quotes are gentleness, pain management, honest pricing and waiting time.' },
+      { title: 'Treatment pages a dental clinic actually needs', body: 'One page per treatment patients ask about: implants, root canal, braces and clear aligners, whitening, crowns, extractions, children dentistry, and checkup and cleaning. Each page answers who it suits, how many visits, what affects cost, and how to book — in plain language.' },
+      { title: 'Schema and timing for dentists', body: 'The LocalBusiness subtype for this trade is Dentist; name, address, phone, hours and treatments in structured data must match the visible page. Tooth-pain searches happen at night and on weekends, when accurate hours matter most.' },
+    ],
+    blogs: [
+      { route: '/blog/google-business-profile-vs-website-customers-check-both', label: 'Google Business Profile vs website' },
+      { route: '/blog/local-business-faq-questions-customers-ask', label: 'Questions customers ask, answered nowhere' },
+    ],
+    extraFaq: [
+      { question: 'Do reviews on other platforms count, or only Google?', answer: 'Google reviews carry the most weight, but consistent reviews elsewhere corroborate that the clinic is real and active. The risk is a strong record everywhere except Google, where patients actually look.' },
+      { question: 'Should treatment pages show prices?', answer: 'Honest ranges with what affects the final cost help patients and give AI something concrete to quote. Ranges plus confirmed-after-examination is the honest middle.' },
+    ],
+  },
 };
 
 const OTHERS: Record<string, { route: string; label: string }[]> = {
@@ -296,13 +345,26 @@ const body = 'text-gray-600 dark:text-gray-300 text-lg leading-relaxed';
 
 const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
   const d = DATA[slug];
+  const deepen = DEEPEN[slug];
+  const faqAll = [...d.faq.slice(0, 3), ...deepen.extraFaq, d.faq[3]];
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
-      d.serviceSchema,
+      {
+        ...d.serviceSchema,
+        url: `https://cryptowebbuild.com${d.route}`,
+        areaServed: ['United States', 'Worldwide'],
+        audience: { '@type': 'BusinessAudience', audienceType: d.h1 },
+        offers: [
+          { '@type': 'Offer', name: 'AI Visibility Audit', price: '149', priceCurrency: 'USD', url: `https://cryptowebbuild.com${d.route}`, description: 'Credited toward the $599 implementation within 14 days.' },
+          { '@type': 'Offer', name: 'GEO Implementation', price: '599', priceCurrency: 'USD', url: 'https://cryptowebbuild.com/pricing' },
+          { '@type': 'Offer', name: 'GEO Deep + Monitoring Start', price: '999', priceCurrency: 'USD', url: 'https://cryptowebbuild.com/pricing' },
+          { '@type': 'Offer', name: 'GEO Monitoring', price: '149', priceCurrency: 'USD', url: 'https://cryptowebbuild.com/pricing', description: '$149/month, cancel anytime.' },
+        ],
+      },
       {
         '@type': 'FAQPage',
-        mainEntity: d.faq.map((item) => ({
+        mainEntity: faqAll.map((item) => ({
           '@type': 'Question',
           name: item.question,
           acceptedAnswer: { '@type': 'Answer', text: item.answer },
@@ -357,17 +419,37 @@ const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
         </div>
 
         <div className={card}>
+          {deepen.sections.map((s) => (
+            <div key={s.title} className="mb-8 last:mb-0">
+              <h2 className={h2}>{s.title}</h2>
+              <p className={body}>{s.body}</p>
+            </div>
+          ))}
+          <p className={`${body} mt-6`}>
+            Related reading:{' '}
+            {deepen.blogs.map((b, i) => (
+              <React.Fragment key={b.route}>
+                {i > 0 && ' · '}
+                <Link to={b.route} className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">{b.label}</Link>
+              </React.Fragment>
+            ))}
+            {' '}· <Link to="/geo-sample-report" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">Sample GEO report (labelled sample, not a client result)</Link>
+            {' '}· <Link to="/services/geo-ai-search-visibility" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">GEO / AI search visibility service</Link>
+          </p>
+        </div>
+
+        <div className={card}>
           <h2 className={h2}>{d.auditTitle}</h2>
           <ul className="list-disc pl-6 space-y-4 text-gray-600 dark:text-gray-300 text-lg">
             {d.auditItems.map((item) => (<li key={item}>{item}</li>))}
           </ul>
           <p className={`${body} mt-6`}>
-            Everything is handled by email so you do not have to sit through a sales call. The $149 is credited toward implementation within 14 days.
+            You send your business name, website, city or service area and main services by email, and receive the written report by email — no sales call. The $149 is credited toward the $599 implementation within 14 days. Implementation $599, deep package $999, monitoring $149/month.
           </p>
         </div>
 
         <div className={card}>
-          <h2 className={h2}>Start free, or get the full picture</h2>
+          <h2 className={h2}>Start free, or get the full {d.h1.replace("AI Visibility for ", "")} picture</h2>
           <p className={body}>
             Run the free checker first — 20 buyer prompts, no signup. If AI is naming competitors instead of you, the $149 audit shows exactly who, why, and what to fix first, in writing.
           </p>
@@ -381,12 +463,12 @@ const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
         </div>
 
         <div className={card}>
-          <h2 className={h2}>Questions</h2>
+          <h2 className={h2}>{d.h1} — questions</h2>
           <div className="space-y-3">
-            {d.faq.map((item) => (
+            {faqAll.map((item) => (
               <details key={item.question} className="group rounded-xl border border-gray-200 dark:border-white/10 px-5 py-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4">
-                  <span role="heading" aria-level={3} className="font-semibold text-gray-900 dark:text-white">{item.question}</span>
+                  <h3 className="font-semibold text-gray-900 dark:text-white">{item.question}</h3>
                   <span aria-hidden="true" className="text-cyan-500 text-lg leading-none transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-gray-600 dark:text-gray-300 leading-relaxed">{item.answer}</p>
@@ -397,6 +479,10 @@ const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
 
         <p className="text-gray-500 dark:text-gray-400 flex flex-wrap gap-x-3 gap-y-2">
           <Link to="/tools/ai-visibility-checker" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">Free AI Visibility Checker</Link>
+          <span>·</span>
+          <Link to="/services/geo-ai-search-visibility" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">GEO service</Link>
+          <span>·</span>
+          <Link to="/geo-sample-report" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">Sample report</Link>
           <span>·</span>
           <Link to="/services/async-ai-search-visibility-audit" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">Async AI search visibility audit</Link>
           <span>·</span>

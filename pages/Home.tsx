@@ -73,7 +73,7 @@ const Home: React.FC = () => {
         canonical="/"
         schemaType="Organization"
         faq={[
-          { question: 'How much does CryptoWebBuild cost?', answer: 'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis.' },
+          { question: 'How much does CryptoWebBuild cost?', answer: 'The free self-audit and checker cost nothing. The AI Visibility Diagnostic is $149, credited toward the $599 implementation if you proceed within 14 days. Website and SEO work is quoted in writing after diagnosis.' },
           { question: 'Do I need a call?', answer: 'No. Everything runs by email or WhatsApp, with written evidence at each step.' },
           { question: 'Can you guarantee first place on Google or ChatGPT?', answer: 'No. We fix the proven blockers and measure the change honestly.' },
           { question: 'Can you fix my existing website instead of rebuilding?', answer: 'Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.' },
@@ -82,7 +82,7 @@ const Home: React.FC = () => {
         ]}
       />
 
-      {/* STAGE 1: HERO — $100M AGENCY STATUS & FLAGSHIP INTERACTIVE SHOWCASE */}
+      {/* Hero */}
       <section className="relative px-4 sm:px-6 pt-4 md:pt-10">
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column (7 cols) — High-Conversion Value Proposition */}
@@ -106,8 +106,7 @@ const Home: React.FC = () => {
               For local service businesses: a{' '}
               <strong className="text-slate-900 dark:text-white">$149 AI Visibility Diagnostic</strong>{' '}
               — 20 buyer prompts logged, competitor mentions recorded, website and Google profile
-              checked, prioritized fixes in writing. Everything by email, no sales call, credited
-              toward implementation within 14 days. I also build fast websites when the fix needs one.
+              checked, prioritized fixes in writing. Everything by email, no sales call, credited toward the $599 implementation within 14 days. I also build fast websites when the fix needs one.
             </p>
 
             {/* Clear, Focused 2-Button Action Bar */}
@@ -139,7 +138,7 @@ const Home: React.FC = () => {
             {/* Subtle WhatsApp & Availability Status */}
             <div className="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01618-138820</strong> · Available for December 2026</span>
+              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01999-520514</strong> · Available for January 2027</span>
             </div>
 
             {/* 4 Crisp Key Proof Metrics */}
@@ -197,7 +196,7 @@ const Home: React.FC = () => {
                     Live Conversion Pipeline
                   </span>
                   <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                    LCP 0.4s · CLS 0.000
+                    Fast LCP · Low CLS
                   </span>
                 </div>
 
@@ -241,7 +240,7 @@ const Home: React.FC = () => {
                       Next.js Edge
                     </text>
                     <text x="47" y="39" textAnchor="middle" fill="#10B981" fontSize="10" fontWeight="700" fontFamily="monospace">
-                      0.4s Load
+                      Fast load
                     </text>
                   </g>
 
@@ -351,7 +350,7 @@ const Home: React.FC = () => {
               icon: Code2,
               badge: '01 · Web & E-Commerce',
               title: 'Sub-Second Stores & Full-Stack Apps',
-              desc: 'Replace slow WordPress templates and manual "Inbox for Price" selling with 0.4s Next.js 15 storefronts and scalable Python/Django backends.',
+              desc: 'Replace slow WordPress templates and manual "Inbox for Price" selling with fast Next.js 15 storefronts and scalable Python/Django backends.',
               tech: ['Next.js 15', 'Stripe / bKash Tokenization', 'Steadfast Courier API'],
               link: '/services/ecommerce-development-bangladesh',
               cta: 'Explore 1-Click E-Commerce',
@@ -848,12 +847,17 @@ const Home: React.FC = () => {
               <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
                 We check whether ChatGPT, Gemini and Perplexity can find and recommend your
                 business, then fix the blockers: crawler access, llms.txt, structured data, and
-                answer-ready content. Start with the $149 AI Visibility Diagnostic, credited
-                toward implementation.
+                answer-ready content. Start with the $149 AI Visibility Diagnostic, credited toward the $599 implementation.
               </p>
               <Link to="/services/geo-ai-search-visibility" className="text-sm font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
                 AI search visibility service
               </Link>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                By trade:{' '}
+                <Link to="/services/ai-visibility-for-hvac" className="font-bold hover:underline">HVAC</Link>{' · '}
+                <Link to="/services/ai-visibility-for-plumbers" className="font-bold hover:underline">plumbers</Link>{' · '}
+                <Link to="/services/ai-visibility-for-dentists" className="font-bold hover:underline">dentists</Link>
+              </p>
             </div>
             <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-3">
               <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
@@ -877,17 +881,16 @@ const Home: React.FC = () => {
             </h2>
             <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
               We built free tools so you can see the problems yourself before paying anyone: the
-              Free Website Audit Tool (29 real checks on your homepage — SEO, technical health and
-              AI visibility), the AI Visibility Checker (20 buyer questions to test in ChatGPT and
-              Gemini), and 50+ free tools on tools.cryptowebbuild.com. No signup. The same checks
-              we run for clients.
+              free guided website self-audit (answer plain questions about your homepage — it does
+              not crawl your site), the AI Visibility Checker (20 buyer questions to test in
+              ChatGPT and Gemini), and 56 free tools on tools.cryptowebbuild.com. No signup.
             </p>
             <div className="flex flex-wrap gap-3">
               <a
                 href="https://tools.cryptowebbuild.com/website-audit-checker/"
                 className="inline-flex items-center gap-2 px-6 py-3 neon-button text-white font-semibold rounded-xl text-sm"
               >
-                Run the free website audit
+                Run the free guided self-audit
               </a>
               <Link
                 to="/tools/ai-visibility-checker"
@@ -899,7 +902,7 @@ const Home: React.FC = () => {
           </div>
           <img
             src="/og-default.png"
-            alt="Free website audit tool report showing SEO and AI visibility scores for a local business website"
+            alt="CryptoWebBuild free tools for checking website SEO and AI visibility"
             loading="lazy"
             className="w-full rounded-3xl border border-slate-200 dark:border-white/10"
           />
@@ -914,7 +917,7 @@ const Home: React.FC = () => {
               ['1. Free check', 'Run the audit tool or message us your website on WhatsApp.'],
               [
                 '2. Written diagnosis',
-                'You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited if you continue.',
+                'You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited toward the $599 implementation if you continue within 14 days.',
               ],
               ['3. Fix & build', 'We implement in priority order and show before/after proof.'],
               [
@@ -957,7 +960,7 @@ const Home: React.FC = () => {
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
                 CryptoWebBuild is led by Shagar Ahmed, founder and lead engineer. We build our own
-                tools in public — the audit engine, AI visibility checker and 50+ free utilities —
+                tools in public — the AI visibility checker and 56 free utilities —
                 and use the same systems on client sites. Honest limits: we do not guarantee
                 rankings or AI recommendations, because nobody controls Google or ChatGPT. What we
                 guarantee is evidence, clear prices, and work you can verify.
@@ -974,7 +977,7 @@ const Home: React.FC = () => {
             {[
               [
                 'How much does it cost?',
-                'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.',
+                'The free self-audit and checker cost nothing. The AI Visibility Diagnostic is $149, credited toward the $599 implementation if you proceed within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.',
               ],
               [
                 'Do I need a call?',
@@ -1014,7 +1017,7 @@ const Home: React.FC = () => {
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             Run the free audit, or send your website on WhatsApp and we will reply with the top
-            issues we find. hello@cryptowebbuild.com · WhatsApp +880 1618-138820
+            issues we find. hello@cryptowebbuild.com · WhatsApp +880 1999-520514
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
@@ -1024,7 +1027,7 @@ const Home: React.FC = () => {
               Run the free website audit
             </a>
             <a
-              href="https://wa.me/8801618138820"
+              href="https://wa.me/8801999520514"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
@@ -1072,13 +1075,13 @@ const Home: React.FC = () => {
             </Link>
 
             <a
-              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
+              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm sm:text-base font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap tabular-nums"
             >
               <MessageSquare className="w-4 h-4 text-emerald-500" />
-              <span>WhatsApp: 01618-138820</span>
+              <span>WhatsApp: 01999-520514</span>
             </a>
           </div>
         </div>

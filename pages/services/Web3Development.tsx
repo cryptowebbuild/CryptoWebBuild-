@@ -32,7 +32,7 @@ const Web3Development: React.FC = () => {
           <ul className="list-disc pl-6 space-y-4 text-gray-600 dark:text-gray-300 text-lg">
             <li>Headless E-Commerce &amp; 1-Click F-Commerce Storefronts (Stripe, PayPal, bKash, Nagad &amp; Steadfast/Pathao APIs).</li>
             <li>Scalable Backend Engineering with Python, Django, Django REST Framework, and PostgreSQL.</li>
-            <li>Sub-second React &amp; Next.js frontends engineered to handle 100k+ concurrent users with 100/100 Core Web Vitals.</li>
+            <li>Sub-second React &amp; Next.js frontends engineered to handle 100k+ concurrent users with strong Core Web Vitals.</li>
             <li>Zero-latency RPC node integration and seamless wallet connections (Solana, Ethereum, Base, Arbitrum).</li>
           </ul>
         </div>
@@ -45,12 +45,12 @@ const Web3Development: React.FC = () => {
             Start Your Full-Stack Project
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%27m%20interested%20in%20Full-Stack%20Web%20or%20E-Commerce%20Development."
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%27m%20interested%20in%20Full-Stack%20Web%20or%20E-Commerce%20Development."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white font-bold py-4 px-8 rounded-xl hover:border-purple-500/40 transition"
           >
-            WhatsApp: +880 1618-138820
+            WhatsApp: +880 1999-520514
           </a>
         </div>
       </div>
