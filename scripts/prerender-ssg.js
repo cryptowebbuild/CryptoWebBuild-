@@ -570,7 +570,88 @@ const runSSG = () => {
             ${CASE_STUDY_LINKS.map((c) => `<li><a href="${c.href}" class="text-indigo-600 dark:text-indigo-400 hover:underline">${escapeHtml(c.label)}</a></li>`).join('\n            ')}
           </ul>
         </section>`;
-    } else if (route === '/' || route === '/services') {
+    } else if (route === '/') {
+      const recentPosts = blogPosts.slice(0, 6);
+      extraLinksSection = `
+        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-6">
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Your customers ask Google and AI first</h2>
+            <p class="text-sm">CryptoWebBuild helps local service businesses get found on Google and in AI answers like ChatGPT and Gemini — with SEO that brings clients, fast websites, and fixes for the errors quietly costing you calls. When a pipe bursts or a tooth hurts, people no longer flip through directories. They search Google, check the map, and increasingly ask ChatGPT or Gemini who to call. If your website is slow, thin, or invisible to AI crawlers, that customer calls your competitor — not because your work is worse, but because you were not in the answer. Most local business websites lose clients silently: missing service pages, wrong hours, no reviews strategy, technical errors nobody told the owner about. We find those leaks, show you the evidence, and fix them in order of impact.</p>
+            <p class="text-sm">By email or WhatsApp. No sales calls. No ranking guarantees — clear evidence, clear prices.</p>
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Three services, one goal — more clients</h2>
+            <h3 class="font-bold">SEO that brings clients</h3>
+            <p class="text-sm">Local SEO and Google visibility: service pages that match what customers search, Google Business Profile consistency, reviews and local signals, technical fixes. We sell visibility and calls, not reports. <a href="/services" class="font-bold underline">Explore services</a></p>
+            <h3 class="font-bold">AI visibility (GEO)</h3>
+            <p class="text-sm">We check whether ChatGPT, Gemini and Perplexity can find and recommend your business, then fix the blockers: crawler access, llms.txt, structured data, and answer-ready content. Start with the $149 AI Visibility Diagnostic, credited toward implementation. <a href="/services/geo-ai-search-visibility" class="font-bold underline">AI search visibility service</a></p>
+            <h3 class="font-bold">Websites &amp; fixes</h3>
+            <p class="text-sm">Fast, mobile-first websites for local businesses, and repair of existing sites: speed, broken pages, wrong information, contact forms that lose leads. <a href="/contact" class="font-bold underline">Talk about your website</a></p>
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Check your site free, in one minute</h2>
+            <p class="text-sm">We built free tools so you can see the problems yourself before paying anyone: the Free Website Audit Tool (29 real checks on your homepage — SEO, technical health and AI visibility), the AI Visibility Checker (20 buyer questions to test in ChatGPT and Gemini), and 50+ free tools on tools.cryptowebbuild.com. No signup. The same checks we run for clients.</p>
+            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free website audit</a> · <a href="/tools/ai-visibility-checker" class="font-bold underline">Free AI Visibility Checker</a></p>
+            <img src="/og-default.png" alt="Free website audit tool report showing SEO and AI visibility scores for a local business website" loading="lazy" />
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Simple process, everything in writing</h2>
+            <ol class="space-y-2 text-sm">
+              <li><strong>1. Free check</strong> — Run the audit tool or message us your website on WhatsApp.</li>
+              <li><strong>2. Written diagnosis</strong> — You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited if you continue.</li>
+              <li><strong>3. Fix &amp; build</strong> — We implement in priority order and show before/after proof.</li>
+              <li><strong>4. Measure</strong> — Rankings, calls and AI mentions tracked; you see what changed. No lock-in, no calls required — everything by email or WhatsApp.</li>
+            </ol>
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Built for local service businesses</h2>
+            <p class="text-sm">Dentists, HVAC and plumbing companies, clinics, salons, restaurants and other local services — in Bangladesh and abroad. If your customers search before they call, visibility is your cheapest salesperson.</p>
+            <img src="/hero-avatar.webp" alt="Shagar Ahmed, founder of CryptoWebBuild, reviewing a local SEO audit" loading="lazy" />
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Who is behind CryptoWebBuild?</h2>
+            <p class="text-sm">CryptoWebBuild is led by Shagar Ahmed, founder and lead engineer. We build our own tools in public — the audit engine, AI visibility checker and 50+ free utilities — and use the same systems on client sites. Honest limits: we do not guarantee rankings or AI recommendations, because nobody controls Google or ChatGPT. What we guarantee is evidence, clear prices, and work you can verify.</p>
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Frequently asked questions</h2>
+            <h3 class="font-bold">How much does it cost?</h3>
+            <p class="text-sm">The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.</p>
+            <h3 class="font-bold">Do I need a call?</h3>
+            <p class="text-sm">No. Everything runs by email or WhatsApp, with written evidence at each step.</p>
+            <h3 class="font-bold">Can you guarantee first place on Google or ChatGPT?</h3>
+            <p class="text-sm">No — and be careful with anyone who does. We fix the proven blockers and measure the change.</p>
+            <h3 class="font-bold">My website already exists. Can you fix it instead of rebuilding?</h3>
+            <p class="text-sm">Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.</p>
+            <h3 class="font-bold">How fast will I see results?</h3>
+            <p class="text-sm">Technical fixes can show in days; rankings and AI mentions typically move over weeks. We report what changed, honestly.</p>
+            <h3 class="font-bold">Which businesses do you work with?</h3>
+            <p class="text-sm">Local service businesses — dental, HVAC, plumbing, clinics and similar — in Bangladesh and internationally.</p>
+          </div>
+          <div class="space-y-3">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">See what your website is losing</h2>
+            <p class="text-sm">Run the free audit, or send your website on WhatsApp and we will reply with the top issues we find. <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a> · WhatsApp +880 1618-138820</p>
+            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free website audit</a> · <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp us</a></p>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Core Engineering Tracks</h2>
+            <ul class="flex flex-wrap gap-4 text-sm">
+              ${SERVICE_LINKS.map((s) => `<li><a href="${s.href}" class="text-indigo-600 dark:text-indigo-400 hover:underline">${escapeHtml(s.label)}</a></li>`).join('\n              ')}
+            </ul>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Featured Case Studies</h2>
+            <ul class="flex flex-wrap gap-4 text-sm">
+              ${CASE_STUDY_LINKS.map((c) => `<li><a href="${c.href}" class="hover:underline">${escapeHtml(c.label)}</a></li>`).join('\n              ')}
+            </ul>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Latest Engineering Guides</h2>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+              ${recentPosts.map((p) => `<li><a href="/blog/${escapeHtml(p.slug)}" class="hover:underline">${escapeHtml(p.title)}</a></li>`).join('\n              ')}
+            </ul>
+          </div>
+        </section>`;
+    } else if (route === '/services') {
       const recentPosts = blogPosts.slice(0, 6);
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-6">
@@ -631,7 +712,7 @@ const crawlableShell = `
             </p>
             ${articleBlocksHtml}
             <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap gap-4 text-xs">
-              <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a>
+              <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a>
               <span>·</span>
               <a href="/services/geo-ai-search-visibility" class="font-bold underline">$149 GEO Diagnostic — by email, no call</a>
               <span>·</span>
@@ -781,7 +862,7 @@ const crawlableShell = `
           image: `${BASE_URL}/hero-avatar.webp`,
           founder: { '@id': personId },
           email: 'hello@cryptowebbuild.com',
-          telephone: '+8801999520514',
+          telephone: '+8801618138820',
           priceRange: '$$$',
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [
@@ -896,6 +977,24 @@ const crawlableShell = `
       }
 
       const graph = [...baseEntities, pageEntity];
+      if (route === '/') {
+        graph.push({
+          '@type': 'FAQPage',
+          '@id': `${canonicalUrl}#faq`,
+          mainEntity: [
+            ['How much does CryptoWebBuild cost?', 'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis.'],
+            ['Do I need a call?', 'No. Everything runs by email or WhatsApp, with written evidence at each step.'],
+            ['Can you guarantee first place on Google or ChatGPT?', 'No. We fix the proven blockers and measure the change honestly.'],
+            ['Can you fix my existing website instead of rebuilding?', 'Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.'],
+            ['How fast will I see results?', 'Technical fixes can show in days; rankings and AI mentions typically move over weeks. We report what changed, honestly.'],
+            ['Which businesses do you work with?', 'Local service businesses such as dental, HVAC, plumbing and clinics, in Bangladesh and internationally.'],
+          ].map(([name, text]) => ({
+            '@type': 'Question',
+            name,
+            acceptedAnswer: { '@type': 'Answer', text },
+          })),
+        });
+      }
       if (route !== '/') {
         const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` }];
         if (isBlogPost) {

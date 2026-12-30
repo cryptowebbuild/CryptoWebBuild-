@@ -72,6 +72,14 @@ const Home: React.FC = () => {
         ]}
         canonical="/"
         schemaType="Organization"
+        faq={[
+          { question: 'How much does CryptoWebBuild cost?', answer: 'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis.' },
+          { question: 'Do I need a call?', answer: 'No. Everything runs by email or WhatsApp, with written evidence at each step.' },
+          { question: 'Can you guarantee first place on Google or ChatGPT?', answer: 'No. We fix the proven blockers and measure the change honestly.' },
+          { question: 'Can you fix my existing website instead of rebuilding?', answer: 'Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.' },
+          { question: 'How fast will I see results?', answer: 'Technical fixes can show in days; rankings and AI mentions typically move over weeks. We report what changed, honestly.' },
+          { question: 'Which businesses do you work with?', answer: 'Local service businesses such as dental, HVAC, plumbing and clinics, in Bangladesh and internationally.' },
+        ]}
       />
 
       {/* STAGE 1: HERO — $100M AGENCY STATUS & FLAGSHIP INTERACTIVE SHOWCASE */}
@@ -131,7 +139,7 @@ const Home: React.FC = () => {
             {/* Subtle WhatsApp & Availability Status */}
             <div className="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01999-520514</strong> · Available for December 2026</span>
+              <span>Direct WhatsApp: <strong className="text-slate-800 dark:text-slate-200">01618-138820</strong> · Available for December 2026</span>
             </div>
 
             {/* 4 Crisp Key Proof Metrics */}
@@ -791,6 +799,242 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      {/* STAGE 6.5: SEO / AI VISIBILITY CONTENT — problem, services, tools, process, FAQ */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 cv-auto space-y-10">
+        <div className="max-w-3xl space-y-4">
+          <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            Your customers ask Google and AI first
+          </h2>
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+            CryptoWebBuild helps local service businesses get found on Google and in AI answers
+            like ChatGPT and Gemini — with SEO that brings clients, fast websites, and fixes for
+            the errors quietly costing you calls. When a pipe bursts or a tooth hurts, people no
+            longer flip through directories. They search Google, check the map, and increasingly
+            ask ChatGPT or Gemini who to call. If your website is slow, thin, or invisible to AI
+            crawlers, that customer calls your competitor — not because your work is worse, but
+            because you were not in the answer. Most local business websites lose clients silently:
+            missing service pages, wrong hours, no reviews strategy, technical errors nobody told
+            the owner about. We find those leaks, show you the evidence, and fix them in order of
+            impact.
+          </p>
+          <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            By email or WhatsApp. No sales calls. No ranking guarantees — clear evidence, clear
+            prices.
+          </p>
+        </div>
+
+        <div className="space-y-6">
+          <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            Three services, one goal — more clients
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-3">
+              <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                SEO that brings clients
+              </h3>
+              <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
+                Local SEO and Google visibility: service pages that match what customers search,
+                Google Business Profile consistency, reviews and local signals, technical fixes.
+                We sell visibility and calls, not reports.
+              </p>
+              <Link to="/services" className="text-sm font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+                Explore services
+              </Link>
+            </div>
+            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-3">
+              <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                AI visibility (GEO)
+              </h3>
+              <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
+                We check whether ChatGPT, Gemini and Perplexity can find and recommend your
+                business, then fix the blockers: crawler access, llms.txt, structured data, and
+                answer-ready content. Start with the $149 AI Visibility Diagnostic, credited
+                toward implementation.
+              </p>
+              <Link to="/services/geo-ai-search-visibility" className="text-sm font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+                AI search visibility service
+              </Link>
+            </div>
+            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-3">
+              <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
+                Websites &amp; fixes
+              </h3>
+              <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
+                Fast, mobile-first websites for local businesses, and repair of existing sites:
+                speed, broken pages, wrong information, contact forms that lose leads.
+              </p>
+              <Link to="/contact" className="text-sm font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
+                Talk about your website
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+              Check your site free, in one minute
+            </h2>
+            <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+              We built free tools so you can see the problems yourself before paying anyone: the
+              Free Website Audit Tool (29 real checks on your homepage — SEO, technical health and
+              AI visibility), the AI Visibility Checker (20 buyer questions to test in ChatGPT and
+              Gemini), and 50+ free tools on tools.cryptowebbuild.com. No signup. The same checks
+              we run for clients.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="https://tools.cryptowebbuild.com/website-audit-checker/"
+                className="inline-flex items-center gap-2 px-6 py-3 neon-button text-white font-semibold rounded-xl text-sm"
+              >
+                Run the free website audit
+              </a>
+              <Link
+                to="/tools/ai-visibility-checker"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl text-sm"
+              >
+                Free AI Visibility Checker
+              </Link>
+            </div>
+          </div>
+          <img
+            src="/og-default.png"
+            alt="Free website audit tool report showing SEO and AI visibility scores for a local business website"
+            loading="lazy"
+            className="w-full rounded-3xl border border-slate-200 dark:border-white/10"
+          />
+        </div>
+
+        <div className="space-y-6">
+          <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            Simple process, everything in writing
+          </h2>
+          <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 list-none">
+            {[
+              ['1. Free check', 'Run the audit tool or message us your website on WhatsApp.'],
+              [
+                '2. Written diagnosis',
+                'You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited if you continue.',
+              ],
+              ['3. Fix & build', 'We implement in priority order and show before/after proof.'],
+              [
+                '4. Measure',
+                'Rankings, calls and AI mentions tracked; you see what changed. No lock-in, no calls required — everything by email or WhatsApp.',
+              ],
+            ].map(([title, body]) => (
+              <li
+                key={title}
+                className="p-6 rounded-3xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-2"
+              >
+                <h3 className="font-display text-base font-bold text-slate-900 dark:text-white">{title}</h3>
+                <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <img
+            src="/hero-avatar.webp"
+            alt="Shagar Ahmed, founder of CryptoWebBuild, reviewing a local SEO audit"
+            loading="lazy"
+            className="w-full max-w-md rounded-3xl border border-slate-200 dark:border-white/10"
+          />
+          <div className="space-y-6">
+            <div className="space-y-3">
+              <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+                Built for local service businesses
+              </h2>
+              <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+                Dentists, HVAC and plumbing companies, clinics, salons, restaurants and other local
+                services — in Bangladesh and abroad. If your customers search before they call,
+                visibility is your cheapest salesperson.
+              </p>
+            </div>
+            <div className="space-y-3">
+              <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+                Who is behind CryptoWebBuild?
+              </h2>
+              <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+                CryptoWebBuild is led by Shagar Ahmed, founder and lead engineer. We build our own
+                tools in public — the audit engine, AI visibility checker and 50+ free utilities —
+                and use the same systems on client sites. Honest limits: we do not guarantee
+                rankings or AI recommendations, because nobody controls Google or ChatGPT. What we
+                guarantee is evidence, clear prices, and work you can verify.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-6">
+          <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            Frequently asked questions
+          </h2>
+          <div className="space-y-4">
+            {[
+              [
+                'How much does it cost?',
+                'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.',
+              ],
+              [
+                'Do I need a call?',
+                'No. Everything runs by email or WhatsApp, with written evidence at each step.',
+              ],
+              [
+                'Can you guarantee first place on Google or ChatGPT?',
+                'No — and be careful with anyone who does. We fix the proven blockers and measure the change.',
+              ],
+              [
+                'My website already exists. Can you fix it instead of rebuilding?',
+                'Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.',
+              ],
+              [
+                'How fast will I see results?',
+                'Technical fixes can show in days; rankings and AI mentions typically move over weeks. We report what changed, honestly.',
+              ],
+              [
+                'Which businesses do you work with?',
+                'Local service businesses — dental, HVAC, plumbing, clinics and similar — in Bangladesh and internationally.',
+              ],
+            ].map(([q, a]) => (
+              <div
+                key={q}
+                className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#11131A] border border-slate-200/80 dark:border-white/[0.06] space-y-2"
+              >
+                <h3 className="font-display text-base font-bold text-slate-900 dark:text-white">{q}</h3>
+                <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">{a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="rounded-3xl glass-panel p-6 sm:p-10 text-center space-y-4">
+          <h2 className="font-display text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            See what your website is losing
+          </h2>
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+            Run the free audit, or send your website on WhatsApp and we will reply with the top
+            issues we find. hello@cryptowebbuild.com · WhatsApp +880 1618-138820
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://tools.cryptowebbuild.com/website-audit-checker/"
+              className="inline-flex items-center gap-2 px-7 py-3.5 neon-button text-white font-semibold rounded-xl text-sm"
+            >
+              Run the free website audit
+            </a>
+            <a
+              href="https://wa.me/8801618138820"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
+            >
+              WhatsApp us
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* STAGE 7: FINAL 50/50 GUARANTEE CALL-TO-ACTION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 pb-8 cv-auto">
         <div className="rounded-3xl glass-panel p-6 sm:p-12 text-center space-y-6">
@@ -828,13 +1072,13 @@ const Home: React.FC = () => {
             </Link>
 
             <a
-              href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
+              href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20claim%20my%2048-Hour%20Prototype%20with%20the%2050/50%20Guarantee!"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-sm sm:text-base font-semibold rounded-xl hover:border-indigo-500/40 transition-colors whitespace-nowrap tabular-nums"
             >
               <MessageSquare className="w-4 h-4 text-emerald-500" />
-              <span>WhatsApp: 01999-520514</span>
+              <span>WhatsApp: 01618-138820</span>
             </a>
           </div>
         </div>

@@ -102,7 +102,7 @@ const SEO: React.FC<SEOProps> = ({
         "https://medium.com/@cryptowebbuild",
         "https://clutch.co/profile/cryptowebbuild",
         "https://www.fiverr.com/shagar_ahmed",
-        "https://wa.me/8801999520514"
+        "https://wa.me/8801618138820"
       ]
     };
 
@@ -125,7 +125,7 @@ const SEO: React.FC<SEOProps> = ({
               "url": `${siteUrl}/hero-avatar.webp`
             },
             "priceRange": "$$-$$$",
-            "telephone": "+8801999520514",
+            "telephone": "+8801618138820",
             "email": "hello@cryptowebbuild.com",
             "address": {
               "@type": "PostalAddress",
@@ -158,13 +158,13 @@ const SEO: React.FC<SEOProps> = ({
               "https://www.youtube.com/@cryptowebbuildYT",
               "https://medium.com/@cryptowebbuild",
               "https://clutch.co/profile/cryptowebbuild",
-              "https://wa.me/8801999520514"
+              "https://wa.me/8801618138820"
             ],
             "contactPoint": [
               {
                 "@type": "ContactPoint",
                 "contactType": "sales",
-                "telephone": "+8801999520514",
+                "telephone": "+8801618138820",
                 "email": "hello@cryptowebbuild.com",
                 "availableLanguage": ["English", "Bengali"]
               }
