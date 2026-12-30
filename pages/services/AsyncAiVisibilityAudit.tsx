@@ -19,7 +19,7 @@ const faq = [
   {
     question: 'How much does it cost for a plumbing company?',
     answer:
-      'The audit is $149, so it is a no-call AI visibility audit under $150 for plumbers, HVAC companies and other US home service businesses. The $149 is credited toward implementation if you proceed within 14 days. Implementation is $599 for one location, and monitoring retests are $149 per month.',
+      'The audit is $149, so it is a no-call AI visibility audit under $150 for plumbers, HVAC companies and other US home service businesses. The $149 is credited toward the $599 implementation if you proceed within 14 days. Implementation is $599 for one location, and monitoring retests are $149 per month.',
   },
   {
     question: 'Which home service businesses is this for?',
@@ -54,7 +54,7 @@ const schema = {
       description:
         'Written, asynchronous AI search visibility audit for US home service businesses: 20 buyer prompts logged, competitor mention and citation log, website, Google Business Profile and schema audit, prioritized fix list. $149 by email, no call needed. No guarantee of citations, rankings, traffic or revenue.',
       url: 'https://cryptowebbuild.com/services/async-ai-search-visibility-audit',
-      serviceType: 'GEO audit for plumbing companies and AI visibility audit for HVAC',
+      serviceType: 'Async AI search visibility audit for US home service businesses',
       provider: {
         '@type': 'Organization',
         name: 'CryptoWebBuild',
@@ -83,7 +83,7 @@ const schema = {
         price: '149',
         priceCurrency: 'USD',
         description:
-          '20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fix list, delivered by email with no call. Credited toward implementation within 14 days.',
+          '20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fix list, delivered by email with no call. Credited toward the $599 implementation within 14 days.',
         itemOffered: { '@type': 'Service', name: 'Async AI Search Visibility Audit' },
       },
     },
@@ -195,7 +195,7 @@ const AsyncAiVisibilityAudit: React.FC = () => {
             <li>Email your business name, website, city or service area and main services.</li>
             <li>We test the 20 buyer prompts, log competitor mentions and citations, and audit your website, Google Business Profile and schema.</li>
             <li>You receive the written report and prioritized fix list by email, and ask follow-up questions in writing.</li>
-            <li>Apply the fixes yourself, hand them to your developer, or have us implement them — the $149 is credited within 14 days.</li>
+            <li>Apply the fixes yourself, hand them to your developer, or have us implement them — the $149 is credited toward the $599 implementation within 14 days.</li>
           </ol>
           <p className="mt-6 text-gray-600 dark:text-gray-300 leading-relaxed">
             A note on Bing: some AI answers draw on web indexes that include Bing, so the audit
@@ -234,9 +234,9 @@ const AsyncAiVisibilityAudit: React.FC = () => {
             {faq.map((item) => (
               <details key={item.question} className="group rounded-xl border border-gray-200 dark:border-white/10 px-5 py-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4">
-                  <span role="heading" aria-level={3} className="font-semibold text-gray-900 dark:text-white">
+                  <h3 className="font-semibold text-gray-900 dark:text-white">
                     {item.question}
-                  </span>
+                  </h3>
                   <span aria-hidden="true" className="text-cyan-500 text-lg leading-none transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-gray-600 dark:text-gray-300 leading-relaxed">{item.answer}</p>

@@ -45,8 +45,8 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
   return (
     <article className="max-w-4xl mx-auto px-6 py-8 md:py-12">
       <SEO
-        title="Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions"
-        description="Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history, rank #1 on Google, and double checkout velocity."
+        title="Migrating from WooCommerce to Headless Next.js 15: A Step-by-Step Speed Guide"
+        description="Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history and URLs while making checkout faster."
         keywords={["WooCommerce to Next.js Migration","Headless WordPress Next.js 15","E-Commerce Speed Optimization 2026","ShopFast Case Study CryptoWebBuild","Shagar Ahmed Full Stack Architect"]}
         canonical="/blog/woocommerce-to-headless-nextjs-migration-guide"
         type="article"
@@ -83,11 +83,11 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
         </div>
 
         <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-          Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions
+          Migrating from WooCommerce to Headless Next.js 15: A Step-by-Step Speed Guide
         </h1>
 
         <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-          Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history, rank #1 on Google, and double checkout velocity.
+          Step-by-step technical teardown of migrating a sluggish WordPress/WooCommerce store to a headless Next.js edge storefront. Preserve order history and URLs while making checkout faster.
         </p>
 
         {/* Lead Engineer Metadata */}
@@ -110,14 +110,14 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
           src="/blog/covers/woocommerce-to-headless-nextjs-migration-guide.webp"
-          alt="Migrating from WooCommerce to Headless Next.js 15: How We Cut TTFB from 3.2s to 0.28s and Gained +38% Conversions"
+          alt="Migrating from WooCommerce to Headless Next.js 15: A Step-by-Step Speed Guide"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-6">
           <div className="text-white text-xs font-mono font-medium flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-emerald-400" />
-            <span>Targeting 100/100 Core Web Vitals &amp; Sub-Second Checkout Velocity</span>
+            <span>Targeting strong Core Web Vitals and a fast checkout</span>
           </div>
         </div>
       </div>
@@ -263,7 +263,7 @@ const WoocommerceToHeadlessNextjsMigrationGuide: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20woocommerce-to-headless-nextjs-migration-guide%20and%20want%20to%20discuss%20my%20project!"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2"

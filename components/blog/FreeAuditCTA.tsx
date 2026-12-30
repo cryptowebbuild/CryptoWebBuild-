@@ -7,10 +7,12 @@ const FreeAuditCTA: React.FC = () => {
   const [url, setUrl] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    setError(null);
     const form = e.currentTarget;
     const formData = new FormData(form);
     formData.append('access_key', '3e10ed03-3f9f-406f-b087-1871c9dec81a');
@@ -22,15 +24,18 @@ const FreeAuditCTA: React.FC = () => {
       const json = await res.json();
       if (json.success) {
         setSubmitted(true);
+      } else {
+        setError('Your request could not be sent. Please try again, or message us on WhatsApp (01999-520514) or email hello@cryptowebbuild.com.');
       }
     } catch (err) {
       console.error(err);
+      setError('Network error — your request was not sent. Please try again, or message us on WhatsApp (01999-520514) or email hello@cryptowebbuild.com.');
     } finally {
       setSubmitting(false);
     }
   };
 
-  const whatsappAuditUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
+  const whatsappAuditUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
     `Hi Sagor, I'd like a Free Technical Audit from CryptoWebBuild.\n• Name: ${name || 'Founder'}\n• Email: ${email || 'N/A'}\n• Website URL: ${url || 'New Project'}`
   )}`;
 
@@ -49,6 +54,12 @@ const FreeAuditCTA: React.FC = () => {
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="flex flex-col gap-4 text-left">
+          <input type="checkbox" name="botcheck" className="hidden" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
+          {error && (
+            <div role="alert" className="p-4 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 text-sm font-semibold">
+              {error}
+            </div>
+          )}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label htmlFor="audit-name" className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">
@@ -115,7 +126,7 @@ const FreeAuditCTA: React.FC = () => {
               href={whatsappAuditUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full bg-[#25D366] text-white font-bold py-4 rounded-xl hover:scale-[1.02] transition-transform shadow-lg flex items-center justify-center gap-2"
+              className="w-full bg-[#0B6E4F] text-white font-bold py-4 rounded-xl hover:scale-[1.02] transition-transform shadow-lg flex items-center justify-center gap-2"
             >
               <MessageSquare className="w-4 h-4" />
               <span>1-Click WhatsApp Audit</span>

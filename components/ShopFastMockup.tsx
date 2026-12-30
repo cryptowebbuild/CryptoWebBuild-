@@ -37,7 +37,7 @@ const ShopFastMockup: React.FC<ShopFastMockupProps> = ({ className = '' }) => {
             {/* Floating details */}
             <div className="absolute -bottom-6 -right-6 bg-white dark:bg-[#020617] p-4 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center tabular-nums">
                 <span className="text-xs font-bold text-gray-400 uppercase">Speed Score</span>
-                <span className="text-2xl font-black text-green-500">100/100</span>
+                <span className="text-2xl font-black text-green-500">Fast</span>
             </div>
         </div>
 

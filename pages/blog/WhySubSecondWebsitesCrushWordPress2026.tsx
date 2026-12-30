@@ -10,7 +10,7 @@ import AIPrototypeCTA from '../../components/blog/AIPrototypeCTA';
 const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
   const takeaways = [
     'The 1-Second Conversion Law: Every 100ms delay in page load time cuts mobile conversion rates by 7%. In 2026, 4-second loading WordPress sites bleed more than half of their paid ad traffic.',
-    'Headless Next.js 15 Edge Advantage: Serving pre-rendered static HTML via global Edge CDNs guarantees sub-0.8s Largest Contentful Paint (LCP) and 100/100 Core Web Vitals.',
+    'Headless Next.js 15 Edge Advantage: Serving pre-rendered static HTML via global Edge CDNs guarantees sub-0.8s Largest Contentful Paint (LCP) and strong Core Web Vitals.',
     'Eliminating the "Inbox for Price" & Multi-Step Cart Trap: 1-Click checkout forms with instant bKash, Nagad, Stripe, and courier API sync generate an average 2.4x revenue lift on identical ad spend.',
     'Zero Recurring Plugin Tax: Replacing 35 vulnerable WordPress plugins with a clean Next.js + Python/Django backend eliminates security CVEs, database bloat, and $200+/month in maintenance fees.',
   ];
@@ -29,7 +29,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
     {
       question: 'Can you migrate an existing WordPress or Shopify store to Next.js without losing SEO?',
       answer:
-        'Yes. We preserve 100% of your existing URL permalinks, meta tags, and structured Schema.org JSON-LD data. Because the site becomes 5x faster and achieves 100/100 Google PageSpeed, organic search rankings and Core Web Vitals scores typically jump significantly within 14 to 30 days.',
+        'Yes. We preserve 100% of your existing URL permalinks, meta tags, and structured Schema.org JSON-LD data. Because the site becomes 5x faster and achieves strong Google PageSpeed scores, organic search rankings and Core Web Vitals scores typically jump significantly within 14 to 30 days.',
     },
   ];
 
@@ -45,7 +45,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
         'Headless E-Commerce 2026',
         'Next.js vs WordPress',
         '1-Click Checkout Conversion',
-        'Core Web Vitals 100/100',
+        'Core Web Vitals optimization',
         'Shagar Ahmed CryptoWebBuild',
       ]}
       canonical="/blog/why-sub-second-websites-crush-wordpress-ecommerce-2026"
@@ -107,7 +107,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
       </div>
 
       <p>
-        Notice that Brand B did not spend a single penny more on advertising. By engineering a sub-second edge architecture, they captured the 39% of buyers that Brand A lost to page load friction, and doubled their checkout completion rate.
+        In this illustration, the faster store simply stops losing mobile buyers to page-load friction before checkout even starts.
       </p>
 
       <ProTip
@@ -163,7 +163,7 @@ const WhySubSecondWebsitesCrushWordPress2026: React.FC = () => {
       </p>
       <ol>
         <li>
-          <strong>Headless Next.js 15 Migration:</strong> Clean, semantic React components deployed to global Edge CDNs for 100/100 Core Web Vitals.
+          <strong>Headless Next.js 15 Migration:</strong> Clean, semantic React components deployed to global Edge CDNs for strong Core Web Vitals.
         </li>
         <li>
           <strong>1-Click Direct Checkout &amp; Courier Sync:</strong> Frictionless order forms with automated payment verification and courier parcel creation.

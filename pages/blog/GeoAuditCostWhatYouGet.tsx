@@ -11,7 +11,7 @@ const GeoAuditCostWhatYouGet: React.FC = () => {
   const takeaways = [
     'A GEO audit measures what AI assistants actually say about your business: which buyer questions name you, which name competitors, and which facts about you are wrong.',
     'A real audit has four parts — a buyer-prompt test log, a competitor citation log, a website/Google Business Profile/schema check, and a prioritized fix list. Anything less is a screenshot, not an audit.',
-    'Our written GEO diagnostic is $149, credited toward implementation. Prices elsewhere vary widely, so judge by deliverables and evidence, not by the label.',
+    'Our written GEO diagnostic is $149, credited toward the $599 implementation. Prices elsewhere vary widely, so judge by deliverables and evidence, not by the label.',
     'Nobody can guarantee AI citations or rankings. An audit that promises them is the clearest red flag in this market.',
     'You can run a useful first check yourself in an afternoon. Pay for an audit when you want the test documented, the competitors logged, and the fixes ranked by someone who will also implement them.',
   ];
@@ -25,7 +25,7 @@ const GeoAuditCostWhatYouGet: React.FC = () => {
     {
       question: 'How much does a GEO audit cost?',
       answer:
-        'Our written diagnostic is $149 for one location, credited toward implementation within 14 days. Across the market you will see everything from free automated scans to agency retainers; the honest comparison is deliverables — prompt log, competitor log, evidence, ranked fixes — not the headline price.',
+        'Our written diagnostic is $149 for one location, credited toward the $599 implementation within 14 days. Across the market you will see everything from free automated scans to agency retainers; the honest comparison is deliverables — prompt log, competitor log, evidence, ranked fixes — not the headline price.',
     },
     {
       question: 'What do I receive at the end of the audit?',
@@ -329,8 +329,7 @@ const GeoAuditCostWhatYouGet: React.FC = () => {
           GEO / AI search visibility diagnostic
         </Link>{' '}
         runs 20 buyer prompts for your city, logs which competitors get named and cited, audits your website,
-        Google Business Profile and schema, and returns a prioritized fix list — $149, credited toward
-        implementation within 14 days, everything by email, no call needed. Honest limit, stated plainly: we
+        Google Business Profile and schema, and returns a prioritized fix list — $149, credited toward the $599 implementation within 14 days, everything by email, no call needed. Honest limit, stated plainly: we
         document and fix; we do not guarantee citations, rankings or revenue, because nobody honestly can.
       </p>
 

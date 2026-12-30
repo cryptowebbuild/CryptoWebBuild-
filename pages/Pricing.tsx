@@ -79,7 +79,7 @@ const Pricing: React.FC = () => {
               ['Next.js storefront / web app', '$450', 'BDT 54,000'],
               ['1-click checkout (Stripe, bKash, Nagad, COD)', '$250', 'BDT 30,000'],
               ['Python / Django REST API & PostgreSQL', '$400', 'BDT 48,000'],
-              ['Technical SEO & AI Search (GEO)', '$200', 'BDT 24,000'],
+              ['Technical SEO & AI Search (GEO) diagnostic', '$149', 'BDT 18,000'],
               ['WhatsApp & web order automation', '$300', 'BDT 36,000'],
               ['Single landing page with contact form', '$350–550', 'BDT 42,000–66,000'],
             ].map(([name, usd, bdt]) => (
@@ -111,7 +111,7 @@ const Pricing: React.FC = () => {
         </p>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-6">
           {[
-            { name: 'GEO Diagnostic', price: '$149', note: 'Credited toward implementation within 14 days' },
+            { name: 'GEO Diagnostic', price: '$149', note: 'Credited toward the $599 implementation within 14 days' },
             { name: 'GEO Implementation', price: '$599', note: 'One location, up to 10 priority pages' },
             { name: 'GEO Deep + Monitoring Start', price: '$999', note: 'Up to 40 prompts, up to 20 pages' },
             { name: 'GEO Monitoring', price: '$149/month', note: 'Monthly retest, cancel anytime' },

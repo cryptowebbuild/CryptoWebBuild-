@@ -128,7 +128,7 @@ const WebsiteCostBangladesh2026: React.FC = () => {
 
       <p>
         Those numbers are not estimates. They are the module prices on this site, added up. A storefront is $450, a
-        1-click checkout is $250, a Django backend is $400, technical SEO is $200 and order automation is $300.
+        1-click checkout is $250, a Django backend is $400, technical SEO diagnostic is $149 and order automation is $300.
         You can add or remove modules and watch the total change on the scope builder at the bottom of the{' '}
         <Link to="/pricing" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">pricing page</Link>.
       </p>

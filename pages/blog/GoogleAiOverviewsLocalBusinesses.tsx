@@ -287,7 +287,7 @@ const GoogleAiOverviewsLocalBusinesses: React.FC = () => {
         </Link>{' '}
         runs 20 buyer prompts across AI surfaces including Google, logs which competitors get named and cited,
         audits your website, Google Business Profile and schema, and returns a prioritized fix list — $149,
-        credited toward implementation, everything by email, no call needed. See the format first in our{' '}
+        credited toward the $599 implementation, everything by email, no call needed. See the format first in our{' '}
         <Link to="/geo-sample-report" className={linkClass}>
           labelled sample GEO report
         </Link>{' '}

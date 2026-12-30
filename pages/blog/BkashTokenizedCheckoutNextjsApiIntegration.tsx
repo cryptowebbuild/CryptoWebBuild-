@@ -45,7 +45,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
   return (
     <article className="max-w-4xl mx-auto px-6 py-8 md:py-12">
       <SEO
-        title="bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates"
+        title="bKash Tokenized Checkout API in Next.js 15: Building 1-Click Payments"
         description="Complete guide to implementing official bKash Tokenized Checkout API inside Next.js 15 App Router. Save cards, enable 1-click repeat orders, and eliminate checkout drop-offs."
         keywords={["bKash Tokenized Checkout Next.js","Next.js 15 bKash Payment Gateway","1-Click Payment Bangladesh E-Commerce","bKash API Server Actions Route Handler","CryptoWebBuild Shagar Ahmed"]}
         canonical="/blog/bkash-tokenized-checkout-nextjs-api-integration"
@@ -83,7 +83,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
         </div>
 
         <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-          bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates
+          bKash Tokenized Checkout API in Next.js 15: Building 1-Click Payments
         </h1>
 
         <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -110,14 +110,14 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
       <div className="relative rounded-3xl overflow-hidden mb-12 border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900">
         <img
           src="/blog/covers/bkash-tokenized-checkout-nextjs-api-integration.webp"
-          alt="bKash Tokenized Checkout API in Next.js 15: How to Build 1-Click Payments That Triple Conversion Rates"
+          alt="bKash Tokenized Checkout API in Next.js 15: Building 1-Click Payments"
           className="w-full h-72 sm:h-96 object-cover opacity-90 hover:scale-102 transition-transform duration-500"
           loading="eager"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-6">
           <div className="text-white text-xs font-mono font-medium flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-emerald-400" />
-            <span>Targeting 100/100 Core Web Vitals &amp; Sub-Second Checkout Velocity</span>
+            <span>Targeting strong Core Web Vitals and a fast checkout</span>
           </div>
         </div>
       </div>
@@ -263,7 +263,7 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20bkash-tokenized-checkout-nextjs-api-integration%20and%20want%20to%20discuss%20my%20project!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20bkash-tokenized-checkout-nextjs-api-integration%20and%20want%20to%20discuss%20my%20project!"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2"

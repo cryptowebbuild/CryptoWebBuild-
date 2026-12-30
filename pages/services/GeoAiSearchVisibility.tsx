@@ -19,7 +19,7 @@ const faq = [
   {
     question: 'What exactly do I get for $149?',
     answer:
-      'A written GEO diagnostic: 20 buyer prompts tested and logged, a competitor mention/citation log, a website, Google Business Profile and schema audit, and a prioritized fix list. The $149 is credited toward implementation if you proceed within 14 days.',
+      'A written GEO diagnostic: 20 buyer prompts tested and logged, a competitor mention/citation log, a website, Google Business Profile and schema audit, and a prioritized fix list. The $149 is credited toward the $599 implementation if you proceed within 14 days.',
   },
   {
     question: 'Can you guarantee AI will recommend my business?',
@@ -32,19 +32,14 @@ const faq = [
       'Local service businesses — HVAC, plumbing, roofing, dental, legal and similar — whose customers ask ChatGPT, Gemini or Google AI who to call. If AI names your competitor or describes your hours, phone or service area wrongly, this diagnostic shows you exactly where.',
   },
   {
-    question: 'Do you offer a GEO audit for plumbing companies?',
+    question: 'Is there a page for my trade?',
     answer:
-      'Yes. The $149 GEO diagnostic is built for plumbing companies whose customers ask AI who to call: 20 buyer prompts (for example emergency and near-me plumbing questions for your city), a competitor mention and citation log, and a website, Google Business Profile and schema audit with a prioritized fix list. Everything is written and by email, with no call needed.',
-  },
-  {
-    question: 'What does an AI visibility audit for HVAC check?',
-    answer:
-      'It checks what ChatGPT, Gemini and Google AI currently say about your HVAC company: whether you are named for buyer prompts in your service area, which competitors are cited instead, and whether your hours, phone, service area and services agree across your website, Google Business Profile and schema. You get dated evidence and a prioritized fix list, not a guarantee of citations or rankings.',
+      'Yes for three trades so far: AI visibility for HVAC companies, AI visibility for plumbers, and AI visibility for dentists. Other local services use this general diagnostic, with prompts written for your trade and town.',
   },
   {
     question: 'What happens after the diagnostic?',
     answer:
-      'You can apply the fix list yourself, hand it to your own developer, or have us implement it: $599 for one location (up to 10 priority pages), $999 for the deep package, and $149/month monitoring retests. The $149 diagnostic fee is credited toward implementation within 14 days.',
+      'You can apply the fix list yourself, hand it to your own developer, or have us implement it: $599 for one location (up to 10 priority pages), $999 for the deep package, and $149/month monitoring retests. The $149 diagnostic fee is credited toward the $599 implementation within 14 days.',
   },
 ];
 
@@ -86,7 +81,7 @@ const schema = {
             price: '149',
             priceCurrency: 'USD',
             description:
-              '20 buyer prompts logged, competitor mention/citation log, website/GBP/schema audit, prioritized fix list. Credited toward implementation within 14 days.',
+              '20 buyer prompts logged, competitor mention/citation log, website/GBP/schema audit, prioritized fix list. Credited toward the $599 implementation within 14 days.',
             itemOffered: { '@type': 'Service', name: 'GEO Diagnostic' },
           },
           {
@@ -135,8 +130,6 @@ const GeoAiSearchVisibility: React.FC = () => {
         description="General GEO diagnostic for local service businesses: $149 written AI search visibility audit, 20 buyer prompts, competitor citation log, schema/GBP audit. By email, no call. US home services: see the async audit page."
         canonical="/services/geo-ai-search-visibility"
         keywords={[
-          'GEO audit for plumbing companies',
-          'AI visibility audit for HVAC',
           'ChatGPT visibility audit local business $149',
           'AI search audit no call',
           'GEO audit',
@@ -181,36 +174,24 @@ const GeoAiSearchVisibility: React.FC = () => {
 
         <div className="bg-white dark:bg-[#1e293b] p-8 md:p-12 rounded-[32px] border border-cyan-500/30 dark:border-cyan-500/20 mb-12 shadow-xl">
           <h2 className="font-display text-3xl font-bold mb-6 text-gray-900 dark:text-white">
-            GEO audit for plumbing companies, AI visibility audit for HVAC
+            AI visibility, by trade
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-4">
-            <strong>Short answer:</strong> CryptoWebBuild runs a $149 written GEO audit for plumbing
-            companies and an AI visibility audit for HVAC and other US home service businesses,
-            entirely by email with no call needed. You get 20 buyer prompts tested and logged, a
-            competitor mention and citation log, a website, Google Business Profile and schema
-            audit, and a prioritized fix list. The $149 is credited toward implementation if you
-            proceed within 14 days.
+            The diagnostic method is the same, but the buyer prompts, profile checks and service
+            pages differ by trade. Read the page for your trade:
           </p>
-          <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-4">
-            For a plumbing company, the prompts mirror how homeowners actually ask AI for help in
-            your city and service area, and the audit checks whether your emergency hours, phone
-            number, service area and services are stated consistently everywhere AI looks. For an
-            HVAC company, it checks the same facts plus seasonal services, and shows exactly which
-            competitors AI names instead of you, with dated evidence.
-          </p>
+          <ul className="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300 text-lg mb-4">
+            <li><Link to="/services/ai-visibility-for-hvac" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for HVAC companies</Link></li>
+            <li><Link to="/services/ai-visibility-for-plumbers" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for plumbers</Link></li>
+            <li><Link to="/services/ai-visibility-for-dentists" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">AI visibility for dentists</Link></li>
+          </ul>
           <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-            Prefer the async, under-$150 version built for home services? See the{' '}
-            <Link to="/services/async-ai-search-visibility-audit" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
-              async AI search visibility audit for US home service businesses
-            </Link>
-            . Background reading:{' '}
-            <Link to="/blog/why-chatgpt-doesnt-recommend-your-hvac-company" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
-              why ChatGPT does not recommend your HVAC company
-            </Link>{' '}
-            and{' '}
+            Background reading:{' '}
             <Link to="/blog/geo-audit-cost-what-you-get" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">
               what a GEO audit costs and what you get
             </Link>
+            . Full numbers are on the{' '}
+            <Link to="/pricing" className="font-bold text-cyan-600 dark:text-cyan-400 hover:underline">pricing page</Link>
             . Honest limit: no audit can guarantee AI citations, rankings, traffic or revenue.
           </p>
         </div>
@@ -255,7 +236,7 @@ const GeoAiSearchVisibility: React.FC = () => {
           <ol className="list-decimal pl-6 space-y-4 text-gray-600 dark:text-gray-300 text-lg">
             <li><strong>Email AUDIT</strong> with your business name, website, city or service area and main services.</li>
             <li><strong>We test and log</strong> 20 buyer prompts, record competitor mentions, and audit your website, Google Business Profile and schema.</li>
-            <li><strong>You receive the written report</strong> with a prioritized fix list. Apply it yourself, hand it to your developer, or have us implement it — the $149 is credited within 14 days. Monitoring retests are $149/month, cancel anytime.</li>
+            <li><strong>You receive the written report</strong> with a prioritized fix list. Apply it yourself, hand it to your developer, or have us implement it — the $149 is credited toward the $599 implementation within 14 days. Monitoring retests are $149/month, cancel anytime.</li>
           </ol>
           <p className="mt-6 text-gray-600 dark:text-gray-300">
             See the format before you pay:{' '}
@@ -275,7 +256,7 @@ const GeoAiSearchVisibility: React.FC = () => {
               {
                 name: 'GEO Diagnostic',
                 price: '$149',
-                note: 'Credited toward implementation within 14 days.',
+                note: 'Credited toward the $599 implementation within 14 days.',
                 items: ['20 buyer prompts logged', 'Competitor citation log', 'Website / GBP / schema audit', 'Prioritized fix list'],
               },
               {
@@ -323,9 +304,9 @@ const GeoAiSearchVisibility: React.FC = () => {
             {faq.map((item) => (
               <details key={item.question} className="group rounded-xl border border-gray-200 dark:border-white/10 px-5 py-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4">
-                  <span role="heading" aria-level={3} className="font-semibold text-gray-900 dark:text-white">
+                  <h3 className="font-semibold text-gray-900 dark:text-white">
                     {item.question}
-                  </span>
+                  </h3>
                   <span aria-hidden="true" className="text-cyan-500 text-lg leading-none transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-gray-600 dark:text-gray-300 leading-relaxed">{item.answer}</p>

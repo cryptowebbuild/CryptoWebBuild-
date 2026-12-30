@@ -26,6 +26,29 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1260" 
 <text x="1580" y="925" font-size="34" fill="#475569">Be the answer, not the alternative.</text>
 </g></svg>`;
 mkdirSync('public', { recursive: true });
-const png = await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();
+const png = await sharp(Buffer.from(svg)).resize(1200, 630).png({ compressionLevel: 9 }).toBuffer();
 writeFileSync('public/og-default.png', png);
 console.log('og-default.png', png.length);
+
+// Favicon fallbacks generated at build time (binary files are not committed):
+// 180x180 PNG for iOS apple-touch-icon, and a PNG-in-ICO favicon.ico.
+import { readFileSync } from 'fs';
+const faviconSvg = readFileSync('public/favicon.svg');
+const appleIcon = await sharp(faviconSvg).resize(180, 180).png().toBuffer();
+writeFileSync('public/apple-touch-icon.png', appleIcon);
+const icoPng = await sharp(faviconSvg).resize(32, 32).png().toBuffer();
+const icoHeader = Buffer.alloc(6);
+icoHeader.writeUInt16LE(0, 0); // reserved
+icoHeader.writeUInt16LE(1, 2); // type: icon
+icoHeader.writeUInt16LE(1, 4); // image count
+const icoEntry = Buffer.alloc(16);
+icoEntry.writeUInt8(32, 0); // width
+icoEntry.writeUInt8(32, 1); // height
+icoEntry.writeUInt8(0, 2); // palette
+icoEntry.writeUInt8(0, 3); // reserved
+icoEntry.writeUInt16LE(1, 4); // color planes
+icoEntry.writeUInt16LE(32, 6); // bits per pixel
+icoEntry.writeUInt32LE(icoPng.length, 8);
+icoEntry.writeUInt32LE(6 + 16, 12); // offset
+writeFileSync('public/favicon.ico', Buffer.concat([icoHeader, icoEntry, icoPng]));
+console.log('apple-touch-icon.png', appleIcon.length, 'favicon.ico', 22 + icoPng.length);

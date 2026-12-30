@@ -139,10 +139,11 @@ const Blog: React.FC = () => {
               <div className="relative aspect-[16/10] overflow-hidden bg-gray-100 dark:bg-[#0f172a]">
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-500 z-10" />
                 <OptimizedImage
-                  src={t.image.startsWith('/blog/covers/') ? t.image.replace('.webp', '-800.webp') : t.image}
+                  src={t.image}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
                   alt={t.title}
                   fill={true}
-                  priority={r < 3}
+                  priority={r === 0}
                   className="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
                 <div className="absolute top-4 left-4 z-20">
@@ -155,7 +156,7 @@ const Blog: React.FC = () => {
               </div>
 
               <div className="p-8 flex flex-col flex-1 relative">
-                <div className="flex items-center justify-between text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-5">
+                <div className="flex items-center justify-between text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest mb-5">
                   <div className="flex items-center gap-2">
                     <span className={`w-2 h-2 rounded-full bg-gradient-to-r ${t.color}`} />
                     {t.date}

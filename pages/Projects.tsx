@@ -15,6 +15,7 @@ const Projects: React.FC = () => {
   const projects = [
     {
       id: 'justimagine',
+      label: 'Preview build — no client results claimed',
       title: 'Just Imagine Heating',
       category: 'Local Service / SEO',
       metric: '20+ Pages • Call-First UX',
@@ -27,6 +28,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'clickrunclaw',
+      label: 'Own product — no client results claimed',
       title: 'ClickRunClaw: 1-Click Cloud Engine',
       category: 'Flagship Cloud SaaS',
       metric: 'Automation SaaS build',
@@ -39,6 +41,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'shopfast',
+      label: 'Build example — no client results claimed',
       title: 'ShopFast Headless Storefront',
       category: '1-Click E-Commerce',
       metric: 'Headless storefront build',
@@ -50,11 +53,12 @@ const Projects: React.FC = () => {
     },
     {
       id: 'vanguardsaas',
+      label: 'Build example — no client results claimed',
       title: 'Vanguard Financial SaaS',
       category: 'Python / Django B2B',
-      metric: '10M+ Rows • <50ms API',
+      metric: 'Django analytics build',
       group: 'saas',
-      desc: 'High-concurrency B2B analytics platform engineered with Python, Django REST, PostgreSQL, and React to query millions of rows.',
+      desc: 'B2B analytics platform pattern engineered with Python, Django REST, PostgreSQL, and React. Build example; no client results claimed.',
       tech: ['Python / Django', 'PostgreSQL', 'React & D3.js'],
       link: '/vanguardsaas',
       img: '/projects/vanguardsaas.webp',
@@ -62,6 +66,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'auracommerce',
+      label: 'Sample storefront — no sales results claimed',
       title: 'Edel Bangladesh Luxury Storefront',
       category: '1-Click Luxury F-Commerce',
       metric: 'Live storefront build',
@@ -73,6 +78,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'autogithub',
+      label: 'Build example — no client results claimed',
       title: 'AutoGit Edge Deployer',
       category: 'DevOps SaaS',
       metric: 'Zero-CLI Browser CI/CD',
@@ -84,17 +90,19 @@ const Projects: React.FC = () => {
     },
     {
       id: 'tokenlaunch',
+      label: 'Build example — no client results claimed',
       title: 'SolNova Presale Protocol',
       category: 'Web3 DeFi App',
-      metric: '$4.2M+ Volume',
+      metric: 'Presale dashboard build',
       group: 'ai-web3',
-      desc: 'Real-time Solana presale and staking dashboard featuring sub-second RPC telemetry, Phantom/Solflare wallet sync, and on-chain verification.',
+      desc: 'Solana presale and staking dashboard pattern with RPC telemetry and Phantom/Solflare wallet sync. Build example; no volume or client results claimed.',
       tech: ['React', 'Solana Web3.js', 'RPC Telemetry'],
       link: '/tokenlaunch',
       liveUrl: 'https://cryptowebbuild.com/tokenlaunch',
     },
     {
       id: 'apexagency',
+      label: 'Build example — no client results claimed',
       title: 'Apex Enterprise Funnel',
       category: 'B2B Technical SEO',
       metric: 'Corporate platform build',
@@ -107,6 +115,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'nexusweb3',
+      label: 'Build example — no client results claimed',
       title: 'Nexus Staking Terminal',
       category: 'DeFi Analytics',
       metric: 'Multi-Chain EVM',
@@ -119,6 +128,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'solananft',
+      label: 'Build example — no client results claimed',
       title: 'SolMint Collectibles Hub',
       category: 'Solana Marketplace',
       metric: '<0.6s Asset Load',
@@ -131,6 +141,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'newsphotocard',
+      label: 'Build example — no client results claimed',
       title: 'News Photo Card Studio',
       category: 'Client-Side SaaS',
       metric: '100% Browser Canvas',
@@ -143,6 +154,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'gigasolana',
+      label: 'Build example — no client results claimed',
       title: '$GIGA Solana Ecosystem',
       category: 'Web3 Community Hub',
       metric: 'Interactive Moon Math',
@@ -154,6 +166,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 'memecoinsite',
+      label: 'Build example — no client results claimed',
       title: 'BNB Quack Inu Portal',
       category: 'Gamified Web3 UI',
       metric: 'High-Retention UX',
@@ -171,9 +184,9 @@ const Projects: React.FC = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Portfolio Case Studies | CryptoWebBuild',
+    name: 'Projects, Samples and Own Products | CryptoWebBuild',
     url: 'https://cryptowebbuild.com/projects',
-    description: 'Selected projects and case studies in E-Commerce, Python/Django SaaS, AI Automation, and Web3 development.',
+    description: 'Labelled projects: preview builds, sample storefront, own product and build examples. No client results claimed where labelled.',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: projects.map((t, o) => ({
@@ -190,8 +203,8 @@ const Projects: React.FC = () => {
   return (
     <div className="container mx-auto px-6 min-h-screen">
       <SEO
-        title="Case Studies & Portfolio | CryptoWebBuild"
-        description="Explore our portfolio of high-converting E-Commerce stores, Python/Django SaaS platforms, Technical SEO wins, and autonomous AI infrastructure."
+        title="Projects, Samples & Own Products | CryptoWebBuild"
+        description="Projects with honest labels: preview builds, a sample storefront, our own product, and build examples. No client results claimed where labelled."
         keywords={[
           'Full-Stack Portfolio',
           'E-commerce Case Studies',
@@ -205,16 +218,16 @@ const Projects: React.FC = () => {
 
       <div className="text-center mb-14">
         <div className="inline-block px-4 py-1.5 mb-5 rounded-full bg-white dark:bg-white/5 border border-purple-500/30 text-purple-600 dark:text-purple-400 text-xs font-bold tracking-wider uppercase shadow-sm">
-          Shipped Production Systems
+          Live previews, samples & own products — labelled
         </div>
         <h1 className="font-display text-4xl md:text-6xl font-black text-gray-900 dark:text-white mb-5">
-          Production Projects &amp;{' '}
+          Projects, Samples &amp;{' '}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-cyan-500 dark:from-purple-400 dark:to-cyan-400">
-            Case Studies
+            Own Products
           </span>
         </h1>
         <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-base md:text-lg leading-relaxed mb-8">
-          Inspect live interactive previews and architectural breakdowns across{' '}
+          Every item is labelled — preview build, sample, own product or build example — with no client results claimed where stated. Inspect previews and breakdowns across{' '}
           <Link to="/services" className="text-cyan-600 dark:text-cyan-400 hover:underline font-bold">
             1-Click E-Commerce
           </Link>
@@ -296,6 +309,9 @@ const Projects: React.FC = () => {
                 <h2 className="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
                   {t.title}
                 </h2>
+                <p className="inline-block px-2.5 py-1 mb-3 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 text-[11px] font-bold">
+                  {t.label}
+                </p>
                 <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-5">
                   {t.desc}
                 </p>
@@ -318,7 +334,7 @@ const Projects: React.FC = () => {
                     to={t.link}
                     className="flex-1 inline-flex items-center justify-center py-2.5 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition-colors"
                   >
-                    Case Study Breakdown
+                    View build breakdown
                   </Link>
                   {t.liveUrl && (
                     <a

@@ -6,7 +6,7 @@ export const CURATED_TOPICS = [
   {
     id: 'meta-capi-server-side-nextjs15-conversion-boost',
     slug: 'meta-capi-server-side-nextjs15-conversion-boost',
-    title: 'Meta Conversions API (CAPI) in Next.js 15: How to Recover 35% Lost Ad Conversions Bypassing iOS 14 Tracking Blockers',
+    title: 'Meta Conversions API (CAPI) in Next.js 15: Server-Side Tracking Beyond iOS 14 Blockers',
     excerpt: 'Client-side Meta Pixel drops up to 35% of purchase events due to ad-blockers and iOS privacy. Learn how to engineer direct Server-Side Meta CAPI inside Next.js 15 Route Handlers with 100% event deduplication.',
     category: 'Tech',
     readTime: '9 min read',
@@ -377,7 +377,7 @@ end
     id: 'core-web-vitals-crushing-inp-under-50ms',
     slug: 'core-web-vitals-crushing-inp-under-50ms',
     title: 'Crushing Interaction to Next Paint (INP) Under 50ms: The Deep React 18 Concurrent Rendering Playbook',
-    excerpt: 'Google officially replaced FID with INP in Core Web Vitals. Discover how we eliminate main-thread JavaScript freezing, optimize React 18 transitions, and maintain 100/100 PageSpeed scores.',
+    excerpt: 'Google officially replaced FID with INP in Core Web Vitals. Discover how we eliminate main-thread JavaScript freezing, optimize React 18 transitions, and maintain strong PageSpeed scores scores.',
     category: 'Case Study',
     readTime: '10 min read',
     image: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&fm=webp&q=80',
@@ -458,7 +458,7 @@ async function fetchGeminiGeneratedTopic(existingSlugs) {
   console.log('⚡ Querying Gemini AI to craft an original high-converting architectural article...');
 
   const systemPrompt = `You are Shagar Ahmed, Principal Full-Stack Architect at CryptoWebBuild (cryptowebbuild.com).
-You specialize in 0.4s sub-second Next.js 15, Python/Django & Celery asynchronous pipelines, 1-click bKash/Nagad/Stripe checkouts, Steadfast/Pathao courier automations, Web3 Solana/EVM high-throughput dApps, and 100/100 Core Web Vitals.
+You specialize in 0.4s sub-second Next.js 15, Python/Django & Celery asynchronous pipelines, 1-click bKash/Nagad/Stripe checkouts, Steadfast/Pathao courier automations, Web3 Solana/EVM high-throughput dApps, and strong Core Web Vitals.
 Your target audience: Serious business owners, e-commerce brands, and Web3 founders looking for custom engineering with 50/50 milestone terms.
 
 Generate ONE brand-new, original, deeply technical architectural teardown article that has NOT been written yet.
@@ -644,7 +644,7 @@ const ${componentName}: React.FC = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-6">
           <div className="text-white text-xs font-mono font-medium flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-emerald-400" />
-            <span>Targeting 100/100 Core Web Vitals &amp; Sub-Second Checkout Velocity</span>
+            <span>Targeting strong Core Web Vitals and a fast checkout</span>
           </div>
         </div>
       </div>
@@ -774,7 +774,7 @@ const ${componentName}: React.FC = () => {
             Claim 48-Hour Prototype
           </Link>
           <a
-            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20${encodeURIComponent(topic.slug)}%20and%20want%20to%20discuss%20my%20project!"
+            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20article%20on%20${encodeURIComponent(topic.slug)}%20and%20want%20to%20discuss%20my%20project!"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-xl inline-flex items-center gap-2"

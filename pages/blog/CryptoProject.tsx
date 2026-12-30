@@ -67,7 +67,7 @@ const CryptoProject: React.FC = () => {
       </p>
 
       <p>
-        This guide is your battle plan. Drawing from my experience launching 50+ projects (some reaching $100M+ MC, some failing brilliantly), I am going to hand you the exact blueprint for survival and dominance.
+        This guide is your battle plan. This guide walks through the launch blueprint step by step, including the mistakes that sink projects.
       </p>
 
       {/* --- CHAPTER 2: TOKENOMICS ENGINEERING --- */}

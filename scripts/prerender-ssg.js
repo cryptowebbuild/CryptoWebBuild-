@@ -81,7 +81,7 @@ const SERVICE_LINKS = [
   { href: '/services/ecommerce-development-bangladesh', label: '1-Click E-Commerce Development' },
   { href: '/fcommerce', label: 'Bangladesh 1-Click F-Commerce Engine' },
   { href: '/services/web3-development', label: 'Full-Stack Web & Web3 Development' },
-  { href: '/services/crypto-growth', label: '100/100 Technical SEO & Growth' },
+  { href: '/services/crypto-growth', label: 'Technical SEO & Growth' },
   { href: '/services/ai-automation', label: 'RAG AI Agents & Automation' },
   { href: '/services/geo-ai-search-visibility', label: 'GEO / AI Search Visibility Diagnostic ($149, no call)' },
   { href: '/services/async-ai-search-visibility-audit', label: 'Async AI Search Visibility Audit for US Home Service Businesses ($149, no call)' },
@@ -92,18 +92,19 @@ const SERVICE_LINKS = [
 ];
 
 const CASE_STUDY_LINKS = [
-  { href: '/auracommerce', label: 'Edel Bangladesh Luxury Storefront' },
-  { href: '/clickrunclaw', label: 'ClickRunClaw 24/7 Cloud SaaS' },
-  { href: '/shopfast', label: 'ShopFast Headless Storefront' },
-  { href: '/vanguardsaas', label: 'Vanguard Python/Django Financial SaaS' },
-  { href: '/autogithub', label: 'AutoGit Edge Deployer' },
-  { href: '/tokenlaunch', label: 'SolNova Presale Protocol' },
-  { href: '/apexagency', label: 'Apex Digital Agency B2B Funnel' },
-  { href: '/nexusweb3', label: 'Nexus Web3 Staking Dashboard' },
-  { href: '/solananft', label: 'SolMint Solana NFT Marketplace' },
-  { href: '/newsphotocard', label: 'News Photo Card Canvas Studio' },
-  { href: '/gigasolana', label: '$GIGA Solana Portal' },
-  { href: '/memecoinsite', label: 'BNB Quack Inu Gamified Portal' },
+  { href: '/justimagine', label: 'Just Imagine Heating — preview build (no client results claimed)' },
+  { href: '/auracommerce', label: 'Edel Bangladesh — sample storefront (no sales results claimed)' },
+  { href: '/clickrunclaw', label: 'ClickRunClaw — own automation product (no client results claimed)' },
+  { href: '/shopfast', label: 'ShopFast — build example (no client results claimed)' },
+  { href: '/vanguardsaas', label: 'Vanguard — build example (no client results claimed)' },
+  { href: '/autogithub', label: 'AutoGit — build example (no client results claimed)' },
+  { href: '/tokenlaunch', label: 'SolNova — build example (no client results claimed)' },
+  { href: '/apexagency', label: 'Apex — build example (no client results claimed)' },
+  { href: '/nexusweb3', label: 'Nexus — build example (no client results claimed)' },
+  { href: '/solananft', label: 'SolMint — build example (no client results claimed)' },
+  { href: '/newsphotocard', label: 'News Photo Card — build example (no client results claimed)' },
+  { href: '/gigasolana', label: '$GIGA — build example (no client results claimed)' },
+  { href: '/memecoinsite', label: 'BNB Quack Inu — build example (no client results claimed)' },
 ];
 
 // Extract blog posts cleanly via deterministic JS evaluation (handles quotes/newlines safely)
@@ -146,17 +147,17 @@ const routeMeta = {
   },
   '/about': {
     title: 'About Shagar Ahmed | Lead Full-Stack Architect',
-    description: 'Meet Shagar Ahmed, Principal Full-Stack Engineer behind CryptoWebBuild. Building 0.4s Next.js and Python/Django platforms with 50/50 terms.',
+    description: 'Meet Shagar Ahmed, founder and lead engineer behind CryptoWebBuild: fast Next.js and Python/Django platforms, GEO diagnostics and 50/50 terms.',
     h1: 'Direct Principal Engineering by Shagar Ahmed',
   },
   '/services': {
     title: 'Engineering Services | CryptoWebBuild',
-    description: 'Sub-second web development, 100/100 Technical SEO, and 24/7 autonomous WhatsApp automation systems engineered by Shagar Ahmed.',
+    description: 'GEO / AI search visibility diagnostic ($149, by email, no call), fast web development, technical SEO and WhatsApp automation by Shagar Ahmed.',
     h1: 'Production Engineering Services & Architectures',
   },
   '/services/ecommerce-development-bangladesh': {
     title: '1-Click E-Commerce Website Development | CryptoWebBuild',
-    description: 'Custom 0.4s Next.js e-commerce websites with 1-click bKash/Stripe checkout, Steadfast courier sync, and Server-Side Meta CAPI.',
+    description: 'Custom fast Next.js e-commerce websites with 1-click bKash/Stripe checkout, Steadfast courier sync, and Server-Side Meta CAPI.',
     h1: '1-Click E-Commerce Website Development & Courier Automation',
   },
   '/fcommerce': {
@@ -190,9 +191,9 @@ const routeMeta = {
     h1: 'Nexus Web3 Protocol — DeFi Staking Dashboard Case Study',
   },
   '/apexagency': {
-    title: 'Apex Digital Agency | B2B Technical SEO Case Study',
-    description: 'Case study: Engineering a 100/100 Google PageSpeed B2B corporate portfolio and programmatic Schema.org SEO funnel that doubled inbound enterprise leads.',
-    h1: 'Apex Digital Agency — 100/100 PageSpeed B2B Funnel Case Study',
+    title: 'Apex Digital Agency | B2B Build Example',
+    description: 'Build example: a B2B corporate portfolio with programmatic Schema.org SEO architecture. Shown as a build example; no client results claimed.',
+    h1: 'Apex Digital Agency — B2B Funnel Build Example',
   },
   '/solananft': {
     title: 'SolMint | High-Performance Solana NFT Marketplace',
@@ -217,9 +218,9 @@ const routeMeta = {
     h1: 'Autonomous AI Agents & Business Workflow Automation',
   },
   '/services/crypto-growth': {
-    title: '100/100 Technical SEO & Growth | CryptoWebBuild',
-    description: 'Core Web Vitals domination, programmatic Schema.org JSON-LD, and sub-second speed optimization that double organic search rankings.',
-    h1: 'Technical SEO Optimization & Google PageSpeed Domination',
+    title: 'Technical SEO & Growth | CryptoWebBuild',
+    description: 'Core Web Vitals optimization, programmatic Schema.org JSON-LD, and speed optimization that supports organic search visibility.',
+    h1: 'Technical SEO & Growth Funnels',
   },
   '/services/web3-development': {
     title: 'Web3 & High-Performance Web Apps | CryptoWebBuild',
@@ -227,18 +228,19 @@ const routeMeta = {
     h1: 'Full-Stack Web3 & Enterprise Web Application Engineering',
   },
   '/projects': {
-    title: 'Verified Case Studies & Portfolio | CryptoWebBuild',
-    description: 'Inspect live production platforms: Edel Bangladesh, ClickRunClaw (own product), ShopFast, Vanguard SaaS, and AutoGit DevOps.',
-    h1: 'Shipped Systems & Verified Production Deployments',
+    title: 'Projects, Samples & Own Products | CryptoWebBuild',
+    description: 'Projects with honest labels: Just Imagine preview build, Edel sample storefront, ClickRunClaw own product, and build examples. No client results claimed where labelled.',
+    h1: 'Projects, Samples & Own Products — Labelled',
   },
   '/justimagine': {
-    title: 'Just Imagine Heating case study | CryptoWebBuild',
-    description: 'A 20-page local service site for a Gas Safe heating and plumbing engineer in Rugby: six services, eight area pages, FAQs, and a call-first conversion funnel.',
+    title: 'Just Imagine Heating Preview Build | CryptoWebBuild',
+    description: 'Preview build (no client results claimed): a 20-page local service site concept for a Gas Safe heating engineer in Rugby — six services, eight area pages, FAQs, call-first funnel.',
     h1: 'Just Imagine Heating: built to turn local searches into calls.',
+    image: `${BASE_URL}/projects/justimagine-hero.webp`,
   },
   '/contact': {
-    title: 'Claim 48-Hour Prototype | CryptoWebBuild',
-    description: 'Start your project with Principal Engineer Shagar Ahmed. 48-hour live staging prototype. Pay 50% only after live testing.',
+    title: 'Contact CryptoWebBuild | 48-Hour Prototype',
+    description: 'Contact Shagar Ahmed by email or WhatsApp 01999-520514. $149 GEO diagnostic by email, or a 48-hour staging prototype with final 50% after live testing.',
     h1: 'Claim Your 48-Hour Live Staging Prototype',
   },
   '/services/geo-ai-search-visibility': {
@@ -247,7 +249,7 @@ const routeMeta = {
     h1: 'Why does AI recommend your competitor instead of you?',
   },
   '/services/async-ai-search-visibility-audit': {
-    title: 'Async AI Search Visibility Audit for US Home Services — $149, No Call | CryptoWebBuild',
+    title: 'Async AI Visibility Audit — $149, No Call | CryptoWebBuild',
     description: 'Async AI search visibility audit for US home service businesses: a no-call, under-$150 ($149) written audit for plumbers, HVAC and other trades. 20 buyer prompts logged, competitor citation log, website/GBP/schema audit, prioritized fixes by email. No guarantee of citations or rankings.',
     h1: 'Async AI search visibility audit for US home service businesses',
   },
@@ -307,13 +309,13 @@ const routeMeta = {
     h1: 'Edel Bangladesh: 1-Click Luxury Storefront & Courier Sync',
   },
   '/shopfast': {
-    title: 'ShopFast Case Study | 100/100 Speed Storefront',
-    description: 'Migrating legacy WooCommerce to a sub-second Next.js storefront, cutting mobile load time from 4.8s to 0.4s with 1-click checkout.',
+    title: 'ShopFast Build Example | Fast Storefront',
+    description: 'Build example (no client results claimed): a headless Next.js storefront pattern with 1-click checkout, replacing a legacy WooCommerce layout.',
     h1: 'ShopFast: Sub-Second Headless E-Commerce Storefront',
   },
   '/vanguardsaas': {
     title: 'Vanguard SaaS Case Study | Python Django Analytics',
-    description: 'High-concurrency B2B analytics platform querying 10M+ rows with <50ms API response built with Python, Django REST, and PostgreSQL.',
+    description: 'Build example (no client results claimed): a B2B analytics platform pattern built with Python, Django REST, and PostgreSQL.',
     h1: 'Vanguard: High-Concurrency Python/Django Analytics SaaS',
   },
   '/autogithub': {
@@ -443,6 +445,242 @@ function renderArticleBlocks(blocks) {
 }
 
 
+// Per-route static body for money pages. Mirrors the React pages so non-JS
+// crawlers and AI fetchers see the real, distinct content — not a shared stub.
+const GEO_OFFERS = [
+  { name: 'GEO Diagnostic', price: '149', description: '20 buyer prompts logged, competitor mention/citation log, website/GBP/schema audit, prioritized fix list. Credited toward the $599 implementation within 14 days.' },
+  { name: 'GEO Implementation', price: '599', description: 'One location, up to 10 priority pages: schema matching visible content, answer-first FAQ/service pages, entity/NAP consistency.' },
+  { name: 'GEO Deep + Monitoring Start', price: '999', description: 'Up to 40 prompts, up to 20 priority pages, first monthly monitoring retest included.' },
+  { name: 'GEO Monitoring', price: '149', description: 'Monthly prompt retest, variance report and small fixes list. $149/month, cancel anytime.' },
+];
+const PRICING_SECTION = {
+  h: 'Pricing — fixed, in writing',
+  p: ['GEO Diagnostic $149, credited toward the $599 implementation within 14 days. GEO Implementation $599 for one location and up to 10 priority pages. GEO Deep + Monitoring Start $999 for up to 40 prompts and up to 20 priority pages. GEO Monitoring $149/month, cancel anytime. No guarantee of AI citations, rankings, traffic or revenue — AI answers change constantly, so the deliverable is dated evidence and concrete fixes.'],
+};
+const MONEY_PAGES = {
+  '/services/ai-visibility-for-hvac': {
+    name: 'AI Visibility Audit for HVAC Companies', serviceType: 'AI search visibility audit for HVAC companies',
+    areaServed: ['United States', 'Worldwide'], audience: 'HVAC and heating/cooling companies',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'AI visibility for HVAC companies, in one paragraph', p: ['It is 9:47 PM, the furnace has stopped, and the house is getting cold. A homeowner does not read ten websites; she asks her phone who can come out tonight and hires whoever the answer names. AI visibility for HVAC companies means ChatGPT and Google AI name your business for that question. Check yourself free with the checker, or get the full written audit for $149 by email, no sales call, credited toward the $599 implementation within 14 days.'] },
+      { h: 'What HVAC customers ask AI', p: ['These are examples of the buyer prompts the free checker and the $149 audit test for your town, grouped by intent. Emergency: “My furnace stopped working tonight — who offers emergency heating repair near me?” and “Which heating and cooling companies are open right now?” Near-me and reviews: “Who is the best HVAC company in my town?” and “Which HVAC company near me has the best reviews?” Price: “How much does a furnace replacement cost, and who gives honest quotes?” Comparison and fit: “Recommend a reliable HVAC company for an older home” and “Who should I call for a heat pump quote near me?” If AI answers with competitor names, those competitors get the call even if your work is better.'] },
+      { h: 'Common mistakes that hide HVAC companies from AI', ul: ['Weekend and emergency hours that disagree: Google says closed, your website says 24/7, a directory says something else — AI repeats the safest version, often that you are closed.', 'Service area written as a vague promise: “serving the surrounding area” names no town, so AI cannot connect you to a homeowner in a named town.', 'Reviews strong on one site, thin on Google: AI answers lean heavily on Google, so a smaller competitor can look like the safer pick.', 'No clear answer on pricing or next step: pages that never say what a diagnostic visit involves give AI nothing concrete to quote.', 'Old phone numbers still published: directories with a previous number split your identity into two businesses.'] },
+      { h: 'Google Business Profile specifics for HVAC', p: ['Use the primary category that matches the work you actually sell (for example HVAC contractor, or heating contractor where that is the real trade), list services individually (furnace repair, AC repair, heat pump installation, maintenance), and set it up as a service-area business if customers do not visit your premises. Only claim 24/7 or emergency attributes if a human really answers then — the audit flags hours that disagree between Google, your website and directories. Review topics AI tends to quote are response time, honest pricing, and whether the technician explained options; you cannot script reviews, but you can ask every customer the same way.'] },
+      { h: 'Service pages an HVAC company actually needs', p: ['One page per service, each answering cost factors, what happens on the visit, and which towns you cover: furnace repair, furnace replacement, AC repair, AC replacement, heat pump installation, ductless mini-splits, maintenance plans, and emergency heating repair. A furnace-repair page, for example, should open with a plain answer — what a no-heat call involves, what affects the quote, and how booking works — before any sales copy. This mirrors the one-page-per-service approach in our local SEO guide.'] },
+      { h: 'Schema and seasonality for HVAC', p: ['On your own site, the LocalBusiness subtype for this trade is HVACBusiness, with name, phone, opening hours, service area and services matching what is visible on the page — structured data must describe reality, not invent it. Seasonality is the other truth: prompt volume spikes in the first cold snap and the first heat wave, which is exactly when wrong emergency hours cost the most. Fix hours and service towns before the season, not during it.'] },
+      { h: 'What the $149 HVAC audit checks, and what you send', ul: ['20 HVAC buyer prompts logged in ChatGPT and Google AI, with competitor mentions recorded', 'Google Business Profile: hours, emergency service, service towns, reviews', 'Website service pages: named towns, clear booking step, tap-to-call', 'Schema and entity consistency: name, phone, hours everywhere', 'Prioritized fix list, in writing, by email'], p: ['You send your business name, website, city or service area and main services by email. You receive the written report by email; the labelled sample report shows the format before you pay. Everything is handled in writing so you do not have to sit through a sales call.'] },
+      PRICING_SECTION,
+    ],
+    faq: [
+      ['What is AI visibility for an HVAC company?', 'It is whether AI assistants like ChatGPT and Google AI name your company when a homeowner asks who to call for heating or cooling help. It depends on your Google profile, reviews, website clarity, and how consistently your details appear online.'],
+      ['How do I check if AI recommends my HVAC company?', 'Use the free checker: it builds 20 buyer prompts for your town and trade, opens each in ChatGPT or Gemini, and lets you tick whether you were mentioned.'],
+      ['What does the $149 audit include?', 'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days.'],
+      ['We already rank on Google Maps — why does AI not name us?', 'Map rankings and AI answers use overlapping but different signals. AI answers also read your website service pages, hours consistency, review text and directory facts; a strong map listing with thin service pages or conflicting hours can still be skipped in an AI answer.'],
+      ['Do emergency hours really matter to AI answers?', 'Yes, if they are true. “Open now” and emergency prompts are decided by published hours. If Google, your website and directories disagree, AI tends to repeat the most cautious version. Only publish 24/7 if someone really answers.'],
+      ['Can you guarantee AI will recommend us?', 'No. No one can guarantee an AI citation, ranking, traffic, or revenue. The audit shows what AI says today and what to fix first.'],
+    ],
+    links: [['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/blog/why-chatgpt-doesnt-recommend-your-hvac-company', 'Why ChatGPT does not recommend your HVAC company'], ['/blog/google-business-profile-vs-website-customers-check-both', 'Google Business Profile vs website'], ['/services/ai-visibility-for-plumbers', 'AI visibility for plumbers'], ['/services/ai-visibility-for-dentists', 'AI visibility for dentists'], ['/pricing', 'Pricing']],
+  },
+  '/services/ai-visibility-for-plumbers': {
+    name: 'AI Visibility Audit for Plumbers', serviceType: 'AI search visibility audit for plumbing companies',
+    areaServed: ['United States', 'Worldwide'], audience: 'Plumbing companies',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'AI visibility for plumbers, in one paragraph', p: ['A pipe is leaking under the sink and water is spreading across the floor. The homeowner is not comparing five websites; he asks his phone for a plumber who can come now and calls the name in the answer. AI visibility for plumbers means AI assistants name your business for that question. Check yourself free with the checker, or get the full written audit for $149 by email, no sales call, credited toward the $599 implementation within 14 days.'] },
+      { h: 'What plumbing customers ask AI', p: ['Examples of the buyer prompts the checker and audit test, by intent. Emergency: “I have a leaking pipe — which plumber can come out today?” and “Who offers emergency plumbing at night or on weekends?” Near-me and reviews: “Who is the best plumber near me?” and “Which plumber has the best reviews in my town?” Price: “How much does drain cleaning cost, and who is fairly priced?” Comparison and fit: “Recommend a trustworthy plumber for an older house” and “Who should I call for a water heater replacement?” If AI answers with competitor names, those competitors get the call.'] },
+      { h: 'Common mistakes that hide plumbers from AI', ul: ['Emergency service claimed, hours say otherwise: the homepage says 24/7, Google lists weekday hours, and AI repeats the listing.', 'Towns served never actually named: “serving the metro area” does not tell AI which towns you cover.', 'Two or three phone numbers in circulation: an old directory number, an ad tracking number and the real number split your identity.', 'Review counters that show zero: template counters left at “0+ happy customers” make a busy company look inactive.', 'No page for the jobs people ask about: leak repair, drain cleaning and water heaters each need a clear page AI can match to the question.'] },
+      { h: 'Google Business Profile specifics for plumbers', p: ['The primary category is usually Plumber, with services listed one by one (leak repair, drain cleaning, water heater installation, sewer line work) rather than buried in a paragraph. Most plumbing companies are service-area businesses: publish the towns you genuinely cover instead of a home address customers should not visit. Claim emergency or 24/7 availability only if it is staffed. The review topics AI quotes for plumbers are speed of response, upfront pricing, and cleanliness — ask every customer for a review the same way, and reply to the ones you get.'] },
+      { h: 'Service pages a plumbing company actually needs', p: ['One page per job people actually search: emergency plumber, leak detection and repair, drain cleaning, blocked drains, water heater repair, water heater replacement, toilet repair, and sewer line repair. Each page should answer what the job involves, what affects the price, how fast you can usually come, and which towns you cover — in plain language a homeowner (and an AI answer) can quote.'] },
+      { h: 'Schema and seasonality for plumbers', p: ['The LocalBusiness subtype for this trade is Plumber; name, phone, hours, service area and services in structured data must match the visible page. Plumbing demand spikes with winter freezes and burst pipes, and again when water heaters fail in cold weather. That is when “open now” accuracy and a named service area decide who gets the emergency call — fix them before the freeze.'] },
+      { h: 'What the $149 plumbing audit checks, and what you send', ul: ['20 plumbing buyer prompts logged in ChatGPT and Google AI, with competitor mentions recorded', 'Google Business Profile: emergency hours, service towns, reviews, phone', 'Website service pages for leak, drain, and water-heater work, with named towns', 'Phone-number and name consistency across directories', 'Prioritized fix list, in writing, by email'], p: ['You send your business name, website, city or service area and main services by email, and receive the written report by email. The labelled sample report shows the format first. No sales call at any step.'] },
+      PRICING_SECTION,
+    ],
+    faq: [
+      ['What is AI visibility for a plumber?', 'It is whether AI assistants name your plumbing business when a homeowner asks who to call for a leak, a blocked drain, or an emergency. Your Google profile, reviews, service pages, and consistent details decide it.'],
+      ['How do I check if AI recommends my plumbing business?', 'Use the free checker: it builds 20 buyer prompts for your town, opens each in ChatGPT or Gemini, and lets you tick whether you were mentioned.'],
+      ['What does the $149 audit include?', 'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days.'],
+      ['We get work from word of mouth — why does AI visibility matter?', 'Word of mouth still matters, but the homeowner with water on the floor at midnight asks a phone, not a neighbour. If AI names a competitor for emergency and near-me prompts, that job never reaches your word-of-mouth network.'],
+      ['Should we publish prices for drain cleaning and call-outs?', 'Publishing honest ranges or “from” prices, with what changes the final quote, gives AI something concrete to quote and filters price-only calls. A pricing page that says only “call for pricing” gives the answer to a competitor who explains theirs.'],
+      ['Can you guarantee AI will recommend us?', 'No. No one can guarantee an AI citation, ranking, traffic, or revenue. The audit shows what AI says today and what to fix first.'],
+    ],
+    links: [['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/blog/google-business-profile-vs-website-customers-check-both', 'Google Business Profile vs website'], ['/blog/one-page-per-service-home-service-seo', 'One page per service'], ['/services/ai-visibility-for-hvac', 'AI visibility for HVAC companies'], ['/services/ai-visibility-for-dentists', 'AI visibility for dentists'], ['/pricing', 'Pricing']],
+  },
+  '/services/ai-visibility-for-dentists': {
+    name: 'AI Visibility Audit for Dentists', serviceType: 'AI search visibility audit for dental clinics',
+    areaServed: ['Worldwide', 'United States', 'Bangladesh'], audience: 'Dental clinics and dentists',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'AI visibility for dentists, in one paragraph', p: ['A tooth has been hurting since last night. The patient is not reading clinic histories; she asks her phone for a good dentist nearby who can see her soon and books with the clinic the answer names. AI visibility for dentists means AI assistants name your clinic for that question. Check yourself free with the checker, or get the full written audit for $149 by email, no sales call, credited toward the $599 implementation within 14 days.'] },
+      { h: 'What dental patients ask AI', p: ['Examples of the patient prompts the checker and audit test, by intent. Urgent: “I have tooth pain — which dentist can see me today?” and “Which dentists are open on weekends near me?” Near-me and reviews: “Who is the best dentist near me?” and “Which dental clinic has the best reviews in my area?” Price and treatment: “How much does a dental implant cost, and who is trusted for it?” and “Who should I see for braces or clear aligners?” Fit: “Recommend a gentle dentist for a nervous patient” and “Best dental clinic for a checkup and cleaning near me?” If AI names other clinics, those clinics get the booking.'] },
+      { h: 'Common mistakes that hide dentists from AI', ul: ['Opening hours that differ on every site: Google, the website and a directory each say something different, so the patient picks the clinic whose hours look certain.', 'Address on the website is the old location: patients and AI follow the published address, so a move that never reached the website costs bookings.', 'Strong reviews, but not where AI looks: happy patients offline and a thin Google profile make a newer clinic look established.', 'Treatments listed without patient answers: implants, braces and root canals named in a menu, with no page answering cost range, visits, or who it suits.', 'Placeholder text still live: template headings or “0+ patients” counters tell a new patient the clinic may not be active.'] },
+      { h: 'Google Business Profile specifics for dentists', p: ['Unlike trades that travel to the customer, a dental clinic is a place patients visit: the primary category is typically Dentist (or Dental clinic where that fits), the address and pin must be exact, and hours must match the website and directories. List treatments as services, add real photos of the clinic and team, and keep the phone number patients actually call consistent everywhere. Review topics AI quotes are gentleness, pain management, honest pricing and waiting time — the audit checks whether your review profile shows those topics at all.'] },
+      { h: 'Treatment pages a dental clinic actually needs', p: ['One page per treatment patients ask about: dental implants, root canal treatment, braces and clear aligners, teeth whitening, crowns, extractions, children dentistry, and checkup and cleaning. Each page should answer, in plain language, who it suits, how many visits it usually takes, what affects the cost, and how to book. AI quotes the clinic that answers the patient question, not the clinic with the longest menu.'] },
+      { h: 'Schema and timing for dentists', p: ['The LocalBusiness subtype for this trade is Dentist; structured data for name, address, phone, opening hours and treatments must match the visible page, and FAQ schema must match visible questions. Timing truth: tooth-pain searches happen at night and on weekends, when the deciding facts are who is open, who can see a patient soon, and whose hours look certain. Accurate weekend and holiday hours matter more than another stock photo.'] },
+      { h: 'What the $149 dental audit checks, and what you send', ul: ['20 dental buyer prompts logged in ChatGPT and Google AI, with competitor clinics recorded', 'Google Business Profile: hours, address, treatments, reviews', 'Website treatment pages answering cost, visits, and suitability in plain language', 'Name, address, phone, and hours consistency across directories', 'Prioritized fix list, in writing, by email'], p: ['You send your clinic name, website, area and main treatments by email, and receive the written report by email. The labelled sample report shows the format first. No sales call at any step.'] },
+      PRICING_SECTION,
+    ],
+    faq: [
+      ['What is AI visibility for a dentist?', 'It is whether AI assistants name your clinic when a nearby patient asks for a good dentist, an implant quote, or help with tooth pain. Your Google profile, reviews, treatment pages, and consistent details decide it.'],
+      ['How do I check if AI recommends my clinic?', 'Use the free checker: it builds 20 patient-style prompts for your area, opens each in ChatGPT or Gemini, and lets you tick whether your clinic was mentioned.'],
+      ['What does the $149 audit include?', 'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days.'],
+      ['Do reviews on other platforms count, or only Google?', 'Google reviews carry the most weight in Google and many AI answers, but consistent reviews elsewhere still corroborate that the clinic is real and active. The risk is a strong record everywhere except Google, where the patient actually looks.'],
+      ['Should treatment pages show prices?', 'Honest ranges with what affects the final cost help patients and give AI something concrete to quote. Exact prices for treatment that depends on examination can mislead; ranges plus “confirmed after examination” is the honest middle.'],
+      ['Can you guarantee AI will recommend our clinic?', 'No. No one can guarantee an AI citation, ranking, patient numbers, or revenue. The audit shows what AI says today and what to fix first.'],
+    ],
+    links: [['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/blog/google-business-profile-vs-website-customers-check-both', 'Google Business Profile vs website'], ['/blog/local-business-faq-questions-customers-ask', 'Questions customers ask, answered nowhere'], ['/services/ai-visibility-for-hvac', 'AI visibility for HVAC companies'], ['/services/ai-visibility-for-plumbers', 'AI visibility for plumbers'], ['/pricing', 'Pricing']],
+  },
+  '/services/geo-ai-search-visibility': {
+    name: 'GEO / AI Search Visibility Diagnostic for Local Service Businesses', serviceType: 'GEO diagnostic / AI search visibility audit',
+    areaServed: ['Worldwide', 'United States', 'Bangladesh'], audience: 'Local service businesses',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'Why does AI recommend your competitor instead of you?', p: ['Homeowners now ask ChatGPT, Gemini and Google AI who to call. If your business is missing, misdescribed, or never cited, you can lose the job before your website is even opened. The $149 GEO diagnostic shows you — in writing, with dated evidence — what AI currently says about you, where competitors appear instead, and exactly what to fix first. No call needed; everything is by email. This is the general local-business page: US home service businesses may prefer the async audit page, and the trade pages below go deeper per industry.'] },
+      { h: 'AI visibility, by trade', p: ['The diagnostic is the same method, but the buyer prompts, profile checks and service pages differ by trade. Read the page for your trade: AI visibility for HVAC companies, AI visibility for plumbers, and AI visibility for dentists. Each shows the prompts customers ask, the mistakes that hide that trade from AI, and what the audit checks.'] },
+      { h: 'Who this is for', p: ['Local service businesses — heating, plumbing, roofing, dental, legal and similar trades — that depend on nearby customers finding and trusting them. Especially if your phone numbers, hours, addresses or business name differ across your website, Google Business Profile and directories: AI systems cite entities they can describe consistently, and conflicting facts reduce their confidence in naming you.'] },
+      { h: 'What you get', ul: ['20 buyer prompts tested and logged — the questions your customers actually ask AI, with dated answers.', 'Competitor mention/citation log — which competitors AI names instead of you, and where.', 'Website, Google Business Profile and schema audit — entity, name/address/phone, hours and structured-data consistency.', 'Prioritized fix list — quick wins separated from developer fixes, in the order that matters.', 'Written report by email — no call, no meeting, no sales pressure. The labelled sample report shows the format before you pay.'] },
+      { h: 'How it works — 3 steps, all by email', ul: ['Email AUDIT with your business name, website, city or service area and main services.', 'We test and log 20 buyer prompts, record competitor mentions, and audit your website, Google Business Profile and schema.', 'You receive the written report with a prioritized fix list. Apply it yourself, hand it to your developer, or have us implement it — the $149 is credited toward the $599 implementation within 14 days.'] },
+      PRICING_SECTION,
+    ],
+    faq: [
+      ['Do I need a call to get started?', 'No call needed — everything is by email. You send your business name, website, city and main services; you receive the written diagnostic report by email. Questions and follow-ups are handled in writing too.'],
+      ['What exactly do I get for $149?', 'A written GEO diagnostic: 20 buyer prompts tested and logged, a competitor mention/citation log, a website, Google Business Profile and schema audit, and a prioritized fix list. The $149 is credited toward the $599 implementation if you proceed within 14 days.'],
+      ['Can you guarantee AI will recommend my business?', 'No. Nobody can honestly guarantee citations, rankings, traffic or revenue from AI answers — they change constantly. What the diagnostic gives you is dated evidence of what AI and local search currently say, where competitors appear instead of you, and the concrete fixes most likely to improve your visibility.'],
+      ['Who is this for?', 'Local service businesses whose customers ask ChatGPT, Gemini or Google AI who to call. If AI names your competitor or describes your hours, phone or service area wrongly, this diagnostic shows you exactly where.'],
+      ['Is there a page for my trade?', 'Yes for three trades so far: AI visibility for HVAC companies, AI visibility for plumbers, and AI visibility for dentists. Other local services use this general diagnostic, with prompts written for your trade and town.'],
+      ['What happens after the diagnostic?', 'You can apply the fix list yourself, hand it to your own developer, or have us implement it: $599 for one location (up to 10 priority pages), $999 for the deep package, and $149/month monitoring retests. The $149 diagnostic fee is credited toward the $599 implementation within 14 days.'],
+    ],
+    links: [['/services/ai-visibility-for-hvac', 'AI visibility for HVAC companies'], ['/services/ai-visibility-for-plumbers', 'AI visibility for plumbers'], ['/services/ai-visibility-for-dentists', 'AI visibility for dentists'], ['/services/async-ai-search-visibility-audit', 'Async AI search visibility audit for US home services'], ['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/pricing', 'Pricing'], ['/blog/geo-audit-cost-what-you-get', 'GEO audit: what it costs and what you get']],
+  },
+  '/services/async-ai-search-visibility-audit': {
+    name: 'Async AI Search Visibility Audit for US Home Service Businesses', serviceType: 'Async, no-call AI search visibility audit',
+    areaServed: ['United States'], audience: 'US home service businesses',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'A no-call AI visibility audit, in writing', p: ['CryptoWebBuild offers a no-call, under-$150 AI visibility audit for US home service businesses. For $149, by email only, you get 20 buyer prompts tested and logged, a competitor mention and citation log, a website, Google Business Profile and schema audit, and a prioritized fix list — dated evidence of what ChatGPT, Gemini and Google AI currently say about you, and what to fix first. No call, no meeting, no sales pressure. The $149 is credited toward the $599 implementation within 14 days.'] },
+      { h: 'Who this async audit is for', p: ['US home service businesses whose customers ask AI who to call, and owners who would rather read dated evidence and a fix list than sit through a sales call. The audit checks which prompts name you, which name a competitor, and whether your phone, hours, service area and services agree everywhere AI looks. Trade-specific pages: AI visibility for HVAC companies, AI visibility for plumbers, and AI visibility for dentists. The broader offer, including implementation and monitoring, is on the GEO service page.'] },
+      { h: 'What you get for $149', ul: ['20 buyer prompts tested and logged, with dated answers.', 'Competitor mention and citation log — which competitors AI names instead of you, and where.', 'Website, Google Business Profile and schema audit for conflicting name, phone, hours, service area and services.', 'Prioritized fix list — quick wins separated from developer fixes.', 'Written report by email; the $149 is credited toward the $599 implementation within 14 days. See the labelled sample report for the format.'] },
+      { h: 'How the async process works', ul: ['Email your business name, website, city or service area and main services.', 'We test the 20 buyer prompts, log competitor mentions and citations, and audit your website, Google Business Profile and schema.', 'You receive the written report and prioritized fix list by email, and ask follow-up questions in writing.', 'Apply the fixes yourself, hand them to your developer, or have us implement them.'], p: ['A note on Bing: some AI answers draw on web indexes that include Bing, so the audit treats Bing-visible facts as part of the evidence. On our own site we practise the same basics — robots.txt allows Bingbot and the AI search crawlers, and the sitemap is published for search engines. CryptoWebBuild is run by Shagar Ahmed; public profiles are linked from the about page so you can check who is behind the report before you pay.'] },
+      PRICING_SECTION,
+    ],
+    faq: [
+      ['What is an async AI search visibility audit?', 'It is a written audit of what ChatGPT, Gemini and Google AI say about your business, delivered entirely by email with no call or meeting. CryptoWebBuild tests and logs 20 buyer prompts for your city and services, records which competitors AI mentions or cites instead of you, audits your website, Google Business Profile and schema for conflicting facts, and sends a prioritized fix list.'],
+      ['How much does it cost?', 'The audit is $149. The $149 is credited toward the $599 implementation if you proceed within 14 days. Implementation is $599 for one location, the deep package is $999, and monitoring retests are $149 per month.'],
+      ['Which home service businesses is this for?', 'US home service businesses whose customers ask AI who to call. It fits owners who would rather read dated evidence and a fix list than sit through a sales call.'],
+      ['Do I need a call or a meeting?', 'No. Everything is asynchronous and in writing: you email your business name, website, city or service area and main services, and you receive the written report by email.'],
+      ['Why does Bing matter for AI visibility?', 'Some AI answers draw on web indexes that include Bing, so facts that are wrong or missing in Bing-visible sources can surface in AI answers too. The audit checks the same name, phone, hours, service area and services across sources and flags conflicts.'],
+      ['Can you guarantee AI will recommend my business?', 'No. Nobody can honestly guarantee AI citations, rankings, traffic or revenue, because AI answers change constantly. What you get is dated evidence and the concrete fixes most likely to improve your visibility.'],
+    ],
+    links: [['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/services/ai-visibility-for-hvac', 'AI visibility for HVAC companies'], ['/services/ai-visibility-for-plumbers', 'AI visibility for plumbers'], ['/services/ai-visibility-for-dentists', 'AI visibility for dentists'], ['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/pricing', 'Pricing'], ['/blog/geo-audit-cost-what-you-get', 'GEO audit: what it costs and what you get']],
+  },
+  '/tools/ai-visibility-checker': {
+    name: 'Free AI Visibility Checker for Local Businesses', serviceType: 'Free AI visibility prompt checker',
+    areaServed: ['Worldwide'], audience: 'Local service businesses', app: true,
+    offers: [
+      { name: 'AI Visibility Checker', price: '0', description: 'Free, no signup: generate 20 buyer prompts and test them in ChatGPT and Gemini.' },
+      { name: 'GEO Diagnostic', price: '149', description: 'Written, email-only diagnostic with competitor log and prioritized fixes. Credited toward the $599 implementation within 14 days.' },
+    ],
+    sections: [
+      { h: 'Check whether AI names your business — free', p: ['When a homeowner asks ChatGPT or Gemini for help, does it name your business or your competitor? Enter your business name, city and service; this free tool builds 20 buyer prompts, opens each in ChatGPT or Gemini, and lets you tick whether your business was mentioned. No signup, no call, and nothing you type is sent anywhere — it runs in your browser.'] },
+      { h: 'How the 20 prompts work', p: ['The prompts mirror how customers actually ask: best-in-town, near-me today, emergency and open-now, best reviews, price and fair pricing, recommendations for a homeowner, older homes, comparison questions, and who to call for a specific job. One prompt is luck; twenty buyer-style questions show a pattern. Your score is simply how many of the prompts you checked mentioned your business — a self-check, not a ranking and not a guarantee of anything.'] },
+      { h: 'What the checker does not do', p: ['It does not crawl your website, log competitor citations for you, or audit your Google Business Profile and schema. That is the paid $149 diagnostic: all 20 prompts logged with dated answers, competitor mentions recorded, website and profile checked, and a prioritized fix list in writing by email, credited toward the $599 implementation within 14 days. The labelled sample report shows what that report looks like.'] },
+      { h: 'By trade', p: ['Trade pages explain the prompts and mistakes for each industry: AI visibility for HVAC companies, AI visibility for plumbers, and AI visibility for dentists.'] },
+    ],
+    faq: [
+      ['Is this AI visibility checker really free?', 'Yes. It runs in your browser, needs no signup, and generates 20 buyer prompts you can test yourself in ChatGPT and Gemini.'],
+      ['Does this tool guarantee AI will recommend my business?', 'No. No one can guarantee an AI citation or recommendation. This checker only shows whether your business is mentioned for these prompts today.'],
+      ['Why 20 prompts?', 'One prompt is luck. Twenty buyer-style questions — emergency, price, reviews, near-me, best-in-town — show a pattern.'],
+      ['What is the $149 audit?', 'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, with a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days.'],
+    ],
+    links: [['/services/ai-visibility-for-hvac', 'AI visibility for HVAC companies'], ['/services/ai-visibility-for-plumbers', 'AI visibility for plumbers'], ['/services/ai-visibility-for-dentists', 'AI visibility for dentists'], ['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/pricing', 'Pricing']],
+  },
+  '/pricing': {
+    name: 'CryptoWebBuild Pricing', serviceType: 'Web engineering and GEO pricing',
+    areaServed: ['Worldwide', 'Bangladesh', 'United States'], audience: 'Local service businesses and online stores',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'Price it before you talk to me', p: ['Module prices in USD and BDT. This is an estimate; it becomes a fixed quote after written scope confirmation by email — no call needed. The final 50% is only due after you test the staging build on your own device.'] },
+      { h: 'Module prices (USD / BDT)', ul: ['Next.js storefront / web app — $450 (BDT 54,000)', '1-click checkout (Stripe, bKash, Nagad, COD) — $250 (BDT 30,000)', 'Python / Django REST API and PostgreSQL — $400 (BDT 48,000)', 'Technical SEO and AI Search (GEO) diagnostic — $149 (BDT 18,000)', 'WhatsApp and web order automation — $300 (BDT 36,000)', 'Single landing page with contact form — $350–550 (BDT 42,000–66,000)'] },
+      { h: 'GEO / AI search visibility pricing', p: ['For local service businesses: a written diagnostic of what ChatGPT, Gemini and Google AI say about you — 20 buyer prompts logged, competitor citation log, website/GBP/schema audit and a prioritized fix list, by email with no call. GEO Diagnostic $149, credited toward the $599 implementation within 14 days. GEO Implementation $599, one location, up to 10 priority pages. GEO Deep + Monitoring Start $999, up to 40 prompts and 20 pages. GEO Monitoring $149/month, monthly retest, cancel anytime. No guarantee of citations, rankings, traffic or revenue.'] },
+    ],
+    faq: [
+      ['Is this a fixed price or an estimate?', 'The module prices are fixed. The total is an estimate until we confirm scope in writing by email, after which it becomes a written fixed quote. Nothing is added later without your approval in writing.'],
+      ['What does the first 50% cover?', 'Design direction, build, checkout or backend work, and the staging deployment — the work up to the point where you can click through the real system on a private URL.'],
+      ['When is the final 50% due?', 'After you test the staging build on your own device: pages, forms, payments, and the admin screens you will actually use.'],
+      ['Can I add modules later?', 'Yes. Each module is priced separately, so adding technical SEO to a live storefront later costs the same as adding it at the start.'],
+      ['Do you charge for hosting or maintenance?', 'No. Hosting runs on your own Cloudflare or Vercel account. Optional maintenance is a separate monthly arrangement you can cancel.'],
+      ['What if I only need one page?', 'A single landing page with a contact form is USD 350 to 550 (BDT 42,000 to 66,000) depending on copy and imagery.'],
+    ],
+    links: [['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/services/async-ai-search-visibility-audit', 'Async AI search visibility audit'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/contact', 'Contact']],
+  },
+  '/geo-sample-report': {
+    name: 'Sample GEO Diagnostic Report', serviceType: 'Labelled sample GEO diagnostic',
+    areaServed: ['Worldwide'], audience: 'Local service businesses',
+    offers: GEO_OFFERS,
+    sections: [
+      { h: 'A labelled sample — not a client result', p: ['This sample GEO diagnostic was built from public evidence only. No business was contacted, and it claims no citation, ranking, traffic or revenue result. It exists so you can see the structure and honesty standard of the paid $149 diagnostic before you pay: entity ambiguity, hours conflicts, buyer-prompt test design, and prioritized fixes, each labelled with what was verified and what was not.'] },
+      { h: 'What the sample shows', ul: ['Executive summary with the main visibility risk stated plainly.', 'Method and limits: what was inspected, and what was explicitly not verified.', 'Findings: name variants, addresses, phone numbers, hours conflicts, service-page structure.', 'Buyer prompts to test, with the fields a paid diagnostic logs for each answer.', 'Prioritized fixes, separated into quick wins and developer work.'] },
+      { h: 'From sample to your diagnostic', p: ['The paid diagnostic runs the same method on your business: 20 buyer prompts tested and logged with dated answers, competitor mentions recorded, website, Google Business Profile and schema audited, and a prioritized fix list by email. It costs $149, credited toward the $599 implementation within 14 days. Implementation is $599, the deep package $999, and monitoring $149/month. No guarantee of AI citations or rankings.'] },
+    ],
+    faq: [
+      ['Is this a real client report?', 'No. It is a labelled sample built from public evidence only, and no business was contacted. It shows format and method, not results.'],
+      ['What does the paid $149 diagnostic add?', 'Dated prompt answers for your business and town, a competitor mention/citation log, a website, Google Business Profile and schema audit, and a prioritized fix list in writing by email.'],
+      ['Can you guarantee AI will recommend my business?', 'No. Nobody can honestly guarantee AI citations, rankings, traffic or revenue. The diagnostic gives dated evidence and concrete fixes.'],
+    ],
+    links: [['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/services/async-ai-search-visibility-audit', 'Async AI search visibility audit'], ['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/pricing', 'Pricing'], ['/contact', 'Contact']],
+  },
+};
+const FAQ_PAGE = {
+  sections: [
+    { h: 'AI visibility (GEO) and pricing', p: ['The $149 AI Visibility Diagnostic is a written, email-only report: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, and a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days. Implementation is $599, the deep package is $999, and monitoring is $149/month. No one can guarantee AI citations, rankings, traffic or revenue. Start free with the AI Visibility Checker, or read the labelled sample report.'] },
+    { h: 'Websites, e-commerce and technical SEO', p: ['Custom React, Next.js and Python/Django builds avoid plugin bloat and are built for strong PageSpeed scores, crawlable HTML and structured data that matches the visible page. For Bangladeshi and F-Commerce brands we integrate bKash, Nagad, SSLCommerz, Steadfast, Pathao and RedX with server-side Meta Conversion API tracking; for global brands, Stripe, PayPal and wallet payments.'] },
+    { h: 'AI agents and automation', p: ['RAG agents are trained on your catalog, SOPs or documents with access controls, and can be deployed on your website, WhatsApp Business, Messenger, Telegram or Discord to answer questions, look up orders and qualify leads. Answers are only as good as the source material you provide, which is why the scope is confirmed in writing first.'] },
+    { h: 'Agreements, ownership and 50/50 terms', p: ['For qualified projects we deliver a 48-hour staging prototype so you can test the UI or AI flow early. Terms are 50% upfront to start, and the final 50% only after you verify the live system in a real test. On final payment you receive the GitHub repository, source code, database schemas and deployment keys — no vendor lock-in.'] },
+  ],
+  faq: [
+    ['How much does the AI Visibility Diagnostic cost?', 'It is $149, credited toward the $599 implementation within 14 days. Implementation is $599, the deep package is $999, and monitoring is $149/month.'],
+    ['Can you guarantee AI will recommend my business?', 'No. Nobody can honestly guarantee AI citations, rankings, traffic or revenue. The diagnostic gives dated evidence of what AI says today and what to fix first.'],
+    ['Why choose custom Next.js or Django over WordPress or Shopify?', 'Custom builds avoid dozens of third-party plugins, keep pages crawlable and fast, and match your exact checkout and business logic. The right choice depends on your store and budget, and is confirmed in the written scope.'],
+    ['Can you integrate payment gateways and courier APIs?', 'Yes. bKash, Nagad, SSLCommerz, Steadfast, Pathao and RedX for Bangladesh; Stripe, PayPal and Solana/EVM wallets for global brands.'],
+    ['How does the 48-hour prototype and 50/50 policy work?', 'You test a staging prototype early, pay 50% upfront to start the build, and pay the final 50% only after verifying the live system yourself.'],
+    ['Do I own the source code?', 'Yes. On final payment you receive the repository, source code, database schemas and deployment keys, with no vendor lock-in.'],
+  ],
+  links: [['/tools/ai-visibility-checker', 'Free AI Visibility Checker'], ['/services/geo-ai-search-visibility', 'GEO / AI search visibility service'], ['/geo-sample-report', 'Sample GEO report (labelled sample, not a client result)'], ['/pricing', 'Pricing'], ['/contact', 'Contact'], ['mailto:hello@cryptowebbuild.com', 'hello@cryptowebbuild.com']],
+};
+function renderSections(sections) {
+  return sections.map((s) => {
+    const parts = [`<h2 class="font-display text-2xl font-bold text-slate-900 dark:text-white mt-10">${escapeHtml(s.h)}</h2>`];
+    (s.p || []).forEach((para) => parts.push(`<p class="text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(para)}</p>`));
+    if (s.ul && s.ul.length) parts.push(`<ul class="list-disc pl-6 space-y-2 text-slate-600 dark:text-slate-300">${s.ul.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`);
+    return parts.join('\n            ');
+  }).join('\n            ');
+}
+function renderFaqBlock(faq) {
+  return `<h2 class="font-display text-2xl font-bold text-slate-900 dark:text-white mt-10">Questions</h2>\n            ${faq.map(([q, a]) => `<h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mt-6">${escapeHtml(q)}</h3>\n            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(a)}</p>`).join('\n            ')}`;
+}
+function renderMoneyPage(route) {
+  const page = MONEY_PAGES[route];
+  if (!page) return '';
+  return `\n        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">\n            ${renderSections(page.sections)}\n            ${renderFaqBlock(page.faq)}\n            <p class="text-sm pt-4">${page.links.map(([href, label]) => `<a href="${href}" class="font-bold underline">${escapeHtml(label)}</a>`).join(' · ')}</p>\n            <p class="text-sm">By email, no call: <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">hello@cryptowebbuild.com</a> · <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a></p>\n        </section>`;
+}
+function renderFaqPage() {
+  return `\n        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">\n            ${renderSections(FAQ_PAGE.sections)}\n            ${renderFaqBlock(FAQ_PAGE.faq)}\n            <p class="text-sm pt-4">${FAQ_PAGE.links.map(([href, label]) => `<a href="${href}" class="font-bold underline">${escapeHtml(label)}</a>`).join(' · ')}</p>\n        </section>`;
+}
+function faqPageEntity(canonicalUrl, faq) {
+  return {
+    '@type': 'FAQPage',
+    '@id': `${canonicalUrl}#faq`,
+    mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
+  };
+}
+function offerEntities(page, canonicalUrl) {
+  return page.offers.map((o) => ({
+    '@type': 'Offer', name: o.name, price: o.price, priceCurrency: 'USD',
+    description: o.description, url: canonicalUrl,
+    itemOffered: { '@type': 'Service', name: o.name },
+  }));
+}
+
 const runSSG = () => {
   if (!fs.existsSync(DIST_DIR)) {
     console.error('❌ dist directory not found. Please run vite build first.');
@@ -494,17 +732,15 @@ const runSSG = () => {
       h1: 'Sub-Second Web & Full-Stack Engineering Studio',
     };
 
-    // Ensure title <= 60 chars
-    let pageTitle = meta.title;
-    if (pageTitle.length > 60) {
-      pageTitle = pageTitle.substring(0, 57) + '...';
-    }
-
-    // Ensure description is 120-155 chars
+    // Keep authored titles complete; search engines truncate visually.
+    // Never cut a title or description mid-word.
+    const pageTitle = meta.title;
+    const fullDesc = meta.description;
     let pageDesc = meta.description;
-    const fullDesc = pageDesc;
     if (pageDesc.length > 155) {
-      pageDesc = pageDesc.substring(0, 152) + '...';
+      const cut = pageDesc.slice(0, 154);
+      const lastSpace = cut.lastIndexOf(' ');
+      pageDesc = `${cut.slice(0, lastSpace > 100 ? lastSpace : 154).replace(/[\s,;:—-]+$/, '')}…`;
     }
 
     const canonicalUrl = `${BASE_URL}${route === '/' ? '/' : route}`;
@@ -528,10 +764,10 @@ const runSSG = () => {
           </ul>
         </section>`;
     } else if (isBlogPost && blogPosts.length > 1) {
-      const relatedPosts = [];
-      for (let offset = 1; offset <= Math.min(4, blogPosts.length - 1); offset++) {
-        relatedPosts.push(blogPosts[(currentPostIndex + offset) % blogPosts.length]);
-      }
+      const current = blogPosts[currentPostIndex];
+      const sameCategory = blogPosts.filter((p, i) => i !== currentPostIndex && p.category === current.category);
+      const others = blogPosts.filter((p, i) => i !== currentPostIndex && p.category !== current.category);
+      const relatedPosts = [...sameCategory, ...others].slice(0, 4);
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Related Engineering Guides</h2>
@@ -540,32 +776,22 @@ const runSSG = () => {
             <li><a href="/blog" class="font-bold hover:underline">Browse All ${blogPosts.length} Engineering Articles →</a></li>
           </ul>
         </section>`;
-    } else if (route === '/services/geo-ai-search-visibility' || route === '/services/async-ai-search-visibility-audit' || route === '/pricing' || route === '/geo-sample-report' || route === '/tools/ai-visibility-checker' || route === '/services/ai-visibility-for-hvac' || route === '/services/ai-visibility-for-plumbers' || route === '/services/ai-visibility-for-dentists') {
-      extraLinksSection = `
-        <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
-          <h2 class="text-lg font-bold text-slate-900 dark:text-white">GEO / AI Search Visibility — pricing</h2>
-          <ul class="space-y-2 text-sm">
-            <li><strong>GEO Diagnostic — $149</strong> (credited toward implementation within 14 days): 20 buyer prompts logged, competitor mention/citation log, website/Google Business Profile/schema audit, prioritized fix list.</li>
-            <li><strong>GEO Implementation — $599</strong>: one location, up to 10 priority pages.</li>
-            <li><strong>GEO Deep + Monitoring Start — $999</strong>: up to 40 prompts, up to 20 priority pages.</li>
-            <li><strong>GEO Monitoring — $149/month</strong>: monthly retest, cancel anytime.</li>
-          </ul>
-          <p class="text-sm">Website module prices: Next.js storefront/web app $450 (BDT 54,000), 1-click checkout $250 (BDT 30,000), Django API $400 (BDT 48,000), technical SEO and GEO $200 (BDT 24,000), WhatsApp automation $300 (BDT 36,000), single landing page $350-550 (BDT 42,000-66,000). Estimate until scope is confirmed in writing.</p>
-          <p class="text-sm">No call needed — everything by email: <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a>. No guarantee of AI citations, rankings, traffic or revenue.</p>
-          <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/services/geo-ai-search-visibility" class="font-bold underline">GEO service page</a> · <a href="/geo-sample-report" class="font-bold underline">Sample GEO report (labelled sample, not a client result)</a> · <a href="/pricing" class="font-bold underline">Pricing</a></p>
-        </section>`;
-    } else if (route === '/about' || route === '/faq' || route === '/contact') {
+    } else if (MONEY_PAGES[route]) {
+      extraLinksSection = renderMoneyPage(route);
+    } else if (route === '/faq') {
+      extraLinksSection = renderFaqPage();
+    } else if (route === '/about' || route === '/contact') {
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 space-y-4">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">How working with CryptoWebBuild works</h2>
-          <p class="text-sm">CryptoWebBuild is run by Shagar Ahmed. The $149 AI Visibility Diagnostic for local service businesses is written and delivered by email, no call: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, prioritized fix list, credited toward implementation within 14 days. No guarantee of AI citations, rankings, traffic or revenue.</p>
-          <p class="text-sm">Start free with the <a href="/tools/ai-visibility-checker" class="font-bold underline">free AI Visibility Checker</a>, read the <a href="/geo-sample-report" class="font-bold underline">labelled sample report</a> (sample, not a client result), or email <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">AUDIT to hello@cryptowebbuild.com</a>. Website builds: written scope by email, staging build to test on your own device, final 50% only after testing, repository handover at launch.</p>
-          <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/pricing" class="font-bold underline">Pricing</a> · <a href="/contact" class="font-bold underline">Contact</a></p>
+          <p class="text-sm">CryptoWebBuild is run by Shagar Ahmed. The $149 AI Visibility Diagnostic for local service businesses is written and delivered by email, no call: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, prioritized fix list, credited toward the $599 implementation within 14 days. Implementation $599, deep package $999, monitoring $149/month. No guarantee of AI citations, rankings, traffic or revenue.</p>
+          <p class="text-sm">Start free with the <a href="/tools/ai-visibility-checker" class="font-bold underline">free AI Visibility Checker</a>, read the <a href="/geo-sample-report" class="font-bold underline">labelled sample report</a> (sample, not a client result), email <a href="mailto:hello@cryptowebbuild.com?subject=AUDIT" class="font-bold underline">AUDIT to hello@cryptowebbuild.com</a>, or message <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp 01999-520514</a>. Website builds: written scope by email, staging build to test on your own device, final 50% only after testing, repository handover at launch.</p>
+          <p class="text-sm"><a href="/services/async-ai-search-visibility-audit" class="font-bold underline">Async AI visibility audit for US home services</a> · <a href="/pricing" class="font-bold underline">Pricing</a> · <a href="/contact" class="font-bold underline">Contact</a> · <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a></p>
         </section>`;
     } else if (route === '/projects') {
       extraLinksSection = `
         <section class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10">
-          <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Verified Production Case Studies</h2>
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Projects, samples and own products — labelled (no client results claimed where stated)</h2>
           <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm">
             ${CASE_STUDY_LINKS.map((c) => `<li><a href="${c.href}" class="text-indigo-600 dark:text-indigo-400 hover:underline">${escapeHtml(c.label)}</a></li>`).join('\n            ')}
           </ul>
@@ -584,21 +810,21 @@ const runSSG = () => {
             <h3 class="font-bold">SEO that brings clients</h3>
             <p class="text-sm">Local SEO and Google visibility: service pages that match what customers search, Google Business Profile consistency, reviews and local signals, technical fixes. We sell visibility and calls, not reports. <a href="/services" class="font-bold underline">Explore services</a></p>
             <h3 class="font-bold">AI visibility (GEO)</h3>
-            <p class="text-sm">We check whether ChatGPT, Gemini and Perplexity can find and recommend your business, then fix the blockers: crawler access, llms.txt, structured data, and answer-ready content. Start with the $149 AI Visibility Diagnostic, credited toward implementation. <a href="/services/geo-ai-search-visibility" class="font-bold underline">AI search visibility service</a></p>
+            <p class="text-sm">We check whether ChatGPT, Gemini and Perplexity can find and recommend your business, then fix the blockers: crawler access, llms.txt, structured data, and answer-ready content. Start with the $149 AI Visibility Diagnostic, credited toward the $599 implementation. By trade: <a href="/services/ai-visibility-for-hvac" class="font-bold underline">HVAC</a>, <a href="/services/ai-visibility-for-plumbers" class="font-bold underline">plumbers</a>, <a href="/services/ai-visibility-for-dentists" class="font-bold underline">dentists</a>. <a href="/services/geo-ai-search-visibility" class="font-bold underline">AI search visibility service</a></p>
             <h3 class="font-bold">Websites &amp; fixes</h3>
             <p class="text-sm">Fast, mobile-first websites for local businesses, and repair of existing sites: speed, broken pages, wrong information, contact forms that lose leads. <a href="/contact" class="font-bold underline">Talk about your website</a></p>
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Check your site free, in one minute</h2>
-            <p class="text-sm">We built free tools so you can see the problems yourself before paying anyone: the Free Website Audit Tool (29 real checks on your homepage — SEO, technical health and AI visibility), the AI Visibility Checker (20 buyer questions to test in ChatGPT and Gemini), and 50+ free tools on tools.cryptowebbuild.com. No signup. The same checks we run for clients.</p>
-            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free website audit</a> · <a href="/tools/ai-visibility-checker" class="font-bold underline">Free AI Visibility Checker</a></p>
-            <img src="/og-default.png" alt="Free website audit tool report showing SEO and AI visibility scores for a local business website" loading="lazy" />
+            <p class="text-sm">We built free tools so you can see the problems yourself before paying anyone: the free guided website self-audit (answer plain questions about your homepage — it does not crawl your site), the AI Visibility Checker (20 buyer questions to test in ChatGPT and Gemini), and 56 free tools on tools.cryptowebbuild.com. No signup.</p>
+            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free guided self-audit</a> · <a href="/tools/ai-visibility-checker" class="font-bold underline">Free AI Visibility Checker</a></p>
+            <img src="/og-default.png" alt="CryptoWebBuild free tools for checking website SEO and AI visibility" loading="lazy" />
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Simple process, everything in writing</h2>
             <ol class="space-y-2 text-sm">
               <li><strong>1. Free check</strong> — Run the audit tool or message us your website on WhatsApp.</li>
-              <li><strong>2. Written diagnosis</strong> — You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited if you continue.</li>
+              <li><strong>2. Written diagnosis</strong> — You get the evidence: what is broken, what it costs you, what we fix first. For AI visibility, the $149 diagnostic goes deeper and is credited toward the $599 implementation if you continue within 14 days.</li>
               <li><strong>3. Fix &amp; build</strong> — We implement in priority order and show before/after proof.</li>
               <li><strong>4. Measure</strong> — Rankings, calls and AI mentions tracked; you see what changed. No lock-in, no calls required — everything by email or WhatsApp.</li>
             </ol>
@@ -610,12 +836,12 @@ const runSSG = () => {
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Who is behind CryptoWebBuild?</h2>
-            <p class="text-sm">CryptoWebBuild is led by Shagar Ahmed, founder and lead engineer. We build our own tools in public — the audit engine, AI visibility checker and 50+ free utilities — and use the same systems on client sites. Honest limits: we do not guarantee rankings or AI recommendations, because nobody controls Google or ChatGPT. What we guarantee is evidence, clear prices, and work you can verify.</p>
+            <p class="text-sm">CryptoWebBuild is led by Shagar Ahmed, founder and lead engineer. We build our own tools in public — the AI visibility checker and 56 free utilities — and use the same systems on client sites. Honest limits: we do not guarantee rankings or AI recommendations, because nobody controls Google or ChatGPT. What we guarantee is evidence, clear prices, and work you can verify.</p>
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Frequently asked questions</h2>
             <h3 class="font-bold">How much does it cost?</h3>
-            <p class="text-sm">The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.</p>
+            <p class="text-sm">The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward the $599 implementation if you proceed within 14 days. Website and SEO work is quoted in writing after diagnosis — no surprise bills.</p>
             <h3 class="font-bold">Do I need a call?</h3>
             <p class="text-sm">No. Everything runs by email or WhatsApp, with written evidence at each step.</p>
             <h3 class="font-bold">Can you guarantee first place on Google or ChatGPT?</h3>
@@ -629,8 +855,8 @@ const runSSG = () => {
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">See what your website is losing</h2>
-            <p class="text-sm">Run the free audit, or send your website on WhatsApp and we will reply with the top issues we find. <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a> · WhatsApp +880 1618-138820</p>
-            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free website audit</a> · <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp us</a></p>
+            <p class="text-sm">Run the free audit, or send your website on WhatsApp and we will reply with the top issues we find. <a href="mailto:hello@cryptowebbuild.com" class="font-bold underline">hello@cryptowebbuild.com</a> · WhatsApp +880 1999-520514</p>
+            <p class="text-sm"><a href="https://tools.cryptowebbuild.com/website-audit-checker/" class="font-bold underline">Run the free guided self-audit</a> · <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp us</a></p>
           </div>
           <div>
             <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Core Engineering Tracks</h2>
@@ -712,7 +938,7 @@ const crawlableShell = `
             </p>
             ${articleBlocksHtml}
             <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap gap-4 text-xs">
-              <a href="https://wa.me/8801618138820" class="font-bold underline">WhatsApp: 01618-138820</a>
+              <a href="https://wa.me/8801999520514" class="font-bold underline">WhatsApp: 01999-520514</a>
               <span>·</span>
               <a href="/services/geo-ai-search-visibility" class="font-bold underline">$149 GEO Diagnostic — by email, no call</a>
               <span>·</span>
@@ -775,17 +1001,39 @@ const crawlableShell = `
       /<meta\s+property="og:url"\s+content=".*?"\s*\/?>/i,
       `<meta property="og:url" content="${canonicalUrl}" />`
     );
-    // Per-page share image: blog posts use their own cover, not the generic default
-    if (meta.image) {
-      const ogImage = escapeHtml(meta.image);
-      const ogType = meta.image.endsWith('.png') ? 'image/png' : 'image/webp';
+    // Per-page share image + og:type. Dimensions/type must match the real file:
+    // og-default.png is 1200x630 PNG; local blog covers are 1600x900 WebP;
+    // Pexels covers are requested at 1200x630 JPEG; justimagine hero is 1600x1000 WebP.
+    const isCaseRoute = CASE_STUDY_LINKS.some((c) => c.href === route);
+    const ogTypeValue = isBlogPost || isCaseRoute ? 'article' : 'website';
+    routeHtml = routeHtml.replace(
+      /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i,
+      `<meta property="og:type" content="${ogTypeValue}" />`
+    );
+    {
+      const img = meta.image || `${BASE_URL}/og-default.png?v=20261217`;
+      let imgType = 'image/png'; let imgW = '1200'; let imgH = '630';
+      if (img.includes('images.pexels.com')) { imgType = 'image/jpeg'; imgW = '1200'; imgH = '630'; }
+      else if (img.includes('/blog/covers/')) { imgType = 'image/webp'; imgW = '1600'; imgH = '900'; }
+      else if (img.includes('justimagine-hero')) { imgType = 'image/webp'; imgW = '1600'; imgH = '1000'; }
+      else if (/\.webp($|\?)/.test(img)) { imgType = 'image/webp'; imgW = '1200'; imgH = '630'; }
+      const ogImage = escapeHtml(img);
       routeHtml = routeHtml
         .replace(/<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image" content="${ogImage}" />`)
-        .replace(/<meta\s+property="og:image:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:type" content="${ogType}" />`)
-        .replace(/<meta\s+property="og:image:width"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:width" content="1200" />`)
-        .replace(/<meta\s+property="og:image:height"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:height" content="675" />`)
+        .replace(/<meta\s+property="og:image:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:type" content="${imgType}" />`)
+        .replace(/<meta\s+property="og:image:width"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:width" content="${imgW}" />`)
+        .replace(/<meta\s+property="og:image:height"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:height" content="${imgH}" />`)
         .replace(/<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${safeTitle}" />`)
         .replace(/<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image" content="${ogImage}" />`);
+    }
+    if (ogTypeValue === 'article') {
+      const published = isBlogPost && matchedPost ? toIsoDate(matchedPost.date) : route === '/justimagine' ? '2026-11-21' : null;
+      const articleTags = [
+        published ? `<meta property="article:published_time" content="${published}" />` : '',
+        published ? `<meta property="article:modified_time" content="${published}" />` : '',
+        '<meta property="article:author" content="Shagar Ahmed" />',
+      ].filter(Boolean).join('\n  ');
+      routeHtml = routeHtml.replace(/<\/head>/i, `  ${articleTags}\n</head>`);
     }
 
     // Inject static crawlable shell inside #root
@@ -858,11 +1106,11 @@ const crawlableShell = `
           '@id': orgId,
           name: 'CryptoWebBuild',
           url: `${BASE_URL}/`,
-          logo: `${BASE_URL}/hero-avatar.webp`,
-          image: `${BASE_URL}/hero-avatar.webp`,
+          logo: `${BASE_URL}/favicon.svg`,
+          image: `${BASE_URL}/og-default.png`,
           founder: { '@id': personId },
           email: 'hello@cryptowebbuild.com',
-          telephone: '+8801618138820',
+          telephone: '+8801999520514',
           priceRange: '$$$',
           areaServed: ['Worldwide', 'Bangladesh', 'United States', 'United Kingdom', 'United Arab Emirates'],
           sameAs: [
@@ -976,13 +1224,34 @@ const crawlableShell = `
         };
       }
 
+      const moneyPage = MONEY_PAGES[route];
+      if (moneyPage) {
+        pageEntity = {
+          '@type': moneyPage.app ? 'WebApplication' : 'Service',
+          '@id': `${canonicalUrl}#service`,
+          name: moneyPage.name,
+          serviceType: moneyPage.serviceType,
+          description: pageDesc,
+          url: canonicalUrl,
+          provider: { '@id': orgId },
+          areaServed: moneyPage.areaServed,
+          audience: { '@type': 'BusinessAudience', audienceType: moneyPage.audience },
+          offers: offerEntities(moneyPage, canonicalUrl),
+        };
+        if (moneyPage.app) {
+          pageEntity.applicationCategory = 'BusinessApplication';
+          pageEntity.operatingSystem = 'Any';
+        }
+      }
       const graph = [...baseEntities, pageEntity];
+      if (moneyPage) graph.push(faqPageEntity(canonicalUrl, moneyPage.faq));
+      if (route === '/faq') graph.push(faqPageEntity(canonicalUrl, FAQ_PAGE.faq));
       if (route === '/') {
         graph.push({
           '@type': 'FAQPage',
           '@id': `${canonicalUrl}#faq`,
           mainEntity: [
-            ['How much does CryptoWebBuild cost?', 'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward implementation if you continue within 14 days. Website and SEO work is quoted in writing after diagnosis.'],
+            ['How much does CryptoWebBuild cost?', 'The free audit tool costs nothing. The AI Visibility Diagnostic is $149, credited toward the $599 implementation if you proceed within 14 days. Website and SEO work is quoted in writing after diagnosis.'],
             ['Do I need a call?', 'No. Everything runs by email or WhatsApp, with written evidence at each step.'],
             ['Can you guarantee first place on Google or ChatGPT?', 'No. We fix the proven blockers and measure the change honestly.'],
             ['Can you fix my existing website instead of rebuilding?', 'Usually yes. Most sites lose clients from fixable issues: speed, missing pages, wrong hours, blocked AI crawlers.'],

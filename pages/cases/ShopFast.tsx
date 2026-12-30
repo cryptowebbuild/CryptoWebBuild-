@@ -33,7 +33,7 @@ const ShopFast: React.FC = () => {
     <div className="container mx-auto px-6 ">
       <SEO 
         title="Headless E-commerce Developer | ShopFast Case Study"
-        description="See how we achieved sub-1s load times and 100/100 performance scores for a fashion brand using Headless React architecture."
+        description="See how we achieved sub-1s load times and strong performance scores for a fashion brand using Headless React architecture."
         keywords={['Headless E-commerce Developer', 'Next.js E-commerce', 'High Performance Online Store', 'Static Site E-commerce', 'Stripe Integration React']}
         type="article"
         publishedTime="2025-10-20"
@@ -105,7 +105,7 @@ const ShopFast: React.FC = () => {
                 We utilized client-side routing. When a user clicks from "Home" to a "Product Page", the browser only fetches the new data (text/image), not the entire page layout. This makes navigation feel <strong>instant</strong>, like a native mobile app.
             </p>
             <p>
-                This resulted in a <strong>100/100 Performance Score</strong> on Core Web Vitals, a direct ranking factor for Google SEO.
+                This resulted in a <strong>strong performance score</strong> on Core Web Vitals, a direct ranking factor for Google SEO.
             </p>
           </div>
 

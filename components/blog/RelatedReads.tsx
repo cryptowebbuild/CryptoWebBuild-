@@ -85,7 +85,7 @@ const RelatedReads: React.FC<RelatedReadsProps> = ({ currentSlug, keywords = [],
           >
             <div className="aspect-[16/9] overflow-hidden bg-gray-100 dark:bg-[#020617]">
               <img
-                src={post.image.startsWith('/blog/covers/') ? post.image.replace('.webp', '-800.webp') : post.image}
+                src={post.image}
                 alt={post.title}
                 width={800}
                 height={450}

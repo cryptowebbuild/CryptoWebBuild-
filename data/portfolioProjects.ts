@@ -60,7 +60,7 @@ export const portfolioProjects: PortfolioProject[] = [
     problemSolved: 'Replaced 4-hour manual Messenger response delays with instant self-serve variant selection and automated WhatsApp checkout dispatch.',
     tech: ['React', 'Dynamic Variant Engine', 'WhatsApp Order API', 'PostgreSQL', 'Tailwind CSS'],
     caseStudyPath: '/auracommerce',
-    liveUrl: 'https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20want%20to%20see%20the%20live%20demo%20of%20Edel%20Bangladesh%20%26%20Fuler%20Dokan%201-Click%20F-Commerce%20Engine.',
+    liveUrl: 'https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20want%20to%20see%20the%20live%20demo%20of%20Edel%20Bangladesh%20%26%20Fuler%20Dokan%201-Click%20F-Commerce%20Engine.',
     secondaryLiveUrl: '/auracommerce',
     secondaryLiveLabel: 'Inspect Funnel Architecture',
     image: '/projects/auracommerce.webp',

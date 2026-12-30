@@ -102,7 +102,7 @@ const SEO: React.FC<SEOProps> = ({
         "https://medium.com/@cryptowebbuild",
         "https://clutch.co/profile/cryptowebbuild",
         "https://www.fiverr.com/shagar_ahmed",
-        "https://wa.me/8801618138820"
+        "https://wa.me/8801999520514"
       ]
     };
 
@@ -125,7 +125,7 @@ const SEO: React.FC<SEOProps> = ({
               "url": `${siteUrl}/hero-avatar.webp`
             },
             "priceRange": "$$-$$$",
-            "telephone": "+8801618138820",
+            "telephone": "+8801999520514",
             "email": "hello@cryptowebbuild.com",
             "address": {
               "@type": "PostalAddress",
@@ -158,13 +158,13 @@ const SEO: React.FC<SEOProps> = ({
               "https://www.youtube.com/@cryptowebbuildYT",
               "https://medium.com/@cryptowebbuild",
               "https://clutch.co/profile/cryptowebbuild",
-              "https://wa.me/8801618138820"
+              "https://wa.me/8801999520514"
             ],
             "contactPoint": [
               {
                 "@type": "ContactPoint",
                 "contactType": "sales",
-                "telephone": "+8801618138820",
+                "telephone": "+8801999520514",
                 "email": "hello@cryptowebbuild.com",
                 "availableLanguage": ["English", "Bengali"]
               }
@@ -181,7 +181,7 @@ const SEO: React.FC<SEOProps> = ({
           },
           {
             "@type": "ItemList",
-            "name": "Verified Live Client Systems & Case Studies",
+            "name": "Projects, Samples and Own Products (labelled)",
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -236,7 +236,7 @@ const SEO: React.FC<SEOProps> = ({
           "name": "Full-Stack Web Engineering, Technical SEO & AI Automation Services",
           "itemListElement": [
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "High-Converting Web & Full-Stack Product Engineering (Python/Django, React, Next.js)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO & Sub-Second Speed Optimization (100/100 PageSpeed)" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO & Sub-Second Speed Optimization (strong PageSpeed scores)" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom AI Agents & Business Workflow Automation (RAG, WhatsApp, Telegram)" } }
           ]
         }
@@ -374,9 +374,9 @@ const SEO: React.FC<SEOProps> = ({
       <meta property="og:title" content={finalTitle} />
       <meta property="og:description" content={finalDescription} />
       <meta property="og:image" content={finalImage} />
-      <meta property="og:image:type" content={finalImage.endsWith('.png') ? 'image/png' : 'image/webp'} />
-      <meta property="og:image:width" content="1200" />
-      <meta property="og:image:height" content="630" />
+      <meta property="og:image:type" content={finalImage.includes('images.pexels.com') ? 'image/jpeg' : finalImage.includes('.png') ? 'image/png' : 'image/webp'} />
+      <meta property="og:image:width" content={finalImage.includes('/blog/covers/') || finalImage.includes('justimagine-hero') ? '1600' : '1200'} />
+      <meta property="og:image:height" content={finalImage.includes('/blog/covers/') ? '900' : finalImage.includes('justimagine-hero') ? '1000' : '630'} />
       <meta property="og:image:alt" content={finalTitle} />
       <meta property="og:locale" content="en_US" />
 

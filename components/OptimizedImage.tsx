@@ -27,10 +27,13 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
 
   let optimizedSrc = src;
   // Local blog covers ship a -800 variant: let small screens load the light file.
-  const localCover = src.match(/^(\/blog\/covers\/.+)\.webp$/);
+  // Strip an existing -800 suffix first so we never build -800-800.webp (404).
+  const coverBase = src.replace(/-800\.webp$/, '.webp');
+  const localCover = coverBase.match(/^(\/blog\/covers\/.+)\.webp$/);
   const srcSet = localCover
-    ? `${localCover[1]}-800.webp 800w, ${src} 1200w`
+    ? `${localCover[1]}-800.webp 800w, ${coverBase} 1600w`
     : undefined;
+  if (localCover) optimizedSrc = coverBase;
   if (src.includes('images.unsplash.com')) {
     try {
       const u = new URL(src);
@@ -63,7 +66,7 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
         <img
           src={optimizedSrc}
           srcSet={srcSet}
-          sizes={srcSet ? '(max-width: 768px) 100vw, 1200px' : undefined}
+          sizes={srcSet ? '(max-width: 768px) 100vw, 1024px' : undefined}
           alt={alt}
           width={width}
           height={height}

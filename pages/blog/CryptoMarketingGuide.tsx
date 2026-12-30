@@ -50,7 +50,7 @@ const CryptoMarketingGuide: React.FC = () => {
       </p>
 
       <p>
-        So, how do you grow a token in 2026? You don't use "Hype". You use <strong>Engineering</strong>. In this guide, I will show you the exact technical marketing stack I use for my clients to build $100M+ market cap projects without paying a single cent to a "Guru".
+        So, how do you grow a token in 2026? You don't use "Hype". You use <strong>Engineering</strong>. In this guide, I will show you the exact technical marketing stack I use for my clients to build credible token projects without paying a single cent to a "Guru".
       </p>
 
       {/* --- PART 1: THE STORY --- */}
@@ -107,7 +107,7 @@ const CryptoMarketingGuide: React.FC = () => {
       </p>
       
       <p>
-        If your website does not rank #1 for these terms, you are losing 50% of your potential buyers. Even worse, scammers will buy Google Ads on your keywords and redirect your investors to a drainer site.
+        If your website is hard to find for these terms, many potential buyers will never see it. Even worse, scammers will buy Google Ads on your keywords and redirect your investors to a drainer site.
       </p>
 
       <h3 className="text-2xl font-bold mt-8 mb-4 text-gray-800 dark:text-gray-100">The "Programmatic SEO" Strategy</h3>

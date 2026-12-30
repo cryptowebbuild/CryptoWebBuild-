@@ -382,7 +382,7 @@ const LocalBusinessSchemaMarkupGuide: React.FC = () => {
           GEO / AI search visibility diagnostic
         </Link>{' '}
         audits your schema alongside your website and Google Business Profile, tests 20 buyer prompts to see who
-        AI systems actually name, and returns a prioritized fix list — $149, credited toward implementation,
+        AI systems actually name, and returns a prioritized fix list — $149, credited toward the $599 implementation,
         everything by email, no call needed. Implementation ($599 one location) includes correct LocalBusiness,
         Service and FAQ schema matched to your visible content. See the format in our{' '}
         <Link to="/geo-sample-report" className={linkClass}>

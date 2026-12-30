@@ -27,3 +27,5 @@ dist-ssr
 .env
 .env.*
 !.env.example
+public/favicon.ico
+public/apple-touch-icon.png

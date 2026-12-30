@@ -59,7 +59,7 @@ const faq = [
   {
     question: 'What is the $149 audit?',
     answer:
-      'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, with a prioritized fix list. The $149 is credited toward implementation within 14 days.',
+      'A written, email-only diagnostic: 20 buyer prompts logged, competitor mentions recorded, website and Google Business Profile checked, with a prioritized fix list. The $149 is credited toward the $599 implementation within 14 days.',
   },
 ];
 
@@ -100,6 +100,7 @@ const AiVisibilityChecker: React.FC = () => {
   const [prompts, setPrompts] = useState<string[]>([]);
   const [marks, setMarks] = useState<(boolean | null)[]>([]);
   const [copied, setCopied] = useState<number | null>(null);
+  const [error, setError] = useState<string | null>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const checked = marks.filter((x) => x !== null).length;
@@ -115,7 +116,13 @@ const AiVisibilityChecker: React.FC = () => {
   }, [checked, yes]);
 
   const generate = () => {
-    const list = buildPrompts(city.trim() || 'your town', service);
+    if (!biz.trim() || !city.trim()) {
+      setError('Enter your business name and city first — the 20 prompts are built from them, so an empty form gives you generic questions.');
+      setPrompts([]);
+      return;
+    }
+    setError(null);
+    const list = buildPrompts(city.trim(), service);
     setPrompts(list);
     setMarks(list.map(() => null));
     setCopied(null);
@@ -173,6 +180,8 @@ const AiVisibilityChecker: React.FC = () => {
                 placeholder="e.g. Eco Air Heating and Cooling"
                 autoComplete="organization"
                 value={biz}
+                required
+                aria-invalid={Boolean(error && !biz.trim())}
                 onChange={(e) => setBiz(e.target.value)}
               />
             </div>
@@ -185,6 +194,8 @@ const AiVisibilityChecker: React.FC = () => {
                 className={inputCls}
                 placeholder="e.g. Knoxville, TN"
                 value={city}
+                required
+                aria-invalid={Boolean(error && !city.trim())}
                 onChange={(e) => setCity(e.target.value)}
               />
             </div>
@@ -214,6 +225,11 @@ const AiVisibilityChecker: React.FC = () => {
           >
             Generate my 20 buyer prompts
           </button>
+          {error && (
+            <p role="alert" className="mt-4 p-4 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 text-sm font-semibold">
+              {error}
+            </p>
+          )}
           <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
             Runs entirely in your browser. We do not collect or store what you type.
           </p>
@@ -311,8 +327,7 @@ const AiVisibilityChecker: React.FC = () => {
           <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
             The $149 AI visibility audit logs all 20 prompts, records which competitors get
             mentioned instead, checks your website and Google Business Profile, and gives you a
-            prioritized fix list — in writing, by email, no sales call. The $149 is credited toward
-            implementation within 14 days.
+            prioritized fix list — in writing, by email, no sales call. The $149 is credited toward the $599 the $599 implementation within 14 days.
           </p>
           <p className="mt-6">
             <Link
@@ -378,7 +393,7 @@ const AiVisibilityChecker: React.FC = () => {
               </h3>
               <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
                 You get the written report by email. If you want the fixes done, the $149 is
-                credited toward implementation within 14 days.
+                credited toward the $599 implementation within 14 days.
               </p>
             </div>
           </div>

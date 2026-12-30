@@ -14,8 +14,8 @@ const JustImagine: React.FC = () => {
   return (
     <div className="container mx-auto px-6 py-12 max-w-6xl">
       <SEO
-        title="Just Imagine Heating case study | CryptoWebBuild"
-        description="A 20-page local service site for a Gas Safe heating and plumbing engineer in Rugby: six services, eight area pages, FAQs, and a call-first conversion funnel."
+        title="Just Imagine Heating Preview Build | CryptoWebBuild"
+        description="Preview build (no client results claimed): a 20-page local service site concept for a Gas Safe heating engineer in Rugby — six services, eight area pages, FAQs, call-first funnel."
         canonical="/justimagine"
         image="/projects/justimagine-hero.webp"
         type="article"
@@ -40,15 +40,16 @@ const JustImagine: React.FC = () => {
 
       <header className="max-w-4xl">
         <div className="inline-flex items-center gap-2 rounded-full border border-orange-500/25 bg-orange-500/10 px-3 py-1 text-[11px] font-mono font-bold uppercase tracking-wider text-orange-700 dark:text-orange-300">
-          Local service / SEO
+          Preview build — no client results claimed
         </div>
         <h1 className="mt-5 font-display text-4xl md:text-6xl font-black tracking-tight text-slate-900 dark:text-white leading-[1.02]">
           Just Imagine Heating: built to turn local searches into calls.
         </h1>
         <p className="mt-5 text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
-          A Gas Safe heating and plumbing engineer in Rugby needed to look like the established choice before the
-          first call. The result is a 20+ page static site with six services, eight area pages, trust-first proof,
-          and three ways to start a conversation.
+          This is a preview build, shown to demonstrate the pattern — no client results are claimed.
+          It shows how a Gas Safe heating and plumbing engineer in Rugby could look like the established
+          choice before the first call: a 20+ page static site with six services, eight area pages,
+          trust-first proof, and three ways to start a conversation.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <a

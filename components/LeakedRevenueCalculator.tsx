@@ -101,7 +101,7 @@ const LeakedRevenueCalculator: React.FC<LeakedRevenueCalculatorProps> = ({ onApp
     return currency === 'USD' ? `$${val.toLocaleString()}` : `৳${val.toLocaleString()}`;
   };
 
-  const whatsappAuditUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
+  const whatsappAuditUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
     `Hi Sagor, I ran the CryptoWebBuild Revenue Diagnostic:\n• Monthly Visitors: ${monthlyVisitors.toLocaleString()}\n• Setup: ${selectedStatus.label}\n• Avg Order Value: ${formatCurrency(averageOrderValue)}\n• Est. Leaked Revenue: ${formatCurrency(metrics.monthlyLeakedRevenue)}/mo (${formatCurrency(metrics.annualLeakedRevenue)}/yr)\n\nI want to claim my 48-hour live prototype to fix these leaks!`
   )}`;
 
@@ -363,7 +363,7 @@ const LeakedRevenueCalculator: React.FC<LeakedRevenueCalculatorProps> = ({ onApp
               className="w-full py-4 px-6 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2.5 transition-transform hover:scale-[1.02]"
             >
               <MessageSquare className="w-5 h-5" />
-              <span>Send Diagnosis to WhatsApp (01618-138820)</span>
+              <span>Send Diagnosis to WhatsApp (01999-520514)</span>
             </a>
 
             <Link
