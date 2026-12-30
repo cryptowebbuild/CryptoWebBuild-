@@ -33,13 +33,13 @@ const Contact: React.FC = () => {
       }
     } catch (err: any) {
       console.error('Form submission error:', err);
-      setErrorMessage('Network connection error. Please contact directly via WhatsApp: +880 1999-520514 or email.');
+      setErrorMessage('Network connection error. Please contact directly via WhatsApp: +880 1618-138820 or email.');
     } finally {
       setSubmitting(false);
     }
   };
 
-  const whatsappDirectUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
+  const whatsappDirectUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
     `Hi Sagor, I'm reaching out from CryptoWebBuild.com!\n• Name: ${name || 'Prospective Client'}\n• Email: ${email || 'N/A'}\n• Service: ${category || 'Full-Stack Web / SEO / AI'}\n• Budget: ${budget || 'To Discuss'}\n• Details: ${message || 'I would like to claim my 48-hour prototype / free audit.'}`
   )}`;
 
@@ -58,12 +58,12 @@ const Contact: React.FC = () => {
       },
       image: 'https://cryptowebbuild.com/hero-avatar.webp',
       priceRange: '$$-$$$',
-      telephone: '+8801999520514',
+      telephone: '+8801618138820',
       email: 'hello@cryptowebbuild.com',
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        telephone: '+8801999520514',
+        telephone: '+8801618138820',
         email: 'hello@cryptowebbuild.com',
         availableLanguage: ['English', 'Bengali'],
       },
@@ -109,7 +109,7 @@ const Contact: React.FC = () => {
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#25D366] text-white font-bold text-sm shadow-lg hover:scale-105 transition-transform"
             >
               <MessageSquare className="w-4 h-4" />
-              <span>WhatsApp: 01999-520514</span>
+              <span>WhatsApp: 01618-138820</span>
             </a>
             <Link
               to="/services/geo-ai-search-visibility"

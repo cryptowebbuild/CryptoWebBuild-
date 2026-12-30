@@ -33,7 +33,7 @@ const FCommerceBangladesh: React.FC = () => {
   const hoursSavedPerMonth = Math.round((monthlyOrders * 4) / 60); // ~4 mins saved per order in inbox chat
   const estExtraRevenue = Math.round(monthlyOrders * 1250 * 0.35); // 35% conversion lift at ৳1250 avg order value
 
-  const whatsappUrl = `https://wa.me/8801999520514?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/8801618138820?text=${encodeURIComponent(
     `হাই সাগর ভাই, আমি CryptoWebBuild-এর ১-ক্লিক ওয়েবসাইট ও স্টেডফাস্ট অটোমেশন প্যাকেজ নিয়ে কথা বলতে চাই। আমার প্রতিদিন প্রায় ${dailyOrders}টি অর্ডার আসে।`
   )}`;
 
@@ -86,7 +86,7 @@ const FCommerceBangladesh: React.FC = () => {
             className="py-4 px-8 neon-button text-white font-bold rounded-2xl text-sm sm:text-base flex items-center gap-2 shadow-lg shadow-indigo-500/25 hover:opacity-95 transition-opacity"
           >
             <MessageSquare className="w-4 h-4 text-white" />
-            <span>সরাসরি হোয়াটসঅ্যাপে কথা বলুন (01999-520514)</span>
+            <span>সরাসরি হোয়াটসঅ্যাপে কথা বলুন (01618-138820)</span>
           </a>
 
           <a

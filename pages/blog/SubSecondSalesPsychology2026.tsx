@@ -247,13 +247,13 @@ const SubSecondSalesPsychology2026: React.FC = () => {
             <span>Claim 48-Hour Prototype</span>
           </Link>
           <a
-            href="https://wa.me/8801999520514?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
+            href="https://wa.me/8801618138820?text=Hi%20Sagor%2C%20I%20read%20your%20Sub-Second%20Sales%20Psychology%20article%20and%20want%20to%20build%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-semibold rounded-xl text-sm"
           >
             <MessageSquare className="w-4 h-4 text-emerald-500" />
-            <span>WhatsApp: +880 1999-520514</span>
+            <span>WhatsApp: +880 1618-138820</span>
           </a>
         </div>
       </div>
