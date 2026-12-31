@@ -12,6 +12,13 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'licensed-and-insured-proof-on-website-local-business', slug: 'licensed-and-insured-proof-on-website-local-business',
+    title: "Licensed and Insured: Show Proof Customers Can Verify on Your Website",
+    excerpt: "Licensed and insured in small grey text is a claim, not proof. Here is what local businesses should show so a homeowner can verify you in under a minute before calling.",
+    date: 'Dec 31, 2026', readTime: '4 min read', category: 'Guide', image: 'https://images.pexels.com/photos/8112180/pexels-photo-8112180.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+    keywords: ["licensed and insured proof on website", "show license number website", "local business trust proof"],
+  },
+  {
     id: 'online-booking-home-service-businesses-after-hours', slug: 'online-booking-home-service-businesses-after-hours',
     title: "Online Booking for Home Service Businesses: Capture the Customer Who Decides at Night",
     excerpt: "Ready customers decide at night, then find only call during business hours. Here is how home service businesses can accept booking requests after hours, without fancy software.",

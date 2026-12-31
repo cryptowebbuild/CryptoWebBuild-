@@ -142,6 +142,7 @@ const AiSearchCitationsGeoPlaybook = lazyWithRetry(() => import('./pages/blog/Ai
 const WhyChatGPTDoesntRecommendYourHvacCompany = lazyWithRetry(() => import('./pages/blog/WhyChatGPTDoesntRecommendYourHvacCompany'));
 const OutdatedWebsiteLooksClosedCustomers = lazyWithRetry(() => import('./pages/blog/OutdatedWebsiteLooksClosedCustomers'));
 const OnlineBookingHomeServiceBusinessesAfterHours = lazyWithRetry(() => import('./pages/blog/OnlineBookingHomeServiceBusinessesAfterHours'));
+const LicensedAndInsuredProofOnWebsiteLocalBusiness = lazyWithRetry(() => import('./pages/blog/LicensedAndInsuredProofOnWebsiteLocalBusiness'));
 const HowToReplyToNegativeReviewsLocalBusiness = lazyWithRetry(() => import('./pages/blog/HowToReplyToNegativeReviewsLocalBusiness'));
 const LocalBusinessFaqQuestionsCustomersAsk = lazyWithRetry(() => import('./pages/blog/LocalBusinessFaqQuestionsCustomersAsk'));
 const BeforeAndAfterPhotosLocalBusinessWebsite = lazyWithRetry(() => import('./pages/blog/BeforeAndAfterPhotosLocalBusinessWebsite'));
@@ -251,6 +252,7 @@ const App: React.FC = () => {
           <Route path="/blog/ai-seo-generative-engine-optimization-2026" element={<AISEO2026 />} />
           <Route path="/blog/ai-search-citations-geo-playbook" element={<AiSearchCitationsGeoPlaybook />} />
           <Route path="/blog/outdated-website-looks-closed-customers" element={<OutdatedWebsiteLooksClosedCustomers />} />
+          <Route path="/blog/licensed-and-insured-proof-on-website-local-business" element={<LicensedAndInsuredProofOnWebsiteLocalBusiness />} />
           <Route path="/blog/online-booking-home-service-businesses-after-hours" element={<OnlineBookingHomeServiceBusinessesAfterHours />} />
           <Route path="/blog/how-to-reply-to-negative-reviews-local-business" element={<HowToReplyToNegativeReviewsLocalBusiness />} />
           <Route path="/blog/local-business-faq-questions-customers-ask" element={<LocalBusinessFaqQuestionsCustomersAsk />} />
