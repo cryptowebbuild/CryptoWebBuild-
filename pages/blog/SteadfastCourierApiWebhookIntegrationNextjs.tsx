@@ -18,6 +18,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
+import RelatedReads from '../../components/blog/RelatedReads';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
 
@@ -274,6 +275,10 @@ const SteadfastCourierApiWebhookIntegrationNextjs: React.FC = () => {
         </div>
       </section>
 
+
+      <div className="max-w-6xl mx-auto px-6 pb-16">
+        <RelatedReads currentSlug="steadfast-courier-api-webhook-integration-nextjs" keywords={["Steadfast Courier API Next.js","Automated Courier Dispatch Bangladesh","Next.js E-Commerce Courier Sync","Steadfast Consignment Webhook","Shagar Ahmed CryptoWebBuild"]} />
+      </div>
     </article>
   );
 };

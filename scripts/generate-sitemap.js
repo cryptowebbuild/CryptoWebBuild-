@@ -14,49 +14,27 @@ import path from 'path';
 const BASE_URL = 'https://cryptowebbuild.com';
 const today = new Date().toISOString().split('T')[0];
 
-// Static routes with priority tiers.
-// [route, priority, changefreq]
-const staticRoutes = [
-  ['/', '1.0', 'weekly'],
-  // Core offer pages
-  ['/services/geo-ai-search-visibility', '0.9', 'monthly'],
-  ['/services/async-ai-search-visibility-audit', '0.9', 'monthly'],
-  ['/geo-sample-report', '0.8', 'monthly'],
-  ['/tools/ai-visibility-checker', '0.9', 'monthly'],
-  ['/services/ai-visibility-for-hvac', '0.8', 'monthly'],
-  ['/services/ai-visibility-for-plumbers', '0.8', 'monthly'],
-  ['/services/ai-visibility-for-dentists', '0.8', 'monthly'],
-  ['/services', '0.9', 'monthly'],
-  ['/pricing', '0.9', 'monthly'],
-  ['/services/ai-automation', '0.8', 'monthly'],
-  ['/services/ecommerce-development-bangladesh', '0.8', 'monthly'],
-  ['/services/web3-development', '0.8', 'monthly'],
-  ['/services/crypto-growth', '0.8', 'monthly'],
-  ['/fcommerce', '0.8', 'monthly'],
-  // Company / conversion
-  ['/about', '0.8', 'monthly'],
-  ['/projects', '0.8', 'monthly'],
-  ['/contact', '0.8', 'monthly'],
-  ['/blog', '0.8', 'weekly'],
-  ['/faq', '0.7', 'monthly'],
-  ['/justimagine', '0.7', 'monthly'],
-  // Case studies / shipped products
-  ['/clickrunclaw', '0.7', 'monthly'],
-  ['/tokenlaunch', '0.6', 'monthly'],
-  ['/memecoinsite', '0.6', 'monthly'],
-  ['/shopfast', '0.6', 'monthly'],
-  ['/autogithub', '0.6', 'monthly'],
-  ['/gigasolana', '0.6', 'monthly'],
-  ['/newsphotocard', '0.6', 'monthly'],
-  ['/nexusweb3', '0.6', 'monthly'],
-  ['/auracommerce', '0.6', 'monthly'],
-  ['/apexagency', '0.6', 'monthly'],
-  ['/vanguardsaas', '0.6', 'monthly'],
-  ['/solananft', '0.6', 'monthly'],
-  // Legal
-  ['/privacy', '0.3', 'yearly'],
-  ['/terms', '0.3', 'yearly'],
-];
+// Routes are derived from App.tsx so a new indexable page can never be
+// silently missing from the sitemap. Redirects and non-indexable pages
+// are excluded explicitly.
+const EXCLUDED = new Set(['/bangladesh', '/videos', '/thank-you', '*']);
+const PRIORITY = {
+  '/': ['1.0', 'weekly'],
+  '/blog': ['0.8', 'weekly'],
+  '/privacy': ['0.3', 'yearly'],
+  '/terms': ['0.3', 'yearly'],
+};
+const appSource = fs.readFileSync(path.resolve('App.tsx'), 'utf-8');
+const allRoutes = [...appSource.matchAll(/<Route\s+path="([^"]+)"/g)].map((m) => m[1]);
+const staticRoutes = allRoutes
+  .filter((route) => !EXCLUDED.has(route) && !route.startsWith('/blog/'))
+  .map((route) => {
+    const [priority, changefreq] = PRIORITY[route] || [
+      route.startsWith('/services/') || route.startsWith('/tools/') ? '0.9' : '0.7',
+      'monthly',
+    ];
+    return [route, priority, changefreq];
+  });
 
 // Blog posts from data/blogPosts.ts — slug + real publish date per entry.
 const blogPostsPath = path.resolve('data/blogPosts.ts');

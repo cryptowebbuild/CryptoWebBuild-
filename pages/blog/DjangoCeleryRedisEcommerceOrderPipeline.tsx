@@ -18,6 +18,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
+import RelatedReads from '../../components/blog/RelatedReads';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
 
@@ -274,6 +275,10 @@ const DjangoCeleryRedisEcommerceOrderPipeline: React.FC = () => {
         </div>
       </section>
 
+
+      <div className="max-w-6xl mx-auto px-6 pb-16">
+        <RelatedReads currentSlug="django-celery-redis-ecommerce-order-pipeline" keywords={["Django Celery Redis Order Pipeline","High Volume Ecommerce Architecture","Asynchronous Checkout Processing","PostgreSQL Row Locking Flash Sale","Shagar Ahmed CryptoWebBuild"]} />
+      </div>
     </article>
   );
 };

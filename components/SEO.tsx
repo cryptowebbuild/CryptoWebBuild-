@@ -46,8 +46,20 @@ const SEO: React.FC<SEOProps> = ({
   if (!rawTitle.includes('CryptoWebBuild') && rawTitle.length + 18 <= 60) {
     finalTitle = `${rawTitle} | CryptoWebBuild`;
   }
+  // Clamp head title/meta to audit-safe lengths at a word boundary.
+  // Page H1s are untouched; only <title>/meta/OG/schema text is trimmed.
+  const clamp = (value: string, max: number) => {
+    if (value.length <= max) return value;
+    const cut = value.slice(0, max + 1);
+    const at = cut.lastIndexOf(' ');
+    return (at > max * 0.6 ? cut.slice(0, at) : value.slice(0, max)).replace(/[\s|\-–—:,;]+$/, '');
+  };
+  finalTitle = clamp(finalTitle, 60);
 
-  const finalDescription = (description || defaultDescription).replace(/CryptoWebBuild/gi, 'CryptoWebBuild');
+  const finalDescription = clamp(
+    (description || defaultDescription).replace(/CryptoWebBuild/gi, 'CryptoWebBuild'),
+    155,
+  );
   const cleanImage = image ? image.replace(/https?:\/\/CryptoWebBuild\.com/gi, siteUrl) : '';
   const finalImage = cleanImage ? (cleanImage.startsWith('http') ? cleanImage : `${siteUrl}${cleanImage}`) : defaultImage;
 
@@ -55,7 +67,14 @@ const SEO: React.FC<SEOProps> = ({
   const getCanonicalUrl = () => {
     if (canonical) {
       const cleaned = canonical.replace(/https?:\/\/CryptoWebBuild\.com/gi, siteUrl);
-      return cleaned.startsWith('http') ? cleaned : `${siteUrl}${cleaned}`;
+      // Never canonicalise to a redirecting URL (see public/_redirects).
+      const redirectMap: Record<string, string> = {
+        '/videos': '/projects',
+        '/bangladesh': '/fcommerce',
+      };
+      const pathOnly = cleaned.startsWith('http') ? new URL(cleaned).pathname : cleaned;
+      const finalPath = redirectMap[pathOnly] || pathOnly;
+      return `${siteUrl}${finalPath}`;
     }
     if (typeof window !== 'undefined') {
       return `${siteUrl}${window.location.pathname}`;

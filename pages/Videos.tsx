@@ -43,7 +43,7 @@ const Videos: React.FC = () => {
       <SEO
         title="Visual Showcase | AI & Full-Stack Infra | CryptoWebBuild"
         description="See our elite AI Agent infrastructure, sub-second E-Commerce engines, and Web3 Community Guardians in action."
-        canonical="/videos"
+        canonical="/projects"
       />
 
       <div className="pt-8 md:pt-12 pb-24 px-4 md:px-8">

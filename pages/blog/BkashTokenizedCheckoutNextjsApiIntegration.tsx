@@ -18,6 +18,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
+import RelatedReads from '../../components/blog/RelatedReads';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
 
@@ -274,6 +275,10 @@ const BkashTokenizedCheckoutNextjsApiIntegration: React.FC = () => {
         </div>
       </section>
 
+
+      <div className="max-w-6xl mx-auto px-6 pb-16">
+        <RelatedReads currentSlug="bkash-tokenized-checkout-nextjs-api-integration" keywords={["bKash Tokenized Checkout Next.js","Next.js 15 bKash Payment Gateway","1-Click Payment Bangladesh E-Commerce","bKash API Server Actions Route Handler","CryptoWebBuild Shagar Ahmed"]} />
+      </div>
     </article>
   );
 };

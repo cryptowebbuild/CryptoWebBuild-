@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
+import RelatedReads from '../../components/blog/RelatedReads';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
 
@@ -272,6 +273,10 @@ const PathaoCourierDynamicConsignmentNextjs: React.FC = () => {
         </div>
       </section>
 
+
+      <div className="max-w-6xl mx-auto px-6 pb-16">
+        <RelatedReads currentSlug="pathao-courier-dynamic-consignment-nextjs" keywords={["Pathao Courier API Next.js","Automated Parcel Booking Bangladesh","Pathao Merchant API Integration","Next.js 15 Courier Webhook Sync","CryptoWebBuild Shagar Ahmed"]} />
+      </div>
     </article>
   );
 };
