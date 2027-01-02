@@ -320,6 +320,34 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      {/* Free checker + public GitHub activity, right after the hero */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-[#11131A] px-6 py-5">
+          <p className="text-sm sm:text-base text-slate-700 dark:text-slate-200 text-center md:text-left">
+            <strong className="text-slate-900 dark:text-white">Start free:</strong> run the AI
+            Visibility Checker on your business, then decide if the $149 diagnostic is worth it.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
+            <Link
+              to="/tools/ai-visibility-checker"
+              className="min-h-[48px] flex items-center gap-2 px-6 py-3 neon-button text-white font-semibold rounded-xl text-sm whitespace-nowrap"
+            >
+              <Zap className="w-4 h-4" />
+              <span>Free AI Visibility Checker</span>
+            </Link>
+            <a
+              href="https://github.com/cryptowebbuild"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="min-h-[48px] flex items-center gap-2 px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl text-sm whitespace-nowrap hover:opacity-90 transition-opacity"
+            >
+              <span>88 public repos on GitHub</span>
+              <ExternalLink className="w-4 h-4" />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* STAGE 1.5: BALANCED 4-PILLAR TRUST & VALUE ASSURANCE */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <TrustBadges />

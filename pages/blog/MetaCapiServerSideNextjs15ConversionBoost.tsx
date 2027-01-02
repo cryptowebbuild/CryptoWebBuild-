@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import SEO from '../../components/SEO';
+import RelatedReads from '../../components/blog/RelatedReads';
 import ProTip from '../../components/blog/ProTip';
 import ExpertBox from '../../components/blog/ExpertBox';
 
@@ -272,6 +273,10 @@ const MetaCapiServerSideNextjs15ConversionBoost: React.FC = () => {
         </div>
       </section>
 
+
+      <div className="max-w-6xl mx-auto px-6 pb-16">
+        <RelatedReads currentSlug="meta-capi-server-side-nextjs15-conversion-boost" keywords={["Meta Conversions API Next.js 15","Facebook CAPI Server Side Tracking","Meta Pixel Deduplication Event ID","Next.js 15 Route Handler CAPI","Shagar Ahmed CryptoWebBuild"]} />
+      </div>
     </article>
   );
 };

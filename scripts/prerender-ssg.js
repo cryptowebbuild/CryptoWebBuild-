@@ -732,15 +732,20 @@ const runSSG = () => {
       h1: 'Sub-Second Web & Full-Stack Engineering Studio',
     };
 
-    // Keep authored titles complete; search engines truncate visually.
-    // Never cut a title or description mid-word.
-    const pageTitle = meta.title;
+    // Clamp head title to 60 chars at a word boundary (H1 stays complete).
+    const clampHead = (value, max) => {
+      if (value.length <= max) return value;
+      const cut = value.slice(0, max + 1);
+      const at = cut.lastIndexOf(' ');
+      return (at > max * 0.6 ? cut.slice(0, at) : value.slice(0, max)).replace(/[\s|\-–—:,;]+$/, '');
+    };
+    const pageTitle = clampHead(meta.title, 60);
     const fullDesc = meta.description;
     let pageDesc = meta.description;
-    if (pageDesc.length > 155) {
-      const cut = pageDesc.slice(0, 154);
+    if (pageDesc.length > 150) {
+      const cut = pageDesc.slice(0, 149);
       const lastSpace = cut.lastIndexOf(' ');
-      pageDesc = `${cut.slice(0, lastSpace > 100 ? lastSpace : 154).replace(/[\s,;:—-]+$/, '')}…`;
+      pageDesc = `${cut.slice(0, lastSpace > 100 ? lastSpace : 149).replace(/[\s,;:—-]+$/, '')}…`;
     }
 
     const canonicalUrl = `${BASE_URL}${route === '/' ? '/' : route}`;
@@ -804,6 +809,7 @@ const runSSG = () => {
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Your customers ask Google and AI first</h2>
             <p class="text-sm">CryptoWebBuild helps local service businesses get found on Google and in AI answers like ChatGPT and Gemini — with SEO that brings clients, fast websites, and fixes for the errors quietly costing you calls. When a pipe bursts or a tooth hurts, people no longer flip through directories. They search Google, check the map, and increasingly ask ChatGPT or Gemini who to call. If your website is slow, thin, or invisible to AI crawlers, that customer calls your competitor — not because your work is worse, but because you were not in the answer. Most local business websites lose clients silently: missing service pages, wrong hours, no reviews strategy, technical errors nobody told the owner about. We find those leaks, show you the evidence, and fix them in order of impact.</p>
             <p class="text-sm">By email or WhatsApp. No sales calls. No ranking guarantees — clear evidence, clear prices.</p>
+            <p class="text-sm"><a href="/tools/ai-visibility-checker" class="font-bold underline">Free AI Visibility Checker</a> · <a href="https://github.com/cryptowebbuild" class="font-bold underline">88 public repos on GitHub</a></p>
           </div>
           <div class="space-y-3">
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">Three services, one goal — more clients</h2>
